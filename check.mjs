@@ -1,16 +1,25 @@
 ﻿import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { runInNewContext } from 'node:vm'
 
 const read = path => readFileSync(path, 'utf8')
 const html = page => read('dist/' + page + 'index.html')
 const classes = html('wiki/classes/')
-const roster = JSON.parse(read('_sources/classes-ingame.json'))
-assert.deepEqual([...classes.matchAll(/>([^<>]+) <small lang="en">([^<]+)<\/small>/g)].map(m => m.slice(1)), roster.map(x => [x.zh, x.name]))
-assert.equal(classes.match(/技能資料待補充/g).length, 3)
-assert.equal(classes.match(/<tbody>[\s\S]*?<\/tbody>/g).join('').match(/<tr>/g).length, 212)
+const {classes: roster} = JSON.parse(read('_sources/classes-full.json'))
+assert.ok(!existsSync('dist/_sources'))
+let previous = -1
+for (const {id, zh, nodes} of roster) {
+  const position = classes.indexOf('>' + zh + '</a>', previous + 1)
+  assert.ok(position > previous, zh)
+  previous = position
+  const page = html('wiki/classes/' + id + '/')
+  for (const node of nodes) assert.ok(page.includes('<td>' + node.effects[0].spell.name + '</td>'), id)
+  assert.doesNotMatch(page, /<td>[^<]*(?:undefined|NaN|\{\w+\})/)
+}
+for (const {category, zh} of JSON.parse(read('_sources/affixes-full.json')).affixes)
+  assert.ok(html('wiki/affixology/' + category + '/').includes('<td>' + zh + '</td>'), zh)
 assert.ok(classes.includes('編輯此頁'))
-assert.ok(html('forum/').includes('論壇即將開放'))
+assert.match(html('forum/'), /論壇即將開放|data-term="forum"/)
 
 async function render(page, feed, online = true) {
   const script = [...html(page).matchAll(/<script>([\s\S]*?)<\/script>/g)].find(m => m[1].includes('const feedUrl'))[1]

@@ -17,7 +17,13 @@ export default defineConfig({
     ],
     sidebar: [
       { label: '首頁資訊', items: ['news','server','download','forum'] },
-      { label: '維基', items: ['start','classes','affixes','dungeons','world','growth','faq'].map(id => 'wiki/' + id) },
+      { label: '維基', items: [
+        'wiki/start',
+        { label: '職業', collapsed: true, items: [{ autogenerate: { directory: 'wiki/classes' } }] },
+        { label: '詞綴學', collapsed: true, items: [{ autogenerate: { directory: 'wiki/affixology' } }] },
+        { label: '世界學', collapsed: true, items: [{ autogenerate: { directory: 'wiki/world' } }] },
+        'wiki/dungeons', 'wiki/growth', 'wiki/faq',
+      ] },
     ],
   })],
 })
