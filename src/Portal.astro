@@ -34,11 +34,22 @@ const {base, feedUrl, statusUrl, giscus} = cfg
   <div id="download" role="status">正在取得下載資訊…</div>
   <p><a href={cfg.curseforgeUrl}>前往 CurseForge 下載整合包</a></p>
 </>}
-{page==='forum' && (giscus.repoId ?
-  <script is:inline src={cfg.commentsUrl} data-repo={giscus.repo} data-repo-id={giscus.repoId}
-    data-category={giscus.category} data-category-id={giscus.categoryId} data-lang="zh-TW"
-    data-mapping="specific" data-term="forum" data-theme="light" crossorigin="anonymous" async></script>
-  : <p>論壇即將開放</p>)}
+{page==='forum' && (giscus.repoId ? <>
+  <nav class="boards" aria-label="論壇分類">{cfg.boards.map(([id,name,desc]) => <a href={'?b='+id} data-b={id}><strong>{name}</strong><span>{desc}</span></a>)}</nav>
+  <h2 id="board-title"></h2>
+  <div id="board"></div>
+  <script define:vars={{giscus,boards:cfg.boards,src:cfg.commentsUrl}}>
+    // ponytail: one giscus thread per board (term = board name), no GitHub category per board
+    const id = new URLSearchParams(location.search).get('b')
+    const b = boards.find(x => x[0] === id) || boards[0]
+    document.getElementById('board-title').textContent = b[1]
+    document.querySelector('[data-b="'+b[0]+'"]').setAttribute('aria-current', 'page')
+    const g = Object.assign(document.createElement('script'), {src, async: true, crossOrigin: 'anonymous'})
+    for (const [k, v] of Object.entries({repo: giscus.repo, 'repo-id': giscus.repoId, category: giscus.category, 'category-id': giscus.categoryId,
+      lang: 'zh-TW', mapping: 'specific', term: b[1], strict: '1', 'reactions-enabled': '1', theme: 'light'})) g.setAttribute('data-'+k, v)
+    document.getElementById('board').append(g)
+  </script>
+</> : <p>論壇即將開放</p>)}
 {cfg.discordUrl && <a href={cfg.discordUrl}>加入 Discord</a>}
 {page!=='forum' && <script define:vars={{feedUrl,statusUrl,home}}>
   const byId = id => document.getElementById(id)

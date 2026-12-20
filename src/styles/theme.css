@@ -33,7 +33,7 @@
   --sl-color-hairline-light: var(--line);
 }
 starlight-theme-select {display:none}
-.site-title img {height:32px;width:auto}
+.site-title img {height:2.75rem;width:auto}
 h1,h2,h3,h4,h5,h6 {font-family:"Noto Serif TC","Cinzel",Georgia,serif;font-weight:700}
 main:has(.banner) .content-panel:has(#_top) {display:none}
 .banner {text-align:center;padding:clamp(2rem,5vw,4rem) 0}
@@ -65,4 +65,15 @@ main:has(.banner) {overflow-x:clip}
   .banner nav {gap:.5rem;margin-top:1.25rem}
   .banner .btn {padding:.55rem .7rem;font-size:.9rem}
   .status,#news article {padding:1rem}
+}
+.boards {display:grid;grid-template-columns:repeat(auto-fill,minmax(12rem,1fr));gap:.6rem;margin:1rem 0}
+.boards a {display:flex;flex-direction:column;gap:.2rem;margin:0;padding:.7rem .9rem;border:1px solid var(--paper-2);background:var(--paper);color:var(--ink);text-decoration:none;border-radius:2px}
+.boards a span {font-size:.85rem;color:var(--ink-3)}
+.boards a:hover, .boards a[aria-current] {border-color:var(--crimson);background:var(--paper-2)}
+.boards a[aria-current] strong {color:var(--crimson)}
+@media (min-width:50rem) {
+  :root {--sl-nav-height:5.5rem;--sl-sidebar-width:22rem}
+  .site-title img {height:4.25rem}
+  .sidebar-content a {font-size:1.05rem;padding-block:.35rem}
+  .sidebar-content summary, .sidebar-content .group-label {font-size:1.15rem}
 }
