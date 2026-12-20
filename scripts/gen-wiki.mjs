@@ -1,4 +1,6 @@
 import { readFileSync, mkdirSync, writeFileSync, readdirSync } from 'node:fs'
+// ponytail: _sources/ is local-only (gitignored); CI builds the committed pages as they are
+if (!(await import('node:fs')).existsSync('_sources')) process.exit(0)
 const read = file => readFileSync('_sources/' + file, 'utf8')
 const json = file => JSON.parse(read(file + '.json'))
 const pack = json('pack-zh_tw')
