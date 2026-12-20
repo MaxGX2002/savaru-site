@@ -16,7 +16,7 @@ export default defineConfig({
       { tag: 'link', attrs: { rel: 'stylesheet', href: cfg.font } },
     ],
     sidebar: [
-      { label: '首頁資訊', items: ['news','server','download','forum'] },
+      { label: '首頁資訊', items: ['news','server','showcase',{ label: '下載啟動器', link: cfg.launcherUrl },'forum'] },
       { label: '維基', items: [
         'wiki/start',
         { label: '職業', collapsed: true, items: [{ autogenerate: { directory: 'wiki/classes' } }] },

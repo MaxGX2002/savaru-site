@@ -45,3 +45,16 @@
 優良 -> 罕見、超越 -> 超乎想像、唯一 -> 獨一無二、超越強化石 -> 超越的強化石、天空劍 -> 羅亞歐金斯的天空劍
 墮落品質 -> 污染品質、褪色寶石 -> 褪色的寶石。最大生命值缺少屬性翻譯鍵，採用遊戲內寶石提示。
 npm run build 建置 62 頁成功，node check.mjs 通過。依語系檔與遊戲文字核對，未進入遊戲實測。
+
+## 2026-12-21　維基與展示影片
+- 五把獨一無二武器整合主動、被動與四式，移除誤列的銘刻。冷卻依 spell_assignments 與 spell 設定，白龍與食魂數值依執行程式。
+- 語系鍵為 spell.savaru_affixes.bg_{triple_slash,charge_slash,skyward_strike,spinning_slash}.{name,description}、spell.savaru_affixes.sky_sword_{feather,vortex,flight,destiny}.{name,description}。
+- 共用招式對照 spell.rpg_series.{cleave,flurry,swipe,smash,whirlwind,ground_slam}.name、spell.oathswornpaladins.skyward_strike.name。noname_vaulting_slam 的譯名未確認。
+- 六類詞綴改用響應式卡片，補足 47 個缺說明欄位，移除書頁提示、重複列表與模組需求，修正範圍誤顯示刪除線。
+- 26 個職業共 206 個技能改為展開查看數值，補正式版召喚、範圍與持續時間。45 個技能仍有部分數值未確認。
+- 放大標誌、加入可減少動態效果的互動，下載連結直達啟動器官網。採用啟動器插畫與 12 月無介面實機截圖。
+- 新增 2 分 58 秒實機展示，網站副本遮蔽開頭聊天並移除音軌，抽幀檢視，未逐幀審核。
+- 本機建置 63 頁、網站檢查、三種視窗寬度與影片播放驗證。未進遊戲實測、未部署。
+
+## 2026-12-21　首頁文案
+- 依指定文字更新首頁四行引言，保留原文與分行。未變更遊戲數值。

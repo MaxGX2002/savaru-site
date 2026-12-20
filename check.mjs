@@ -1,5 +1,5 @@
 ﻿import assert from 'node:assert/strict'
-import { existsSync, readFileSync } from 'node:fs'
+import { existsSync, readFileSync, globSync } from 'node:fs'
 import { runInNewContext } from 'node:vm'
 
 const read = path => readFileSync(path, 'utf8')
@@ -13,6 +13,7 @@ for (const {id, zh, nodes} of roster) {
   assert.ok(position > previous, zh)
   previous = position
   const page = html('wiki/classes/' + id + '/')
+  assert.equal(page.match(/<summary>等級與數值<\/summary>/g)?.length,nodes.length,id)
   for (const node of nodes) assert.ok(page.includes('<td>' + node.effects[0].spell.name + '</td>'), id)
   assert.doesNotMatch(page, /<td>[^<]*(?:undefined|NaN|\{\w+\})/)
 }
@@ -30,9 +31,11 @@ for (const [key, name] of Object.entries(special.inscriptions))
   if (key.startsWith('inscription.')) assert.ok(inscriptions.includes('<td>'+name+'</td>'), name)
 assert.match(html('wiki/world/trial/'), /<h1[^>]*>境界突破<\/h1>/)
 for (const {category, zh} of JSON.parse(read('_sources/affixes-full.json')).affixes)
-  assert.ok(html('wiki/affixology/' + category + '/').includes('<td>' + zh + '</td>'), zh)
+  assert.ok(html('wiki/affixology/' + category + '/').includes('<strong>' + zh.split('（')[0]), zh)
 assert.ok(classes.includes('編輯此頁'))
-assert.match(html('forum/'), /論壇即將開放|data-term="forum"/)
+assert.equal(html('forum/').match(/data-b="[a-z]+"/g)?.length,9)
+for(const path of globSync('dist/**/*.html'))
+  assert.doesNotMatch(read(path),/<del>|<s>|需[^，。<]{0,32}模組|配方見下一頁|見下頁|※|<p><\/p><small>神話|§[0-9a-fk-or]/i,path)
 
 async function render(page, feed, online = true) {
   const script = [...html(page).matchAll(/<script>([\s\S]*?)<\/script>/g)].find(m => m[1].includes('const feedUrl'))[1]
@@ -59,7 +62,14 @@ assert.equal(home.status.textContent,'線上 · 2 / 10 人')
 assert.equal((await render('',feed,false)).status.textContent,'離線')
 assert.equal((await render('news/',feed)).news.innerHTML.match(/<article>/g).length,4)
 assert.match((await render('server/',feed)).server.textContent,/example.org/)
-assert.match((await render('download/',feed)).download.link.textContent,/1.5 MB/)
+for(const path of ['', 'server/', 'download/', 'wiki/start/'])
+  assert.ok(html(path).includes('href="https://maxgx2002.github.io/SavaruLauncher/"'),path)
+const unique = html('wiki/affixology/unique/')
+assert.doesNotMatch(unique,/獨一無二詞綴|配方見下一頁|⨝/)
+assert.deepEqual([...unique.matchAll(/<tbody>(.*?)<\/tbody>/gs)].map(m=>m[1].split('<tr>').length-1),[4,4,4,4,4])
+for (const asset of ['ruins.jpg','dusk.webp','trail.webp','showcase.mp4','preview.jpg'])
+  assert.ok(existsSync('dist/brand/'+asset),asset)
+assert.match(html('showcase/'), /<video [^>]*preload="none"[^>]*showcase\.mp4/)
 assert.match((await render('',null)).news.textContent,/暫時無法/)
 console.log('網站檢查通過')
 

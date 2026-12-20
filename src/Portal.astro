@@ -8,15 +8,19 @@ const {base, feedUrl, statusUrl, giscus} = cfg
   <section class="banner">
     <div class="intro">
       <h1><img src={base+'/brand/logo.png'} alt="Savaru IV" /></h1>
-      <p>選擇你的職業，與夥伴深入地城、挑戰世界王。</p>
+      <p>探索魯瓦多大陸中沒落的阿爾格爾帝國，<br />找尋這片土地中命運的蹤跡。<br />孤軍奮戰這個充滿死寂、危機四伏的世界，<br />或是和餘燼中的同伴一起探險。</p>
       <nav aria-label="快速連結">
-        <a class="btn primary" href={base+'/download/'}>下載啟動器</a>
+        <a class="btn primary" href={cfg.launcherUrl}>下載啟動器</a>
+        <a class="btn" href={base+'/showcase/'}>展示影片</a>
         <a class="btn" href={base+'/server/'}>加入伺服器</a>
         <a class="btn" href={base+'/wiki/start/'}>維基</a>
       </nav>
     </div>
   </section>
-  <img class="reel" src={base+'/brand/reel.jpg'} alt="" />
+  <a class="film" href={base+'/showcase/'}>
+    <img class="reel" src={base+'/brand/dusk.webp'} alt="" />
+    <span>▶　觀看實機精華　2:58</span>
+  </a>
   <div class="status"><strong>伺服器狀態</strong><span id="status" role="status">查詢中…</span></div>
   <div class="section-title"><h2>最新公告</h2><a href={base+'/news/'}>全部公告 →</a></div>
 </>}
@@ -25,13 +29,14 @@ const {base, feedUrl, statusUrl, giscus} = cfg
   <p>Minecraft 1.21.1 · Fabric</p>
   <div id="server" role="status">正在取得伺服器資訊…</div>
   <button class="btn" id="copy" hidden>複製位址</button>
+  <img class="scene" src={base+'/brand/dusk.webp'} alt="夕陽下的村落與山谷" />
   <h2>如何加入</h2>
-  <p><a href={base+'/download/'}>下載 Windows 啟動器</a>，使用啟動器啟動整合包，遊戲就會自動加入伺服器。</p>
+  <p><a href={cfg.launcherUrl}>下載 Windows 啟動器</a>，使用啟動器啟動整合包，遊戲就會自動加入伺服器。</p>
   <h2>伺服器規則</h2><ul><li>規則待公布</li></ul>
 </>}
 {page==='download' && <>
-  <h2>Windows 啟動器</h2>
-  <div id="download" role="status">正在取得下載資訊…</div>
+  <h2><img class="launcher-icon" src={base+'/brand/icon.png'} alt="" /> Windows 啟動器</h2>
+  <a class="btn primary" href={cfg.launcherUrl}>前往啟動器下載官網</a>
   <p><a href={cfg.curseforgeUrl}>前往 CurseForge 下載整合包</a></p>
 </>}
 {page==='forum' && (giscus.repoId ? <>
@@ -51,9 +56,9 @@ const {base, feedUrl, statusUrl, giscus} = cfg
   </script>
 </> : <p>論壇即將開放</p>)}
 {cfg.discordUrl && <a href={cfg.discordUrl}>加入 Discord</a>}
-{page!=='forum' && <script define:vars={{feedUrl,statusUrl,home}}>
+{page!=='forum' && page!=='download' && <script define:vars={{feedUrl,statusUrl,home}}>
   const byId = id => document.getElementById(id)
-  const target = byId('news') || byId('server') || byId('download')
+  const target = byId('news') || byId('server')
   const status = byId('status')
   async function json(url) {
     const response = await fetch(url, {signal: AbortSignal.timeout(10000)})
@@ -106,16 +111,6 @@ const {base, feedUrl, statusUrl, giscus} = cfg
         try { await navigator.clipboard.writeText(address); copy.textContent='已複製' }
         catch { copy.textContent='複製失敗，請手動複製' }
       }
-    } else {
-      const {download,version} = feed.launcher
-      const url = new URL(download.url)
-      if (url.protocol !== 'https:') throw Error()
-      const link = document.createElement('a')
-      link.className = 'btn primary'
-      link.href = url.href
-      link.textContent = '下載啟動器 '+version+'（'+(download.size/1000000).toFixed(1)+' MB）'
-      target.textContent = '建議記憶體 '+feed.recommendedMemoryMb+' MB'
-      target.prepend(link, document.createElement('br'))
     }
   }).catch(() => {
     target.textContent = '暫時無法載入資料，請稍後再試。'

@@ -2,8 +2,14 @@
 title: 新手入門
 ---
 
-1. 到[下載頁](../../download/)取得 Windows 啟動器，查看建議記憶體。
+1. 到[啟動器官網](https://maxgx2002.github.io/SavaruLauncher/)下載 Windows 版啟動器。
 2. 使用啟動器啟動整合包，遊戲會自動加入伺服器。
 3. 想先了解各職業的主動與被動技能，可查閱[職業與技能](../classes/)。
 
+![在林間小徑遭遇敵人](/savaru-site/brand/trail.webp)
+
+## 進入世界後
+
 單人遊戲中，新人嚮導固定出現在距世界重生點 5 格的位置。
+
+取得未鑑定裝備後，先查看[鑑定與解構](../affixology/identification/)，再依[機制總覽](../affixology/)比較詞綴與稀有度。打算保留的裝備可用[強化石](../affixology/enhancement/)提升能力。

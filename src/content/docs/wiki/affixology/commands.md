@@ -13,7 +13,7 @@ sidebar:
 範例：
 /savaru mobdrop add minecraft:zombie 2 0.5 rare legendary
 
-這讓模組非常適合 RPG 模組包與自訂副本內容。
+
 
 ## 武器池指令
 

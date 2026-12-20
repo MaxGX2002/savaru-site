@@ -2,6 +2,7 @@ const site = {
   site: 'https://maxgx2002.github.io',
   base: '/savaru-site',
   edit: 'https://github.com/MaxGX2002/savaru-site/edit/main/',
+  launcherUrl: 'https://maxgx2002.github.io/SavaruLauncher/',
   feedUrl: 'https://raw.githubusercontent.com/MaxGX2002/SavaruLauncher/main/feed/launcher.json',
   statusUrl: 'https://api.mcsrvstat.us/3/',
   curseforgeUrl: 'https://www.curseforge.com/projects/1502016',
