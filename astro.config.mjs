@@ -9,9 +9,10 @@ export default defineConfig({
     locales: { root: { label: '繁體中文', lang: 'zh-TW' } },
     editLink: { baseUrl: cfg.edit },
     customCss: ['./src/styles/theme.css'],
+    logo: { src: './public/brand/logo.png', replacesTitle: true },
+    favicon: '/brand/icon.png',
     credits: false,
     head: [
-      { tag: 'script', content: "try { if (localStorage.getItem('starlight-theme') === null) { localStorage.setItem('starlight-theme','dark'); document.documentElement.dataset.theme='dark' } } catch {}" },
       { tag: 'link', attrs: { rel: 'stylesheet', href: cfg.font } },
     ],
     sidebar: [

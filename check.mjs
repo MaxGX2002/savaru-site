@@ -5,8 +5,10 @@ import { runInNewContext } from 'node:vm'
 const read = path => readFileSync(path, 'utf8')
 const html = page => read('dist/' + page + 'index.html')
 const classes = html('wiki/classes/')
-assert.equal(classes.match(/<table>/g).length, 25)
-assert.equal(classes.match(/<tbody>[\s\S]*?<\/tbody>/g).join('').match(/<tr>/g).length, 204)
+const roster = JSON.parse(read('_sources/classes-ingame.json'))
+assert.deepEqual([...classes.matchAll(/>([^<>]+) <small lang="en">([^<]+)<\/small>/g)].map(m => m.slice(1)), roster.map(x => [x.zh, x.name]))
+assert.equal(classes.match(/技能資料待補充/g).length, 3)
+assert.equal(classes.match(/<tbody>[\s\S]*?<\/tbody>/g).join('').match(/<tr>/g).length, 212)
 assert.ok(classes.includes('編輯此頁'))
 assert.ok(html('forum/').includes('論壇即將開放'))
 

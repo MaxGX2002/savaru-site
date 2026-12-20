@@ -1,15 +1,13 @@
 ---
 import cfg from './site.config'
-import Landscape from './Landscape.astro'
 const {page} = Astro.props
 const home = page === 'index'
 const {base, feedUrl, statusUrl, giscus} = cfg
 ---
 {home && <>
   <section class="banner">
-    <Landscape />
     <div class="intro">
-      <h1>Savaru <span>IV</span></h1>
+      <h1><img src={base+'/brand/logo.png'} alt="Savaru IV" /></h1>
       <p>選擇你的職業，與夥伴深入地城、挑戰世界王。</p>
       <nav aria-label="快速連結">
         <a class="btn primary" href={base+'/download/'}>下載啟動器</a>
@@ -18,6 +16,7 @@ const {base, feedUrl, statusUrl, giscus} = cfg
       </nav>
     </div>
   </section>
+  <img class="reel" src={base+'/brand/reel.jpg'} alt="" />
   <div class="status"><strong>伺服器狀態</strong><span id="status" role="status">查詢中…</span></div>
   <div class="section-title"><h2>最新公告</h2><a href={base+'/news/'}>全部公告 →</a></div>
 </>}
@@ -38,7 +37,7 @@ const {base, feedUrl, statusUrl, giscus} = cfg
 {page==='forum' && (giscus.repoId ?
   <script is:inline src={cfg.commentsUrl} data-repo={giscus.repo} data-repo-id={giscus.repoId}
     data-category={giscus.category} data-category-id={giscus.categoryId} data-lang="zh-TW"
-    data-mapping="specific" data-term="forum" data-theme="preferred_color_scheme" crossorigin="anonymous" async></script>
+    data-mapping="specific" data-term="forum" data-theme="light" crossorigin="anonymous" async></script>
   : <p>論壇即將開放</p>)}
 {cfg.discordUrl && <a href={cfg.discordUrl}>加入 Discord</a>}
 {page!=='forum' && <script define:vars={{feedUrl,statusUrl,home}}>
