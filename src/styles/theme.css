@@ -1,0 +1,53 @@
+:root {
+  --sl-font: "Noto Sans TC", sans-serif;
+  --sl-color-bg: #0b1321;
+  --sl-color-bg-nav: #0e192b;
+  --sl-color-bg-sidebar: #0e192b;
+  --sl-color-accent-low: #473719;
+  --sl-color-accent: #d4a84a;
+  --sl-color-accent-high: #f1ca77;
+  --panel: #121f33;
+  --line: #293850;
+}
+:root[data-theme=light] {
+  --sl-color-bg: #f8fafc;
+  --sl-color-bg-nav: white;
+  --sl-color-bg-sidebar: #f1f5fa;
+  --sl-color-accent-low: #ffedbd;
+  --sl-color-accent: #885800;
+  --sl-color-accent-high: #704800;
+  --panel: white;
+  --line: #cbd5e1;
+}
+.site-title,.banner h1 {font-family: Georgia,serif;font-weight:700}
+main:has(.banner) .content-panel:has(#_top) {display:none}
+.banner {position:relative;isolation:isolate;overflow:hidden;border-radius:16px;background:#101b31;color:#eff5ff}
+.banner .landscape,.banner::after {position:absolute;inset:0;width:100%;height:100%;z-index:-1;margin:0}
+.banner::after {content:"";background:linear-gradient(90deg,#091424 3%,#091424cf 34%,transparent 68%)}
+.banner .intro {padding:clamp(2rem,6vw,5rem) 5%;margin:0}
+.banner h1 {font-size:clamp(3rem,7vw,6rem);color:white;letter-spacing:-.045em}
+.banner h1 span {color:#f5cb75}
+.banner nav,.status,.section-title,#news header {display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+.banner nav {margin-top:2rem}
+.btn:not([hidden]) {display:inline-block;margin:0;padding:.65rem 1.15rem;background:#12203a;border:1px solid #65718a;border-radius:7px;color:white;text-decoration:none;font:600 1rem var(--sl-font);cursor:pointer}
+.btn.primary {background:#edc16a;color:#121c2e;border-color:#edc16a}
+.btn:hover {filter:brightness(1.2)}
+.status,#news article {padding:1.25rem 1.6rem;border:1px solid var(--line);background:var(--panel);border-radius:12px}
+.status,.section-title,#news header {justify-content:space-between}
+.status span,.section-title a,#news time {margin:0}
+#status::before {content:"";display:inline-block;width:.6rem;height:.6rem;border-radius:50%;background:#9ba8b7;margin-right:.55rem}
+#status.online::before {background:#47ca9a;box-shadow:0 0 10px #47ca9a80}
+.section-title {margin-block:2.5rem 1rem}
+.section-title h2,#news h3 {margin:0;font-size:1.35rem}
+#news header h3 {color:var(--sl-color-accent-high)}
+#news time {font-size:.9rem}
+#news article,#server {overflow-wrap:anywhere}
+#copy,#download a {margin-block:1rem}
+@media(max-width: 800px){
+  .banner .intro {padding:12rem 1.25rem 1.5rem}
+  .banner .landscape {height:16rem}
+  .banner::after {background:linear-gradient(transparent 7rem,#101b31 16rem)}
+  .banner nav {gap:.5rem;margin-top:1.25rem}
+  .banner .btn {padding:.55rem .7rem;font-size:.9rem}
+  .status,#news article {padding:1rem}
+}

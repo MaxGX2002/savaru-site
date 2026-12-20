@@ -5,7 +5,7 @@ Read PLAN.md first (Traditional Chinese). Build the site it describes in THIS fo
 ## Hard rules
 - All visible text in Traditional Chinese (zh-TW). Starlight locale: root, lang "zh-TW".
 - `site`: "https://maxgx2002.github.io", `base`: "/savaru-site".
-- Put every external value in ONE file `src/site.config.ts`: feedUrl = "https://raw.githubusercontent.com/MaxGX2002/SavaruLauncher/main/feed/launcher.json", curseforgeUrl = "https://www.curseforge.com/projects/1502016", discordUrl = "" (hide the link when empty), giscus = { repo: "MaxGX2002/savaru-site", repoId: "", category: "General", categoryId: "" } (forum page shows 「論壇即將開放」 while repoId is empty).
+- Put every external value in ONE file `src/site.config.ts`: feedUrl = "https://raw.githubusercontent.com/MaxGX2002/SavaruLauncher/main/feed/launcher.json", curseforgeUrl = "https://www.curseforge.com/projects/1502016", discordUrl = "https://discord.gg/frQnpEaeuv" (hide the link when empty), giscus = { repo: "MaxGX2002/savaru-site", repoId: "", category: "General", categoryId: "" } (forum page shows 「論壇即將開放」 while repoId is empty).
 - Starlight editLink baseUrl "https://github.com/MaxGX2002/savaru-site/edit/main/" so players can edit wiki pages.
 - Feed data (news, server address, launcher download, pack version) is fetched IN THE BROWSER from feedUrl at runtime with a small inline script; show a short fallback text if the fetch fails. News: use `news[i].i18n["zh-Hant"]` when present else `markdown`; render with a tiny built-in markdown-to-HTML (headings, lists, paragraphs, bold) and escape HTML first.
 - Server status: fetch `https://api.mcsrvstat.us/3/<server.address>` in the browser; show online/offline + players online/max. Never print player names.
