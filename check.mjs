@@ -16,6 +16,19 @@ for (const {id, zh, nodes} of roster) {
   for (const node of nodes) assert.ok(page.includes('<td>' + node.effects[0].spell.name + '</td>'), id)
   assert.doesNotMatch(page, /<td>[^<]*(?:undefined|NaN|\{\w+\})/)
 }
+const special = JSON.parse(read('_sources/affixes-special.json'))
+const wings = html('wiki/affixology/wing-effects/')
+assert.equal(wings.match(/<table>/g).length, Object.keys(special.wingPoolsByEquipment).length)
+for (const {zh} of special.wingEffects) assert.ok(wings.includes('<td>'+zh+'</td>'), zh)
+const overflow = html('wiki/affixology/overflow/')
+for (const {zh, operation, effectivePerPoint} of special.overflow) {
+  const rate = operation === '最終乘算' ? effectivePerPoint * 100 + '%' : String(effectivePerPoint)
+  assert.ok(overflow.split('<tr>').some(row => row.includes('<td>'+zh+'</td>') && row.includes('<td>'+rate+'</td>')), zh)
+}
+const inscriptions = html('wiki/affixology/inscriptions/')
+for (const [key, name] of Object.entries(special.inscriptions))
+  if (key.startsWith('inscription.')) assert.ok(inscriptions.includes('<td>'+name+'</td>'), name)
+assert.match(html('wiki/world/trial/'), /<h1[^>]*>境界突破<\/h1>/)
 for (const {category, zh} of JSON.parse(read('_sources/affixes-full.json')).affixes)
   assert.ok(html('wiki/affixology/' + category + '/').includes('<td>' + zh + '</td>'), zh)
 assert.ok(classes.includes('編輯此頁'))
