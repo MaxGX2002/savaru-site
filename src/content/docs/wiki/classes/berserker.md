@@ -34,21 +34,21 @@ sidebar:
 
 ### 階級 2
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 擒拿 | **主動**　橫掃前方大範圍，將命中的敵人拉向你，並使其盔甲值降低。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 16 秒<br>消耗條件 疲勞 0.3<br>學派 怒氣近戰<br>傷害 法術強度 ×0.5<br>擒拿 6 秒（增幅 0）<br>範圍 0.5</details> |
-| 野性怒火 | **主動**　進入野性怒火狀態，提升 攻擊速度與 怒火值，最高可堆疊 9 次。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 15 秒<br>消耗條件 疲勞 0.2<br>學派 怒氣近戰<br>怒火（增幅 1）</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/berserker_rpg/apprehend.png" alt="" loading="lazy" /> | 擒拿 | **主動**　橫掃前方大範圍，將命中的敵人拉向你，並使其盔甲值降低。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 16 秒<br>消耗條件 疲勞 0.3<br>學派 怒氣近戰<br>傷害 法術強度 ×0.5<br>擒拿 6 秒（增幅 0）<br>範圍 0.5</details> |
+| <img class="skill-icon" src="/savaru-site/skills/berserker_rpg/wild_rage.png" alt="" loading="lazy" /> | 野性怒火 | **主動**　進入野性怒火狀態，提升 攻擊速度與 怒火值，最高可堆疊 9 次。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 15 秒<br>消耗條件 疲勞 0.2<br>學派 怒氣近戰<br>怒火（增幅 1）</details> |
 
 ### 階級 3
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 憤怒爆發 | **主動**　清除負面效果，並提升 攻擊速度與傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 30 秒<br>消耗條件 疲勞 0.3<br>學派 怒氣近戰<br>憤怒爆發<br>移除狀態</details> |
-| 鮮血打擊 | **主動**　以自身受傷為代價造成法術強度 ×0.65 物理傷害，並根據所造傷害賦予傷害吸收。若血量過低則會使玩家虛弱。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 13 秒<br>消耗條件 疲勞 0.3<br>學派 怒氣近戰<br>傷害 法術強度 ×0.65<br>流血 5 秒（增幅 1）<br>鮮血犧牲 15 秒（增幅 1）<br>範圍 0.5</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/berserker_rpg/outrage.png" alt="" loading="lazy" /> | 憤怒爆發 | **主動**　清除負面效果，並提升 攻擊速度與傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 30 秒<br>消耗條件 疲勞 0.3<br>學派 怒氣近戰<br>憤怒爆發<br>移除狀態</details> |
+| <img class="skill-icon" src="/savaru-site/skills/berserker_rpg/bloody_strike.png" alt="" loading="lazy" /> | 鮮血打擊 | **主動**　以自身受傷為代價造成法術強度 ×0.65 物理傷害，並根據所造傷害賦予傷害吸收。若血量過低則會使玩家虛弱。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 13 秒<br>消耗條件 疲勞 0.3<br>學派 怒氣近戰<br>傷害 法術強度 ×0.65<br>流血 5 秒（增幅 1）<br>鮮血犧牲 15 秒（增幅 1）<br>範圍 0.5</details> |
 
 ### 階級 4
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 北地斷頭台 | **主動**　躍向目標造成額外 20% 傷害。目標身上的負面效果等級越高，傷害越高。目標生命低於門檻時必定爆擊。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 35 秒<br>消耗條件 疲勞 1<br>學派 怒氣近戰<br>範圍 0.5</details> |
-| 血債血償 | **主動**　施法者治療自身並將傷害吸收轉換為血量。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 24 秒<br>消耗條件 疲勞 0.3<br>學派 怒氣近戰<br>血之清算 8 秒</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/berserker_rpg/northerners_guillotine.png" alt="" loading="lazy" /> | 北地斷頭台 | **主動**　躍向目標造成額外 20% 傷害。目標身上的負面效果等級越高，傷害越高。目標生命低於門檻時必定爆擊。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 35 秒<br>消耗條件 疲勞 1<br>學派 怒氣近戰<br>範圍 0.5</details> |
+| <img class="skill-icon" src="/savaru-site/skills/berserker_rpg/blood_reckoning.png" alt="" loading="lazy" /> | 血債血償 | **主動**　施法者治療自身並將傷害吸收轉換為血量。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 24 秒<br>消耗條件 疲勞 0.3<br>學派 怒氣近戰<br>血之清算 8 秒</details> |

@@ -4,7 +4,7 @@ sidebar:
   order: 11
 ---
 
-## 獻祭壇
+## <img class="item-icon" src="/savaru-site/items/sacrifice_altar.svg" alt="" loading="lazy" />獻祭壇
 
 獻祭壇是召喚獨一無二武器，或換取指定品質隨機裝備的功能方塊。它會根據主祭品、肉類供品、寶石與材料計算成功率與失敗懲罰。
 
@@ -25,7 +25,7 @@ sidebar:
 
 ### 隨機裝備結果
 
-新的主祭品會在成功時產生一件未鑑定裝備，品質已由主祭品固定。拿到後仍需用鑑定流程揭露詞綴；若該品質超過裝備材質上限，祭壇會從可達到該品質的裝備池中挑選。
+新的主祭品會在成功時產生一件裝備，品質已由主祭品固定。若該品質超過裝備材質上限，祭壇會從可達到該品質的裝備池中挑選。
 
 ## 供品與成功率
 
@@ -45,11 +45,11 @@ sidebar:
 
 兔肉很強，但失敗代價最直接，建議先確認裝備與逃生路線。
 
-### 寶石聚合物
+### <img class="item-icon" src="/savaru-site/items/gem_polymer.png" alt="" loading="lazy" />寶石聚合物
 
 右下材料槽可放寶石聚合物。它提供 +15% 成功率，並讓獻祭時間縮短 20%。若你要衝高成功率，這是優先選擇。
 
-### 灰燼
+### <img class="item-icon" src="/savaru-site/items/ash.png" alt="" loading="lazy" />灰燼
 
 右下材料槽也可放灰燼。灰燼提供 +5% 成功率，但不縮短時間。它較便宜，適合測試或不想投入寶石聚合物時使用。
 
@@ -79,7 +79,7 @@ sidebar:
 - 前所未有：召喚凋零怪與 20 到 30 隻凋零骷髏。
 - 汙染：召喚者死亡，掉落物消失，最大生命固定為 5。
 
-### 永恆
+### <img class="item-icon" src="/savaru-site/items/eternity.png" alt="" loading="lazy" />永恆
 
 永恆作為寶石祭品時額外提供 +50% 成功率。代價是失敗時會召喚終界龍。
 
@@ -97,23 +97,23 @@ sidebar:
 
 每把獨一無二武器都需要自己的專屬主祭品。把主祭品放在獻祭壇中央槽，再補上肉類供品、合格寶石與材料，才可以開始儀式。
 
-### 嗜魂者：迴盪之靈
+### <img class="item-icon" src="/savaru-site/items/echoing_spirit.png" alt="" loading="lazy" />嗜魂者：迴盪之靈
 
 迴盪之靈是召喚嗜魂者的主祭品。擊殺凋零骷髏時有 0.05% 機率掉落。掉率極低，建議先準備好長時間刷怪的配置。
 
-### 無名：沒有名號之冠
+### <img class="item-icon" src="/savaru-site/items/nameless_crown.png" alt="" loading="lazy" />無名：沒有名號之冠
 
 沒有名號之冠是召喚無名的主祭品。配方核心為龍息、永恆、獄髓碇與艾爾文魂石，完成後放入獻祭壇中央槽。
 
-### 白龍骨爪鐮刀：白龍骨
+### <img class="item-icon" src="/savaru-site/items/white_dragon_bone.png" alt="" loading="lazy" />白龍骨爪鐮刀：白龍骨
 
 白龍骨是召喚白龍骨爪鐮刀的主祭品。擊殺終界龍後有 5% 機率掉落。它是偏後期的稀有掉落，請在挑戰前準備足夠補給。
 
-### 黑金鋼石大劍：黑金鋼石
+### <img class="item-icon" src="/savaru-site/items/black_gold_steel.png" alt="" loading="lazy" />黑金鋼石大劍：黑金鋼石
 
 黑金鋼石是召喚黑金鋼石大劍的主祭品。配方需要永恆、巴巴迪斯結晶、獄髓碇、鐵錠、鑽石與烈焰粉。
 
-### 羅亞歐金斯的天空劍：天空之羽
+### <img class="item-icon" src="/savaru-site/items/sky_feather.png" alt="" loading="lazy" />羅亞歐金斯的天空劍：天空之羽
 
 天空之羽是召喚羅亞歐金斯的天空劍的主祭品。
 
@@ -121,7 +121,7 @@ sidebar:
 
 ### 新主祭品
 
-以下物品可放在獻祭壇中央槽。儀式成功時，主祭品會變成一件未鑑定裝備；品質由主祭品固定，部位會在指定類型中隨機挑選。
+以下物品可放在獻祭壇中央槽。儀式成功時，主祭品會變成一件裝備；品質由主祭品固定，部位會在指定類型中隨機挑選。
 
 ### 地獄石英
 

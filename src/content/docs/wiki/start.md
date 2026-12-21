@@ -12,4 +12,4 @@ title: 新手入門
 
 單人遊戲中，新人嚮導固定出現在距世界重生點 5 格的位置。
 
-取得未鑑定裝備後，先查看[鑑定與解構](../affixology/identification/)，再依[機制總覽](../affixology/)比較詞綴與稀有度。打算保留的裝備可用[強化石](../affixology/enhancement/)提升能力。
+伺服器會自動鑑定裝備。取得後可依[機制總覽](../affixology/)比較詞綴與稀有度。打算保留的裝備可用[強化石](../affixology/enhancement/)提升能力，也可以用[解構石](../affixology/identification/)登記詞綴。

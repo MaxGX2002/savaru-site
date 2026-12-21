@@ -34,27 +34,27 @@ sidebar:
 
 ### 階級 2
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 碎裂投擲 | **主動**　投擲武器攻擊目標，造成法術強度 ×1.4點傷害，並降低其盔甲，持續8秒。施法越久，投擲傷害越高，範圍更遠。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 8 秒<br>消耗條件 疲勞 0.3<br>學派 物理近戰<br>傷害 法術強度 ×1.4<br>碎甲 8 秒<br>範圍 12</details> |
-| 撒網 | **主動**　投擲一張加重的網，造成法術強度 ×0.1點傷害，並將目標固定在原地3秒。施法時間越長，網落地的力度越大，飛得越遠。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 疲勞 0.3<br>學派 物理近戰<br>傷害 法術強度 ×0.1<br>被捕獲 3 秒<br>範圍 10</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/rogues/throw.png" alt="" loading="lazy" /> | 碎裂投擲 | **主動**　投擲武器攻擊目標，造成法術強度 ×1.4點傷害，並降低其盔甲，持續8秒。施法越久，投擲傷害越高，範圍更遠。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 8 秒<br>消耗條件 疲勞 0.3<br>學派 物理近戰<br>傷害 法術強度 ×1.4<br>碎甲 8 秒<br>範圍 12</details> |
+| <img class="skill-icon" src="/savaru-site/skills/rogues/throw_net.png" alt="" loading="lazy" /> | 撒網 | **主動**　投擲一張加重的網，造成法術強度 ×0.1點傷害，並將目標固定在原地3秒。施法時間越長，網落地的力度越大，飛得越遠。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 疲勞 0.3<br>學派 物理近戰<br>傷害 法術強度 ×0.1<br>被捕獲 3 秒<br>範圍 10</details> |
 
 ### 階級 3
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 衝鋒 | **主動**　提升移速和擊退抗性，持續2秒<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>衝鋒 2 秒</details> |
-| 挫志怒吼 | **主動**　向附近敵人發出怒吼，降低其攻擊傷害，持續8秒，並造成少量傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 12 秒<br>消耗條件 疲勞 0.3<br>學派 物理近戰<br>傷害 法術強度 ×0.2<br>挫志 8 秒（增幅 1）<br>範圍 12</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/rogues/charge.png" alt="" loading="lazy" /> | 衝鋒 | **主動**　提升移速和擊退抗性，持續2秒<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>衝鋒 2 秒</details> |
+| <img class="skill-icon" src="/savaru-site/skills/rogues/shout.png" alt="" loading="lazy" /> | 挫志怒吼 | **主動**　向附近敵人發出怒吼，降低其攻擊傷害，持續8秒，並造成少量傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 12 秒<br>消耗條件 疲勞 0.3<br>學派 物理近戰<br>傷害 法術強度 ×0.2<br>挫志 8 秒（增幅 1）<br>範圍 12</details> |
 
 ### 階級 4
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 致死打擊 | **主動**　造成武器傷害並使目標流血，弱點傷害加成見特殊公式。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 15 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>武器傷害 ×3.7，另計弱點倍率<br>流血 6 秒（增幅 1）</details> |
-| 背水一戰 | **主動**　施法時站在原地，效果每疊加一層，你的最大生命值和擊退抗性都會增加，在4層時，增幅最高可達+100%。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 60 秒<br>消耗條件 疲勞 0.3<br>學派 生命法術強度<br>治療 法術強度 ×0.32<br>背水一戰（增幅 1）</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/rogues/mortal_strike.png" alt="" loading="lazy" /> | 致死打擊 | **主動**　造成武器傷害並使目標流血，弱點傷害加成見特殊公式。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 15 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>武器傷害 ×3.7，另計弱點倍率<br>流血 6 秒（增幅 1）</details> |
+| <img class="skill-icon" src="/savaru-site/skills/rogues/last_stand.png" alt="" loading="lazy" /> | 背水一戰 | **主動**　施法時站在原地，效果每疊加一層，你的最大生命值和擊退抗性都會增加，在4層時，增幅最高可達+100%。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 60 秒<br>消耗條件 疲勞 0.3<br>學派 生命法術強度<br>治療 法術強度 ×0.32<br>背水一戰（增幅 1）</details> |
 
 ### 階級 5
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 第二口氣 | **主動**　持續 12.5 秒，每 2 秒回復部分已損失的生命，並依最大生命獲得傷害吸收。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 30 秒<br>消耗條件 疲勞 0.5<br>學派 物理近戰<br>第二口氣 12.5 秒</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/lne_rogues/second_wind.png" alt="" loading="lazy" /> | 第二口氣 | **主動**　持續 12.5 秒，每 2 秒回復部分已損失的生命，並依最大生命獲得傷害吸收。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 30 秒<br>消耗條件 疲勞 0.5<br>學派 物理近戰<br>第二口氣 12.5 秒</details> |

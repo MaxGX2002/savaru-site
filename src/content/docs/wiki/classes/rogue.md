@@ -29,33 +29,33 @@ sidebar:
 
 ### 階級 1
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 偷襲 | **主動**　以精準的近戰攻擊打擊敵人，造成 1.5 倍傷害。若你處於隱蔽效果（隱形、消失……）之下，會消耗隱蔽以保證暴擊。若攻擊同時自然暴擊，則無視盔甲。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 6 秒<br>學派 物理近戰<br>傷害 法術強度 ×1.5<br>範圍 4</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/extraspellattributes/sneak_attack.png" alt="" loading="lazy" /> | 偷襲 | **主動**　以精準的近戰攻擊打擊敵人，造成 1.5 倍傷害。若你處於隱蔽效果（隱形、消失……）之下，會消耗隱蔽以保證暴擊。若攻擊同時自然暴擊，則無視盔甲。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 6 秒<br>學派 物理近戰<br>傷害 法術強度 ×1.5<br>範圍 4</details> |
 
 ### 階級 2
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 切割 | **主動**　進入戰鬥姿態，期間每次攻擊給予傷害加成，可堆疊9層。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 15 秒<br>消耗條件 疲勞 0.2<br>學派 物理近戰<br>切割（增幅 1）</details> |
-| 眩暈粉 | **主動**　眩暈周圍的敵人2秒。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 16 秒<br>消耗條件 疲勞 0.3<br>學派 物理近戰<br>眩暈 2 秒<br>範圍 5</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/rogues/slice_and_dice.png" alt="" loading="lazy" /> | 切割 | **主動**　進入戰鬥姿態，期間每次攻擊給予傷害加成，可堆疊9層。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 15 秒<br>消耗條件 疲勞 0.2<br>學派 物理近戰<br>切割（增幅 1）</details> |
+| <img class="skill-icon" src="/savaru-site/skills/rogues/shock_powder.png" alt="" loading="lazy" /> | 眩暈粉 | **主動**　眩暈周圍的敵人2秒。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 16 秒<br>消耗條件 疲勞 0.3<br>學派 物理近戰<br>眩暈 2 秒<br>範圍 5</details> |
 
 ### 階級 3
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 捕熊夾 | **主動**　在你周圍佈置3個陷阱，持續20秒。第一個踏入陷阱的敵人會觸發陷阱，受到依法術強度計算的傷害並被困住3秒。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 15 秒<br>消耗條件 疲勞 0.3<br>學派 雙持近戰<br>傷害 依法術強度計算<br>受困 3 秒</details> |
-| 暗影步 | **主動**　如同暗影般瞬移到目標身後。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>暗影步 1.5 秒<br>範圍 15</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/rogues/bear_trap.png" alt="" loading="lazy" /> | 捕熊夾 | **主動**　在你周圍佈置3個陷阱，持續20秒。第一個踏入陷阱的敵人會觸發陷阱，受到依法術強度計算的傷害並被困住3秒。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 15 秒<br>消耗條件 疲勞 0.3<br>學派 雙持近戰<br>傷害 依法術強度計算<br>受困 3 秒</details> |
+| <img class="skill-icon" src="/savaru-site/skills/rogues/shadow_step.png" alt="" loading="lazy" /> | 暗影步 | **主動**　如同暗影般瞬移到目標身後。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>暗影步 1.5 秒<br>範圍 15</details> |
 
 ### 階級 4
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 殘害 | **主動**　用兩隻手手持的武器撕碎你面前的一切。攻擊時，兩隻手手持的造成的傷害會疊加。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 疲勞 0.4<br>學派 雙持近戰</details> |
-| 消失 | **主動**　進入潛行狀態8秒，互動或受到傷害時效果消失。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 30 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>潛行 8 秒</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/rogues/mutilate.png" alt="" loading="lazy" /> | 殘害 | **主動**　用兩隻手手持的武器撕碎你面前的一切。攻擊時，兩隻手手持的造成的傷害會疊加。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 疲勞 0.4<br>學派 雙持近戰</details> |
+| <img class="skill-icon" src="/savaru-site/skills/rogues/vanish.png" alt="" loading="lazy" /> | 消失 | **主動**　進入潛行狀態8秒，互動或受到傷害時效果消失。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 30 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>潛行 8 秒</details> |
 
 ### 階級 5
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 舞動匕首 | **主動**　擲出一把在敵人之間彈射的匕首，造成法術強度 ×1.2 點傷害，並施加重創 5 秒。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 15 秒<br>消耗條件 疲勞 0.5<br>學派 物理近戰<br>傷害 法術強度 ×1.2<br>重傷 5 秒<br>範圍 26</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/lne_rogues/dancing_dagger.png" alt="" loading="lazy" /> | 舞動匕首 | **主動**　擲出一把在敵人之間彈射的匕首，造成法術強度 ×1.2 點傷害，並施加重創 5 秒。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 15 秒<br>消耗條件 疲勞 0.5<br>學派 物理近戰<br>傷害 法術強度 ×1.2<br>重傷 5 秒<br>範圍 26</details> |

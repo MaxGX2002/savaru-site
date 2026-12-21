@@ -1,6 +1,6 @@
-import { readFileSync, mkdirSync, writeFileSync, readdirSync } from 'node:fs'
+import { existsSync, readFileSync, mkdirSync, writeFileSync, readdirSync } from 'node:fs'
 // ponytail: _sources/ is local-only (gitignored); CI builds the committed pages as they are
-if (!(await import('node:fs')).existsSync('_sources')) process.exit(0)
+if (!existsSync('_sources')) process.exit(0)
 const read = file => readFileSync('_sources/' + file, 'utf8')
 const json = file => JSON.parse(read(file + '.json'))
 const pack = json('pack-zh_tw')
@@ -24,6 +24,10 @@ function school(id) {
   return pack['attribute.name.spell_power.'+key] || schools[key]
 }
 const item = id => pack['item.'+id.replace(':','.')] || ({arrow:'箭矢','minecraft:arrow':'箭矢','savaru_mana:mana':'法力'})[id] || id
+function skillIcon(id){
+  const path = 'skills/'+id.replace(':','/')+'.png'
+  return existsSync('public/'+path) ? '<img class="skill-icon" src="/savaru-site/'+path+'" alt="" loading="lazy" />' : '無'
+}
 function skill(node, cls) {
   const {spell:s,powerPerRank} = node.effects[0]
   const {cost={}, impacts=[], arrow_perks:arrow,deliver} = s
@@ -102,7 +106,7 @@ function skill(node, cls) {
   if(costs.length) stats.push('消耗條件 '+costs.join('、'))
   const schoolName = cls==='paladin'&&coefficients.length?'生命法術強度':school(s.school)
   if(schoolName && schoolName!=='—') stats.push('學派 '+schoolName)
-  return [s.name,'**'+(s.passive?'被動':'主動')+'**　'+desc+'<details><summary>等級與數值</summary>'+[...stats,...coefficients,...effects].join('<br>')+'</details>']
+  return [skillIcon(s.id),s.name,'**'+(s.passive?'被動':'主動')+'**　'+desc+'<details><summary>等級與數值</summary>'+[...stats,...coefficients,...effects].join('<br>')+'</details>']
 }
 const themes = [
 '投擲武器破甲，再以衝鋒接近目標','以箭矢標記敵人，也能召喚靈狼作戰','以彈跳箭矢攻擊多個目標，並用毒氣封鎖區域','以冰結射擊和冰凍彈幕牽制敵人，也能召喚北極熊','以悶燃箭點火，搭配爆炸物和近距射擊',
@@ -131,7 +135,7 @@ const overview = classes.map((c,index)=>{
   const notes = formulas.filter(line=>line.startsWith('- ')&&line.split(/[：「]/)[0].includes(c.zh))
   if(notes.length) body+='## 特殊公式\n\n'+notes.join('\n').replace('「箭雨」','「劍雨」（公式稱「箭雨」）').replace('卡利多風暴','卡利多的暴風').replace('烏祖因的毀滅','烏爾祖因的毀滅')+'\n\n'
   body+='## 技能\n\n從[天賦](../../growth/)學習職業技能。跨職學習會成為散人，無法學習大招。展開「等級與數值」查看學習成本、冷卻與係數。多段係數依命中順序列出。\n\n'
-  for(const [tier,nodes] of Object.entries(Object.groupBy(c.nodes,x=>x.tier))) body+='### 階級 '+tier+'\n\n'+table('技能名 效果與數值',nodes.map(x=>skill(x,c.id)))
+  for(const [tier,nodes] of Object.entries(Object.groupBy(c.nodes,x=>x.tier))) body+='### 階級 '+tier+'\n\n'+table('圖示 技能名 效果與數值',nodes.map(x=>skill(x,c.id)))
   page('classes/'+c.id,c.zh,index+1,body)
   return ['['+c.zh+'](./'+c.id+'/)',group,key]
 })
@@ -140,6 +144,22 @@ page('classes/index','職業總覽',0,'依主要戰鬥方式分組。點選職�
 const {rules:r,affixes} = json('affixes-full')
 const {wingEffects,wingPoolsByEquipment,overflow,earthKing,inscriptions,gems} = json('affixes-special')
 const affixItem = id => pack['item.savaru_affixes.'+id]
+const icons = new Map(readdirSync('public/items').map(file=>{
+  const id = file.slice(0,-4)
+  return [affixItem(id) || pack['block.savaru_affixes.'+id] || ({anvil:'鐵砧',inscription_proof:'銘刻之証'})[id],file]
+}))
+function icon(name){
+  const file = icons.get(name)
+  return file ? '<img class="item-icon" src="/savaru-site/items/'+file+'" alt="" loading="lazy" />' : ''
+}
+// 3.16.18 ModItems、weapon_attributes 與 UniqueItemHelper。排除讀取時移除的 bonus_damage。
+const weaponStats = {
+  [affixItem('soul_eater')]: [66,1.0,1.2,{true_damage:50, execute_pct:20, lifesteal:10, crit_chance:50, crit_damage:500, armor_pen_flat:10, armor_pen_pct:40, res_pen_flat:5, res_pen_pct:20}],
+  [affixItem('noname')]: [35,1.2,0.5,{arcblade:1, max_hp_pct:5, armor_steal:50, crit_chance:25, crit_damage:1250, armor_pen_flat:10, armor_pen_pct:15, greedlife:1, berserk:1}],
+  [affixItem('white_dragon_scythe')]: [95,0.7,1.5,{weapon_mrpg_bleeding_chance:80, vulnerability:100, vulnerability_armor:40, vulnerability_damage:3450, greedlife:1, armor_pen_flat:10, armor_pen_pct:100, res_pen_flat:10, res_pen_pct:100, crit_chance:100, crit_damage:1240}],
+  [affixItem('black_gold_greatsword')]: [85,0.5,2.5,{armor_pen_flat:20, armor_pen_pct:100, res_pen_flat:10, res_pen_pct:100, greedlife:1, berserk:1, execute_pct:15, true_damage:80}],
+  [affixItem('sky_sword')]: [55,1.4,0.5,{greedlife:1, arcblade:1, mana_blade:250, mana_burst:125, staff_spell_damage_pct:800, staff_crit_damage:450, staff_crit_chance:45, armor_trailblazer:1, res_pen_pct:100}],
+}
 const slots = {MELEE_WEAPON:'近戰武器',RANGED_WEAPON:'遠程武器',STAFF:'法杖',SHIELD:'盾牌',HELMET:'頭盔',CHESTPLATE:'胸甲',LEGGINGS:'護腿',BOOTS:'靴子',ACCESSORY:'飾品'}
 const wingRules = '近戰武器、遠程武器、法杖、盾牌與防具須為無與倫比以上的複製品。飾品須有 SS 或 SSS 潛力，並備妥 12 個灌注模具與 10 顆超越的強化石。成功後裝備變為奇異，詞綴數值 ×1.5，可突破上限，並從對應列表抽取一種添翼效果。'
 page('affixology/wing-effects','添翼效果列表',5.5,wingRules+'\n\n'+Object.entries(slots).map(([slot,label])=>
@@ -152,6 +172,14 @@ const overflowTable = table(['詞綴','來源','轉換成','每 1% 換算','疊�
   a.operation==='最終乘算'?pct(a.effectivePerPoint):num(a.effectivePerPoint),a.operation
 ]))
 // spell_assignments 與 spell 的順序、冷卻秒數。共用招式沿用整合包語系。
+// 正式版 spell_assignments 技能列順序
+const weaponSpells = {
+  [affixItem('black_gold_greatsword')]: ["savaru_affixes:bg_triple_slash","savaru_affixes:bg_charge_slash","savaru_affixes:bg_skyward_strike","savaru_affixes:bg_spinning_slash"],
+  [affixItem('noname')]: ["savaru_affixes:noname_flurry","savaru_affixes:noname_cleave","savaru_affixes:noname_smash","savaru_affixes:noname_vaulting_slam"],
+  [affixItem('sky_sword')]: ["savaru_affixes:sky_sword_feather","savaru_affixes:sky_sword_vortex","savaru_affixes:sky_sword_flight","savaru_affixes:sky_sword_destiny"],
+  [affixItem('soul_eater')]: ["savaru_affixes:soul_eater_skyward_strike","savaru_affixes:soul_eater_cleave","savaru_affixes:soul_eater_flurry","savaru_affixes:soul_eater_swipe"],
+  [affixItem('white_dragon_scythe')]: ["savaru_affixes:white_dragon_scythe_whirlwind","savaru_affixes:white_dragon_scythe_swipe","savaru_affixes:white_dragon_scythe_cleave","savaru_affixes:white_dragon_scythe_ground_slam"],
+}
 const moves = {
   嗜魂者:[['升天斬','向前上挑，擊飛前方敵人。',3],['切割','旋身斬擊周圍敵人。',3],['連擊','向前連續揮出兩次斬擊。',3],['滑動','向前滑行並連續揮砍，沿途同一目標只受一次命中。',3]],
   無名:[['連擊','向前連續揮出兩次斬擊。',1],['切割','旋身攻擊周圍敵人。',4],['猛擊','重擊前方敵人並擊退，使其暫時無法使用護盾與物品。',2],['第四式（譯名未確認）','躍起後落地重擊，對範圍內的敵人造成近戰傷害並擊退。',3]],
@@ -160,7 +188,7 @@ const moves = {
   羅亞歐金斯的天空劍:[['sky_sword_feather',5],['sky_sword_vortex',5],['sky_sword_flight',0.3],['sky_sword_destiny',17]]
 }
 function uniqueGuide(){
-  const intro = '五把武器各有一個被動、一個右鍵主動技能，以及技能列上的四式。各武器的招式表列出施放效果與冷卻秒數。\n\n'+
+  const intro = '五把武器各有一個被動、一個右鍵主動技能，以及技能列上的四式。招式表列出施放效果與冷卻秒數。展開下方數值可查看武器設定，攻擊參數尚未計入材質與角色加成。\n\n'+
     '- **取得**　將主祭品放入[獻祭壇](../sacrifice/)中央，再放入肉類、寶石與材料。每個世界每種武器只能有一把。重複拾取的副本會消失，原件自然消失或掉入虛空後可重新獻祭。\n'+
     '- **強化與轉移**　可強化，內建詞綴與數值固定。轉入的詞綴數值乘以 10。\n'+
     '- **寶石**　八個插槽只接受褪色的寶石，鑲嵌後按污染品質的五倍效果計算。'
@@ -169,15 +197,27 @@ function uniqueGuide(){
     const [heading,...parts] = section.split('\n### ')
     const name = heading.split('\n')[0].trim()
     const find = prefix => parts.find(p=>p.startsWith(prefix)).split('\n').slice(1).join('\n').trim()
-    const stats = find(name==='嗜魂者'?'內建詞綴':'基礎與內建詞綴').replace(/^.*固定詞綴.*$/m,'').trim()
+    const [attack,speed,reach,values] = weaponStats[name]
+    const stats = '攻擊參數 '+attack+'　·　攻速 '+speed+'　·　攻擊距離加成 +'+reach+' 格\n\n'+
+      Object.entries(values).map(([id,value])=>{
+        const a = affixes.find(x=>x.id===id)
+        const binary = !a.percent && a.min===1 && a.max===1
+        return '- '+a.zh+(binary?'':' '+value+(a.percent?'%':''))
+      }).join('\n')
+    const offering = find('獻祭主祭品').split('需要把')[1].split('放入')[0]
     const skills = parts.filter(p=>/^(被動|主動|白龍的獵爪|食魂|無名的王者|天與罰)/.test(p)).map(p=>
       p.trim().replace(/^(.+)\n/,'**$1**\n').replace('2.1.0 調整：','').replace(/^訣竅：.*|^冷卻中再次.*|^這是常駐效果.*/gm,'').trim())
-    const rows = moves[name].map(([id,desc,cd])=>{
+    for(const i of [skills.findIndex(x=>x.startsWith('**被動')),skills.findIndex(x=>x.startsWith('**主動'))]){
+      if(i>=0) skills[i]=skills[i].replace('**\n','**　圖示：無\n')
+    }
+    if(name===affixItem('white_dragon_scythe')) skills.splice(1,0,pack['tooltip.savaru_affixes.white_dragon_scythe.passive_l4'])
+    const rows = moves[name].map(([id,desc,cd],i)=>{
+      const image = skillIcon(weaponSpells[name][i])
       const key = 'spell.savaru_affixes.'+id
-      return cd==null ? [pack[key+'.name'],pack[key+'.description'],desc] : [id,desc,cd]
+      return cd==null ? [image,pack[key+'.name'],pack[key+'.description'],desc] : [image,id,desc,cd]
     })
-    return '\n\n## '+name+'\n\n**主祭品**　'+find('獻祭主祭品').split('需要把')[1].split('放入')[0]+
-      '\n\n'+skills.join('\n\n')+'\n\n**專屬四式**\n\n'+table(['招式','效果','冷卻（秒）'],rows)+
+    return '\n\n## '+name+'\n\n**主祭品**　'+icon(offering)+offering+
+      '\n\n'+skills.join('\n\n')+'\n\n**專屬四式**\n\n'+table(['圖示','招式','效果','冷卻（秒）'],rows)+
       '<details><summary>查看基礎數值與固定詞綴</summary>\n\n'+stats+'\n\n</details>'
   }).join('')
 }
@@ -198,24 +238,59 @@ const gemEntries = Object.entries(gems).filter(([k])=>k.startsWith('tooltip.sava
   .map(([k,v])=>[k.split('.').slice(3),v.replaceAll('%s%%','一定比例的').replace(' +%s','')])
 const categories = {weapon:'武器',ranged:'遠程',staff:'法杖',armor:'盔甲',accessory:'飾品',shield:'盾牌'}
 const specialItems = {barbadis:'barbadis_crystal',meri:'meri_blade_shard',elven:'elven_soulstone',eternity:'eternity'}
-const gemList = '## 特殊寶石與飾品效果\n\n'+table('寶石 部位 效果',gemEntries.flatMap(([[type,id,slot],v])=>{
-  if(type==='special') return [[affixItem(specialItems[id]),categories[slot] || (slot==='melee'?'近戰武器':'通用'),v]]
-  if(type==='accessory' && id!=='barbadis_crystal') return [[affixItem(id),'飾品','提高'+v]]
+// GemEffects.describe，依 GemSlotType 排列。數值為精雕細琢的寶石，未套用共鳴與束縛。
+const gemSlots = ['近戰武器','遠程武器','法杖','頭盔','胸甲','護腿','靴子','盾牌','飾品']
+const basicGems = {
+  hex_radiance: ["base_damage:0.5","on_hit_damage:2","all_spell_power:10%","damage_taken_reduction:4%","armor_power:2","resistance_up:3%","attack_speed:4%","cs_crit_damage:1%","cs_crit_damage:1%"],
+  welt_wrath: ["weakpoint_damage:5%","damage_to_zombies:15%","spell_crit:17.5%","weakpoint_hit:1%","knockback_resistance:8%","evasion:4%","move_speed:5%","max_health:5%","max_health:5%"],
+  ragnarok: ["damage_vs_no_resist:10%","pin_arrow_damage:15%","lightning_fire_spell_damage:20%","rage_power:8%","healing_received:8%","luck:1","jump_height:8%","magic_crit_chance:5%","magic_crit_chance:5%"],
+  earth_breath: ["knockback:0.4","arrow_potion_effect:15%","nature_frost_earth_air_spell_damage:20%","special_ore_rate:3%","natural_regen:8%","armor:2","step_height:0.5","all_spell_power:6%","all_spell_power:6%"],
+  bol_crystal: ["weakpoint_hit:0.75%","bounce_count:1","arcane_heal_soul_spell_damage:10%","enchantment_effect:8%","health:4","cs_crit_chance:1.5%","affix_effect:2.5%","armor:1","armor:1"],
+  azka_remnant: ["res_pen:8%","damage_to_arthropods:15%","spell_haste:10%","exp:25%","extra_loot:5%","extra_health:2.5","frost_walker_range:1","attack_damage:2.5%","attack_damage:2.5%"],
+}
+const gemGrades = {"lifeless":0.0,"faded":0.5,"common":0.75,"crafted":1.0,"vibrant":1.05,"rare":1.1,"clear":1.15,"ancient":1.2,"renowned":1.25,"flawless":1.3,"unprecedented":1.5,"corrupted":2.0}
+const basicList = '## 基礎寶石與裝備部位\n\n下表依遊戲內寶石提示列出「精雕細琢的」品質（×1）的單顆效果，尚未計入共鳴、束縛或特殊插槽。其他品質請將數值乘以[品質倍率](#品質與共鳴)。彈射次數與冰霜行者範圍在提示中四捨五入，最低顯示 1。\n\n'+
+  Object.entries(basicGems).map(([id,entries])=>{
+    const name = affixItem(id)
+    return '### '+name+'\n\n'+table('裝備部位 鑲嵌效果',entries.map((entry,i)=>{
+      const [key,value] = entry.split(':')
+      const label = pack['tooltip.savaru_affixes.gem.label.'+key].replace('Rage Power','狂暴能量')
+      return [gemSlots[i],label.replace('%s',value)]
+    }))
+  }).join('')+
+  '近戰武器上的阿茲卡遺骸除了提示列出的抗性穿透，程式還會加 1 點攻擊傷害。諸神黃昏寶石的提示寫「對無抗性目標增傷」，裝備屬性則直接加成攻擊傷害。兩者的實際傷害尚未在遊戲內測量。\n\n'
+const gemList = basicList+'## 特殊寶石與飾品效果\n\n'+table('寶石 部位 效果',gemEntries.flatMap(([[type,id,slot],v])=>{
+  if(type==='special') return [[icon(affixItem(specialItems[id]))+affixItem(specialItems[id]),categories[slot] || (slot==='melee'?'近戰武器':'通用'),v]]
   return []
 }))+'## 寶石來源\n\n'+gemEntries.filter(([[type]])=>/^obtain_(aggregate|boss|hostile)$/.test(type)).map(([,v])=>'- '+v.replace(/^• /,'')).join('\n')+
-  '\n\n## 品質與共鳴\n\n'+gemEntries.filter(([[type]])=>type==='rarity').map(([,v])=>v).join('、')+
+  '\n\n## 品質與共鳴\n\n'+table('品質 倍率',Object.entries(gemGrades).map(([key,v])=>[pack['tooltip.savaru_affixes.gem.rarity.'+key],'×'+v]))+
   '\n\n'+gemEntries.filter(([[type]])=>/_bonus$|^corrupted_penalty$|^restricted_once$/.test(type)).map(([,v])=>'- '+v).join('\n')
 const changes = read('affix-latest-changes.md').replace('唯一（獨一無二）','獨一無二').replaceAll('唯一裝備','獨一無二裝備').split(/\r?\n/).slice(1)
 
 const rarityName = k => ({優良:'罕見',超越:'超乎想像',唯一:'獨一無二'})[k] || k
 const rarities = Object.entries(r.valueMultiplierByRarity)
 const name = id => affixes.find(x=>x.id===id)?.zh || pack['affix.savaru_affixes.'+id] || id
-const overviewText = '先在神話範圍內隨機取值，乘以裝備類別倍率，再乘以稀有度倍率。奇異可以突破上限。獨一無二裝備使用固定值。\n\n'+
+const overviewText = '正式版 v3.3.4 · 詞綴學 3.16.18。一般裝備先依部位選出可抽取的詞綴，再依權重抽取。重複、互斥或不符合條件的詞綴會被排除，實際條數可能少於下表。獨一無二裝備使用固定詞綴。\n\n'+
   table('稀有度 詞綴條數 數值倍率',rarities.map(([k,v])=>[rarityName(k),r.affixCountByRarity[k],'×'+v]))+
+  '## 潛力與數值\n\n有潛力的裝備先將詞綴基礎上限乘以類別倍率，遠程武器再套用弓的上限。接著乘以稀有度倍率，再按下表抽取實際比例。最大生命值傷害與群毒在奇異以下不乘稀有度倍率。固定效果不抽取潛力比例。\n\n'+
+  table('潛力 上限的百分比',[['F','0～10%'],['E','0～20%'],['D','0～30%'],['C','25～50%'],['B','40～60%'],['A','65～85%'],['S','80～90%'],['SS','90～100%'],['SSS','100%']])+
+  '例如神話武器的弱點命中率上限為 10%，A 潛力抽到的數值介於 6.5% 與 8.5% 之間。法力上限詞綴另有單條限制，固定值最多 50，百分比最多 30%。\n\n'+
   '## 類別倍率\n\n'+table('詞綴 類別 倍率',Object.entries(r.categoryScale).flatMap(([id,scales])=>Object.entries(scales).map(([k,v])=>[id==='vulnerabilityGroup'?'易傷系列':name(id),k,'×'+v])))+
   '## 弓的上限\n\n'+table('詞綴 上限',Object.entries(r.bowMax).map(([id,v])=>[name(id),v+(affixes.find(x=>x.id===id)?.percent?'%':'')]))+
   '## 裝備調整\n\n'+changes.slice(6,10).join('\n')+'\n- 舊裝備讀取時會移除'+r.removedAffixes.map(name).join('、')+'。\n\n## 詞綴列表\n\n'+Object.entries(categories).map(([id,label])=>'['+label+'](./'+id+'/)' ).join(' · ')
-page('affixology/index','機制總覽',0,overviewText)
+const tools = [
+  ['鐵砧','enhancement','強化裝備，也可用解構石登記或刻入詞綴。'],
+  ['解構石','identification','從來源裝備登記一條隨機詞綴。'],
+  ['灌注台','infusion','將模具、裝備和材料依序放入三個槽位。'],
+  ['灌注模具','infusion','放入灌注台左槽。'],
+  ['破咒石','infusion','放入右槽，選擇要移除的負面詞綴。'],
+  ['銘刻之証','inscriptions','用來在符合類型的裝備上鑲嵌銘刻。'],
+  ['獻祭壇','sacrifice','放入主祭品與供品，進行獻祭。'],
+  ['建構魔方','enhancement','設計專屬裝備的外觀與類型。'],
+  ['構造解析台','enhancement','解析材料，提升專屬裝備。'],
+  ['超越改裝台','enhancement','改裝專屬裝備的技能、銘刻或類別。']
+]
+page('affixology/index','機制總覽',0,overviewText+'\n\n## 工具與工作方塊\n\n'+table('名稱 用途',tools.map(([label,path,use])=>[icon(label)+'['+label+'](./'+path+'/)',use])))
 const effects = {
   crit_chance:'提高攻擊命中弱點的機率。',crit_damage:'命中弱點時提高傷害。',lifesteal:'命中時依造成的傷害回復自身生命。',true_damage:'命中時追加無視防禦的傷害。',
   armor_pen_flat:'攻擊時忽略固定點數的護甲。',armor_pen_pct:'攻擊時忽略目標一定比例的護甲。',res_pen_flat:'攻擊時忽略固定點數的抗性。',res_pen_pct:'攻擊時忽略目標一定比例的抗性。',
@@ -231,34 +306,52 @@ function describe(a){
   if(effects[a.id]) return effects[a.id]
   if(a.id.startsWith('accessory_wtrpg_')) return '裝備後提高'+a.zh.replace('印記強度（全）','所有印記的強度')+'。'
   if(!a.desc) return '裝備後按'+(a.percent?'比例':'固定點數')+'提高'+(a.id.startsWith('shield_saint')?'最大生命':a.zh.split('（')[0].replace('提升',''))+'。'
-  return a.desc.replace(/，需[^，（）]*模組/g,'').replace(/^（(.*)）$/,'$1')
+  return a.desc.replace(/[，；]需[^（）]*模組/g,'').replace(/[，；]需 Savaru's Mana[^）]*/g,'').replace('More RPG Classes ','').replace(' mana','法力').replace(/^（(.*)）$/,'$1')
 }
+// 正式版 3.16.18 AffixHelper.rollAffixes 與 AffixRules.filterPool，依可抽取的裝備分組。
+const pools = [
+  ['weapon ranged', 'crit_chance crit_damage'],
+  ['weapon', 'lifesteal true_damage armor_pen_flat armor_pen_pct wither weakness frailty overheal durability_bonus durability_nocost armor_steal res_pen_flat res_pen_pct max_hp_pct cur_hp_pct execute_flat execute_pct attack_speed burn arcblade berserk greedlife wenwu thorn_cleaver armor_trailblazer true_sword poison_aoe mana_blade mana_on_hit mana_burst weapon_multistrike_chance weapon_multistrike_count weapon_multistrike_damage'],
+  ['ranged', 'magic_arrow piercing_path draw_speed lifeshot hunter_mark luminous_arrow finisher_shot ricochet pin_arrow reserve'],
+  ['armor', 'armor_protection_flat armor_protection_pct armor_toughness_flat armor_toughness_pct armor_hardened armor_bulletproof armor_fire_resist armor_adapt_dmg armor_adapt_dur armor_adapt_lvl armor_heavy armor_warrior armor_berserker_crit_chance armor_berserker_crit_dmg armor_cs_crit_chance_pct armor_cs_crit_chance_flat armor_cs_crit_dmg armor_saint_flat armor_saint_pct armor_grace armor_regen_flat armor_regen_pct armor_limiter_flat armor_limiter_pct armor_chest_thorns armor_chest_flame_steel armor_chest_charged_burst armor_chest_shield armor_spell_power armor_spell_crit_chance armor_spell_crit_damage armor_spell_resistance armor_spell_nature armor_spell_arcane armor_spell_fire armor_spell_frost armor_spell_lightning armor_spell_soul armor_spell_earth armor_spell_air armor_spell_haste armor_ranged_damage armor_roll_count armor_roll_recharge armor_evasion armor_mrpg_rage armor_mrpg_air_fuse armor_mrpg_arcane_fuse armor_mrpg_earth_fuse armor_mrpg_fire_fuse armor_mrpg_frost_fuse armor_mrpg_healing_fuse armor_mrpg_dmg_reflect armor_mrpg_lifesteal armor_mrpg_spell_vampire armor_wtrpg_aard armor_wtrpg_axii armor_wtrpg_igni armor_wtrpg_sign armor_wtrpg_quen armor_wtrpg_yrden armor_wtrpg_adrenaline armor_spell_blood armor_spell_holy armor_spell_shadow armor_spell_unholy armor_spell_water armor_roll_distance armor_mana_damage_reduction armor_mind_over_matter armor_mindbarrier armor_esa_physique armor_esa_finesse armor_esa_attunement armor_esa_defiance armor_esa_glancing_blow armor_esa_spell_suppression armor_esa_serenity armor_esa_reabsorption armor_esa_recoup armor_esa_recoup_absorb armor_esa_reabsorb_cap magic_blood magic_explosion magic_skates'],
+  ['weapon ranged staff shield armor accessory', 'mana_flat mana_pct spell_cooldown_pct mana_cost_pct rune_scholar rune_apprentice non_equivalent mana_regen_pct'],
+  ['staff', 'staff_spell_damage_pct staff_armor_pen_flat staff_armor_pen_pct staff_crit_chance staff_crit_damage staff_haste staff_nature_damage staff_arcane_damage staff_fire_damage staff_frost_damage staff_lightning_damage staff_soul_damage staff_earth_damage staff_air_damage staff_healing_bonus staff_magic_overflow staff_spell_leech staff_burst staff_demon_whisper append_strike weapon_pierce_chance weapon_chain_lightning_chance weapon_chain_lightning_count weapon_frost_nova_chance weapon_fire_tornado_chance weapon_arcane_rupture_chance weapon_arcane_rupture_damage weapon_soul_link_chance weapon_soul_link_damage weapon_mrpg_bleeding_chance weapon_mrpg_burning_chance weapon_mrpg_freeze_chance weapon_mrpg_poison_chance weapon_mrpg_stagger_chance weapon_mrpg_stun_chance'],
+  ['weapon ranged staff armor accessory', 'vulnerability vulnerability_armor'],
+  ['weapon ranged staff', 'vulnerability_spell_crit_damage vulnerability_damage'],
+  ['accessory', 'accessory_protection_flat accessory_protection_pct accessory_toughness_flat accessory_toughness_pct accessory_warrior accessory_berserker_crit_chance accessory_berserker_crit_dmg accessory_hardened accessory_bulletproof accessory_fire_resist accessory_heavy accessory_wtrpg_aard accessory_wtrpg_axii accessory_wtrpg_igni accessory_wtrpg_sign accessory_wtrpg_quen accessory_wtrpg_yrden accessory_wtrpg_adrenaline'],
+  ['shield', 'shield_saint_flat shield_saint_pct shield_grace shield_regen_flat shield_regen_pct'],
+].map(([classes,ids])=>[classes.split(' '),new Set(ids.split(' '))])
 for(const [idx,[id,label]] of Object.entries(categories).entries()){
-  const rows = affixes.filter(a=>a.category===id).map(a=>{
+  const allowed = pools.filter(([classes])=>classes.includes(id)).map(([,ids])=>ids)
+  const rows = affixes.filter(a=>allowed.some(ids=>ids.has(a.id))).map(a=>{
     const notes = []
-    if(a.mythicOnly) notes.push('神話限定')
-    if(a.id.startsWith('vulnerability')) notes.push('易傷系列：盔甲 ×1.5、飾品 ×0.5、武器與法杖 ×1')
-    if(id==='accessory'&&a.id==='spell_cooldown_pct') notes.push('飾品 ×0.5（1～5%），上限 10%')
-    if(id==='ranged'&&r.bowMax[a.id]!=null) notes.push('弓上限 '+r.bowMax[a.id]+(a.percent?'%':''))
-    const range = v => [...new Set([a.min,a.max])].map(x=>num(x*v)+(a.percent?'%':'')).join('～')
+    if(a.mythicOnly) notes.push('神話以上')
+    if(a.id.startsWith('armor_chest_')) notes.push('胸甲專屬')
+    const scale = a.id.startsWith('vulnerability') ? (id==='armor'?1.5:id==='accessory'?0.5:1) :
+      id==='accessory' && a.id==='spell_cooldown_pct' ? 0.5 : 1
+    const cap = Math.min(a.max*scale,id==='ranged' ? r.bowMax[a.id]??Infinity : Infinity)
     const fixed = r.fixedOnNormalRarities.includes(a.id)
-    const bands = rarities.filter(([k])=>k!=='唯一'&&(!a.mythicOnly||k==='神話')).map(([k,v])=>rarityName(k)+' '+(fixed&&k!=='奇異'?(a.id==='max_hp_pct'?'固定 1%':'固定 '+range(1)):range(v)))
+    const display = v => num(Math.min(v,a.id==='mana_flat'?50:a.id==='mana_pct'?30:Infinity))+(a.percent?'%':'')
+    const bands = rarities.filter(([k])=>k!=='唯一'&&(!a.mythicOnly||['神話','超越','無與倫比','奇異'].includes(k))).map(([k,v])=>
+      rarityName(k)+' '+display(cap*(fixed&&k!=='奇異'?1:v)))
     const title = a.zh.replace(/（(?:提升攻速|2秒|傷害轉為|半血|HP≥|每條附魔).*$/,'')
-    const detail = a.min===1 && a.max===1 && !a.percent ? '' : '<details><summary>各稀有度範圍</summary>'+bands.join('<br>')+'</details>'
-    return '<div class="affix"><strong>'+title+'</strong><p>'+describe(a)+'</p><small>神話 '+(detail?range(1):'固定效果')+'　·　權重 '+a.weight+'</small>'+(notes.length?'<p>'+notes.join('；')+'</p>':'')+detail+'</div>'
+    const detail = a.min===1 && a.max===1 && !a.percent ? '' : '<details><summary>各稀有度上限</summary>'+bands.join('<br>')+'</details>'
+    return '<div class="affix" data-affix="'+a.id+'"><strong>'+title+'</strong><p>'+describe(a)+'</p><small>'+(detail?'神話上限 '+display(cap):'固定效果')+'　·　權重 '+a.weight+'</small>'+(notes.length?'<p>'+notes.join('；')+'</p>':'')+detail+'</div>'
   })
-  page('affixology/'+id,label+'詞綴列表',30+idx,'各卡片列出神話的基礎範圍。展開可比較不同稀有度的數值，尚未套用[類別倍率與弓上限](../)。權重越高，在同一批候選詞綴中越容易抽到。獨一無二裝備使用固定詞綴。\n\n<div class="affixes">\n'+rows.join('\n')+'\n</div>\n\n'+(id==='shield'?'## 特殊盾牌詞綴：'+earthKing.zh+'\n\n**'+earthKing.effectZh+'**\n\n- '+earthKing.rules.join('\n- '):''))
+  page('affixology/'+id,label+'詞綴列表',30+idx,'列出此類裝備可抽取的詞綴。上限已計入裝備類別與弓的限制，實際數值依[潛力比例](../)抽取。法力上限詞綴先抽取再套用單條限制。權重越高，在同一批候選詞綴中越容易抽到。獨一無二裝備使用固定詞綴。\n\n<div class="affixes">\n'+rows.join('\n')+'\n</div>\n\n'+(id==='shield'?'## 特殊盾牌詞綴：'+earthKing.zh+'\n\n**'+earthKing.effectZh+'**\n\n- '+earthKing.rules.join('\n- '):''))
 }
 const entries = 'affix-guidebook/entries/'
 function guide(folder) {
   return readdirSync('_sources/'+entries+folder).filter(f=>f.endsWith('.json')).map(f=>JSON.parse(read(entries+folder+'/'+f))).sort((a,b)=>a.sortnum-b.sortnum).map(entry=>{
     if(['所有銘刻一覽','強化石'].includes(entry.name)) return ''
-    const pages = entry.pages.filter(p=>p.text).map(p=>{
-      let text = p.text.replaceAll('\\n','\n').replace(/\$\(br2?\)/g,'\n\n').replaceAll('$(li)','\n- ').replace(/\$\([^)]*\)/g,'').replaceAll('<','&lt;').replaceAll('>','&gt;').replace('每次解析固定有 70% 失敗率','解析基本失敗率為 70%').replaceAll('催化欄','催化槽')
-      if (folder==='unique') text = text.replace(/^- 傷害加成 .*$/gm,'').trim()
+    const pages = entry.pages.filter(p=>p.text && !['法杖寶石屬性','飾品寶石補充'].includes(p.title)).map(p=>{
+      let text = p.text.replace(/§[0-9a-fk-or]/gi,'').replaceAll('\\n','\n').replace(/\$\(br2?\)/g,'\n\n').replaceAll('$(li)','\n- ').replace(/\$\([^)]*\)/g,'').replaceAll('<','&lt;').replaceAll('>','&gt;').replace('每次解析固定有 70% 失敗率','解析基本失敗率為 70%').replaceAll('催化欄','催化槽')
       text = text.replace('法杖寶石會直接掛上屬性修飾符','鑲嵌在法杖上時，以下寶石直接提高對應屬性').replace('飾品寶石也會吃到法術屬性','鑲嵌在飾品上時，各寶石提供以下加成').replace('造成巨額爆炸傷害','造成 1,500 點爆炸傷害').replace('5%轉化','5% 轉化').replace('最大生命 1% + 攻擊 × 2','目標最大生命 1% + 自身最大生命 2%').replace('若標記範圍內','若 3 格內').replaceAll('-&gt;','→')
-        .replace(/^鑑定完成後.*/gm,'').replace(/^(?:本章介紹|這讓模組非常|若模組包中有對應|灰燼不是單純).*$/gm,'').replace('（見下頁）','').replace('下一頁會提供三種選擇','接著選擇改裝類別').replace('3.0.0 新增以玩家自製武器為核心的專屬裝備路線。','使用建構魔方設計武器，再到構造解析台解析材料。')
-      return (p.title&&p.title!==entry.name&&p.title!=='鑑定補充'?'### '+p.title+'\n\n':'')+text.trim()
+        .replace('（未鑑定裝備無法強化）','').replaceAll('已鑑定且','').replaceAll('已鑑定','')
+        .replace('先完成鑑定、強化與寶石','先強化裝備並鑲嵌寶石').replace('在鑑定、重鑄','在取得、重鑄')
+        .replace(/^- 裝備已經鑑定。$/gm,'').replaceAll('未鑑定裝備','裝備').replace('拿到後仍需用鑑定流程揭露詞綴；','')
+        .replace(/^(?:本章介紹|這讓模組非常|若模組包中有對應|灰燼不是單純).*$/gm,'').replace('（見下頁）','').replace('下一頁會提供三種選擇','接著選擇改裝類別').replace('3.0.0 新增以玩家自製武器為核心的專屬裝備路線。','使用建構魔方設計武器，再到構造解析台解析材料。')
+      return (p.title&&p.title!==entry.name?'### '+p.title+'\n\n':'')+text.trim()
     })
     return pages.length?('## '+entry.name+'\n\n'+pages.join('\n\n'))
       .replace('3.0.0 總覽','自製武器').replaceAll('精熟值','精熟度').replaceAll('唯一武器','獨一無二武器').replaceAll('超越強化石','超越的強化石').replaceAll('墮落品質','污染品質').replaceAll('褪色寶石','褪色的寶石')
@@ -266,7 +359,7 @@ function guide(folder) {
   }).join('\n\n')
 }
 const topics = [
- ['identification','鑑定',['identification']],
+ ['identification','裝備與解構石',[],'伺服器會自動鑑定裝備。取得裝備後，直接查看稀有度與詞綴，再決定要[強化](../enhancement/)或保留詞綴。\n\n## 解構石\n\n1. 在鐵砧放入來源裝備與解構石，隨機登記一條詞綴。\n2. 查看解構石上標示的詞綴與適用部位，選擇相同類型、對應部位的目標裝備。\n3. 把目標裝備與已登記的解構石放上鐵砧，確認輸出結果後再取出。\n\n若無法刻入，先檢查目標裝備是否已有相同詞綴，再確認[轉移上限與束縛](../transfer/)。'],
  ['enhancement','強化與構造解析台',['enhancement','construction'],changes[5].replace('催化欄','催化槽')],
  ['infusion','灌注',['infusion']],
  ['transfer','轉移',[],['在鐵砧上用[解構石](../identification/)登記來源裝備的隨機詞綴，再刻入對應部位的同類裝備。操作前先檢查目標裝備的束縛與剩餘欄位。\n',changes[1],changes[3],'- 鑲嵌束縛：'+pack['binding.savaru_affixes.socketing.desc'],'- 轉移束縛：'+pack['binding.savaru_affixes.transfer.desc'],changes[4]].join('\n')],
@@ -283,4 +376,10 @@ const topics = [
  ])],
  ['sacrifice','獻祭',['sacrifice']],['commands','指令',['commands']]
 ]
-topics.forEach(([id,title,folders,lead=''],i)=>page('affixology/'+id,title,i+1,[lead,...folders.map(guide)].join('\n\n')))
+topics.forEach(([id,title,folders,lead=''],i)=>{
+  const body = [lead,...folders.map(guide)].join('\n\n')
+    .replace(/^(#{2,3} )(.+)$/gm,(_,prefix,label)=>prefix+icon(label.split('：').at(-1))+label)
+    .replace('新道具「強化成功券」',icon('強化成功券')+'強化成功券')
+    .replace('製作銘刻之証：',icon('銘刻之証')+'製作銘刻之証：')
+  page('affixology/'+id,title,i+1,body)
+})

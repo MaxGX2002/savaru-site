@@ -30,21 +30,21 @@ sidebar:
 
 ### 階級 2
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 束縛 | **主動**　將最近的靈魂碎片束縛為你的僕從，化為殭屍僕從為你作戰一段時間。僕從的生命值與傷害隨靈魂之力提升（每 1 點靈魂之力 +12.5%）。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 4 秒<br>學派 靈魂法術強度<br>範圍 8</details> |
-| 引渡 | **主動**　將最近的靈魂碎片引渡到來世，給予你 1 層靈魂之力，最多 10 層。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 1 秒<br>學派 靈魂法術強度<br>範圍 8</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/soulwarden/bind.png" alt="" loading="lazy" /> | 束縛 | **主動**　將最近的靈魂碎片束縛為你的僕從，化為殭屍僕從為你作戰一段時間。僕從的生命值與傷害隨靈魂之力提升（每 1 點靈魂之力 +12.5%）。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 4 秒<br>學派 靈魂法術強度<br>範圍 8</details> |
+| <img class="skill-icon" src="/savaru-site/skills/soulwarden/guide.png" alt="" loading="lazy" /> | 引渡 | **主動**　將最近的靈魂碎片引渡到來世，給予你 1 層靈魂之力，最多 10 層。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 1 秒<br>學派 靈魂法術強度<br>範圍 8</details> |
 
 ### 階級 3
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 先祖守護者 | **主動**　召喚一位先祖守護者保護你。此僕從的生命值與傷害隨靈魂之力提升（每 1 點靈魂之力 +12.5%）<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 30 秒<br>學派 靈魂法術強度</details> |
-| 先祖圖騰 | **主動**　召喚一座先祖圖騰，每 3 秒發出一次衝擊波，依你的近戰武器在範圍內造成物理傷害。生命值與持續時間取決於你的靈魂之力。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 15 秒<br>學派 靈魂法術強度</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/soulwarden/ancestral_guardian.png" alt="" loading="lazy" /> | 先祖守護者 | **主動**　召喚一位先祖守護者保護你。此僕從的生命值與傷害隨靈魂之力提升（每 1 點靈魂之力 +12.5%）<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 30 秒<br>學派 靈魂法術強度</details> |
+| <img class="skill-icon" src="/savaru-site/skills/soulwarden/ancestral_totem.png" alt="" loading="lazy" /> | 先祖圖騰 | **主動**　召喚一座先祖圖騰，每 3 秒發出一次衝擊波，依你的近戰武器在範圍內造成物理傷害。生命值與持續時間取決於你的靈魂之力。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 15 秒<br>學派 靈魂法術強度</details> |
 
 ### 階級 4
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 痛苦調和 | **主動**　對自己造成 5 點魔法傷害，在腳下掉落一塊靈魂碎片。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 2 秒<br>學派 靈魂法術強度</details> |
-| 出走 | **主動**　將附近所有靈魂碎片引渡到來世，每個靈魂提供 3 秒的回復 5 與出走（靈魂之力提升 100%）。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 20 秒<br>學派 靈魂法術強度<br>範圍 16</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/soulwarden/pain_attunement.png" alt="" loading="lazy" /> | 痛苦調和 | **主動**　對自己造成 5 點魔法傷害，在腳下掉落一塊靈魂碎片。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 2 秒<br>學派 靈魂法術強度</details> |
+| <img class="skill-icon" src="/savaru-site/skills/soulwarden/pilgrimage.png" alt="" loading="lazy" /> | 出走 | **主動**　將附近所有靈魂碎片引渡到來世，每個靈魂提供 3 秒的回復 5 與出走（靈魂之力提升 100%）。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 20 秒<br>學派 靈魂法術強度<br>範圍 16</details> |

@@ -107,3 +107,23 @@ main:has(.banner) {overflow-x:clip}
   .film img {transition:transform .45s}
   .film:is(:hover,:focus-visible) img {transform:scale(1.045)}
 }
+
+.sl-markdown-content img.item-icon {
+  display:inline-block;width:2rem;height:2rem;object-fit:cover;object-position:top;
+  image-rendering:pixelated;vertical-align:middle;margin:0 .45rem 0 0;
+}
+.sl-markdown-content h2 img.item-icon {width:3.5rem;height:3.5rem}
+
+.sl-markdown-content img.skill-icon {
+  width:2.25rem;height:2.25rem;object-fit:contain;image-rendering:pixelated;
+  margin:0 auto;background:var(--night);border:2px solid var(--ink);border-radius:.3rem;
+}
+.sl-markdown-content table:has(.skill-icon) :is(td,th):first-child {min-width:3.5rem;text-align:center}
+.sl-markdown-content table:has(.skill-icon) :is(td,th):nth-child(2) {min-width:5em}
+.sl-markdown-content table:has(.skill-icon) td {vertical-align:top}
+.sl-markdown-content img.item-icon[src$=".svg"] {width:3rem;height:3rem}
+@media(max-width:32rem) {
+  .sl-markdown-content table:has(.skill-icon) :is(td,th) {padding-inline:.25rem}
+  .sl-markdown-content table:has(.skill-icon) :is(td,th):nth-child(2) {min-width:4.5em}
+  .sl-markdown-content table:has(.skill-icon) :is(td,th):nth-child(4) {width:3.5em}
+}

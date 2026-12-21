@@ -4,21 +4,21 @@ sidebar:
   order: 9
 ---
 
-五把武器各有一個被動、一個右鍵主動技能，以及技能列上的四式。各武器的招式表列出施放效果與冷卻秒數。
+五把武器各有一個被動、一個右鍵主動技能，以及技能列上的四式。招式表列出施放效果與冷卻秒數。展開下方數值可查看武器設定，攻擊參數尚未計入材質與角色加成。
 
 - **取得**　將主祭品放入[獻祭壇](../sacrifice/)中央，再放入肉類、寶石與材料。每個世界每種武器只能有一把。重複拾取的副本會消失，原件自然消失或掉入虛空後可重新獻祭。
 - **強化與轉移**　可強化，內建詞綴與數值固定。轉入的詞綴數值乘以 10。
 - **寶石**　八個插槽只接受褪色的寶石，鑲嵌後按污染品質的五倍效果計算。
 
-## 嗜魂者
+## <img class="item-icon" src="/savaru-site/items/soul_eater.png" alt="" loading="lazy" />嗜魂者
 
-**主祭品**　迴盪之靈
+**主祭品**　<img class="item-icon" src="/savaru-site/items/echoing_spirit.png" alt="" loading="lazy" />迴盪之靈
 
-**被動 — 斬魄**
+**被動 — 斬魄**　圖示：無
 
 每次命中時，嗜魂者會追加 100% 魔法傷害，並回復該魔法傷害一半的生命。
 
-**主動 — 食魂**
+**主動 — 食魂**　圖示：無
 
 右鍵目標展開一片半徑 15 格的靈魂場，持續 20 秒：
 - 起手對目標造成其 20% 最大生命的傷害
@@ -33,30 +33,34 @@ sidebar:
 
 **專屬四式**
 
-| 招式 | 效果 | 冷卻（秒） |
-| --- | --- | --- |
-| 升天斬 | 向前上挑，擊飛前方敵人。 | 3 |
-| 切割 | 旋身斬擊周圍敵人。 | 3 |
-| 連擊 | 向前連續揮出兩次斬擊。 | 3 |
-| 滑動 | 向前滑行並連續揮砍，沿途同一目標只受一次命中。 | 3 |
+| 圖示 | 招式 | 效果 | 冷卻（秒） |
+| --- | --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/soul_eater_skyward_strike.png" alt="" loading="lazy" /> | 升天斬 | 向前上挑，擊飛前方敵人。 | 3 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/soul_eater_cleave.png" alt="" loading="lazy" /> | 切割 | 旋身斬擊周圍敵人。 | 3 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/soul_eater_flurry.png" alt="" loading="lazy" /> | 連擊 | 向前連續揮出兩次斬擊。 | 3 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/soul_eater_swipe.png" alt="" loading="lazy" /> | 滑動 | 向前滑行並連續揮砍，沿途同一目標只受一次命中。 | 3 |
 
 <details><summary>查看基礎數值與固定詞綴</summary>
 
+攻擊參數 66　·　攻速 1　·　攻擊距離加成 +1.2 格
+
 - 真實傷害 50%
-- 斬殺 20%
+- 斬殺（%） 20%
 - 吸血 10%
 - 弱點命中率 50%
 - 弱點傷害 500%
-- 護甲穿透 10／40%
-- 抗性穿透 5／20%
+- 護甲穿透（數值） 10
+- 護甲穿透（%） 40%
+- 抗性穿透（數值） 5
+- 抗性穿透（%） 20%
 
 </details>
 
-## 無名
+## <img class="item-icon" src="/savaru-site/items/noname.png" alt="" loading="lazy" />無名
 
-**主祭品**　沒有名號之冠
+**主祭品**　<img class="item-icon" src="/savaru-site/items/nameless_crown.png" alt="" loading="lazy" />沒有名號之冠
 
-**被動 — 戰鬥天性**
+**被動 — 戰鬥天性**　圖示：無
 
 命中敵人時開始 3 秒倒數。
 
@@ -64,7 +68,7 @@ sidebar:
 
 若 3 秒內未命中，戰鬥天性進入 10 秒冷卻，期間每秒回復最大生命 5%。
 
-**主動 — 無名的王者**
+**主動 — 無名的王者**　圖示：無
 
 右鍵釋放三階段爆發：
 - 周圍 5 格內敵對生物受到（(最大生命 + 武器攻擊) × 50）穿透爆炸傷害
@@ -79,38 +83,40 @@ sidebar:
 
 **專屬四式**
 
-| 招式 | 效果 | 冷卻（秒） |
-| --- | --- | --- |
-| 連擊 | 向前連續揮出兩次斬擊。 | 1 |
-| 切割 | 旋身攻擊周圍敵人。 | 4 |
-| 猛擊 | 重擊前方敵人並擊退，使其暫時無法使用護盾與物品。 | 2 |
-| 第四式（譯名未確認） | 躍起後落地重擊，對範圍內的敵人造成近戰傷害並擊退。 | 3 |
+| 圖示 | 招式 | 效果 | 冷卻（秒） |
+| --- | --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/noname_flurry.png" alt="" loading="lazy" /> | 連擊 | 向前連續揮出兩次斬擊。 | 1 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/noname_cleave.png" alt="" loading="lazy" /> | 切割 | 旋身攻擊周圍敵人。 | 4 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/noname_smash.png" alt="" loading="lazy" /> | 猛擊 | 重擊前方敵人並擊退，使其暫時無法使用護盾與物品。 | 2 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/noname_vaulting_slam.png" alt="" loading="lazy" /> | 第四式（譯名未確認） | 躍起後落地重擊，對範圍內的敵人造成近戰傷害並擊退。 | 3 |
 
 <details><summary>查看基礎數值與固定詞綴</summary>
 
-基礎數值：35 攻擊力、1.2 攻速，附帶攻擊距離加成與厚重的戰鬥姿態。
+攻擊參數 35　·　攻速 1.2　·　攻擊距離加成 +0.5 格
 
-
-- 魔劍
-- 最大生命 5% 傷害
-
-- 奪取護甲 50%
+- 魔劍（傷害轉為魔法）
+- 最大生命值傷害 5%
+- 護甲偷取 50%
 - 弱點命中率 25%
 - 弱點傷害 1250%
-- 護甲穿透 10／15%
-- 貪生與狂徒
+- 護甲穿透（數值） 10
+- 護甲穿透（%） 15%
+- 貪生（HP≥80% 傷害+150%，否則-50%）
+- 狂劍（半血以下×2.5）
 
 </details>
 
-## 白龍骨爪鐮刀
+## <img class="item-icon" src="/savaru-site/items/white_dragon_scythe.png" alt="" loading="lazy" />白龍骨爪鐮刀
 
-**主祭品**　白龍骨
+**主祭品**　<img class="item-icon" src="/savaru-site/items/white_dragon_bone.png" alt="" loading="lazy" />白龍骨
 
-**被動 — 白龍的獵爪**
+**被動 — 白龍的獵爪**　圖示：無
 
 命中敵人時，周圍 5 格內的敵對生物（含目標）受到持續 10 秒的（目標最大生命 1% + 自身最大生命 2%）魔法傷害。
 
 被擊中的目標於 5 秒後被標記（3 格範圍凋零粒子）。
+
+千靈毒：命中時 20% 機率使目標中毒 III 20 秒，持續時間可疊加。
 
 **白龍的獵爪 — 標記連動**
 
@@ -118,7 +124,7 @@ sidebar:
 
 造成的傷害有 5% 轉化為持有者的額外生命，持續 5 秒，可無限疊加。
 
-**主動 — 屠龍者**
+**主動 — 屠龍者**　圖示：無
 
 右鍵朝正前方 70° × 10 格扇形噴出龍息，對範圍內目標每秒造成（100 + 目標最大生命 5%）傷害，持續 5 秒。
 
@@ -126,33 +132,36 @@ sidebar:
 
 **專屬四式**
 
-| 招式 | 效果 | 冷卻（秒） |
-| --- | --- | --- |
-| 旋風斬 | 持續旋轉，攻擊身邊的敵人。 | 2 |
-| 滑動 | 向前滑行，揮砍路徑上的敵人。 | 2 |
-| 切割 | 旋身斬擊周圍敵人。 | 0.5 |
-| 撼地重擊 | 跳起再砸向地面，傷害落點附近的敵人。 | 1 |
+| 圖示 | 招式 | 效果 | 冷卻（秒） |
+| --- | --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/white_dragon_scythe_whirlwind.png" alt="" loading="lazy" /> | 旋風斬 | 持續旋轉，攻擊身邊的敵人。 | 2 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/white_dragon_scythe_swipe.png" alt="" loading="lazy" /> | 滑動 | 向前滑行，揮砍路徑上的敵人。 | 2 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/white_dragon_scythe_cleave.png" alt="" loading="lazy" /> | 切割 | 旋身斬擊周圍敵人。 | 0.5 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/white_dragon_scythe_ground_slam.png" alt="" loading="lazy" /> | 撼地重擊 | 跳起再砸向地面，傷害落點附近的敵人。 | 1 |
 
 <details><summary>查看基礎數值與固定詞綴</summary>
 
-基礎數值：45 攻擊力、0.4 攻速、6.5 攻擊距離，採厚重鐮刀戰鬥姿態。
+攻擊參數 95　·　攻速 0.7　·　攻擊距離加成 +1.5 格
 
-
-
-- 流血命中率 40%
-- 易傷 100%
-- 易傷護甲破壞 40%
-- 易傷攻擊加成 700%
-- 凋零 100%／等級 10
-- 吞噬 100%／回復 5
+- 流血機率 80%
+- 易傷機率 100%
+- 護甲易傷機率 40%
+- 易傷傷害 3450%
+- 貪生（HP≥80% 傷害+150%，否則-50%）
+- 護甲穿透（數值） 10
+- 護甲穿透（%） 100%
+- 抗性穿透（數值） 10
+- 抗性穿透（%） 100%
+- 弱點命中率 100%
+- 弱點傷害 1240%
 
 </details>
 
-## 黑金鋼石大劍
+## <img class="item-icon" src="/savaru-site/items/black_gold_greatsword.png" alt="" loading="lazy" />黑金鋼石大劍
 
-**主祭品**　黑金鋼石
+**主祭品**　<img class="item-icon" src="/savaru-site/items/black_gold_steel.png" alt="" loading="lazy" />黑金鋼石
 
-**被動 — 愈戰愈勇**
+**被動 — 愈戰愈勇**　圖示：無
 
 每次普通攻擊命中可獲得攻速 +0.2，可無限疊加。
 
@@ -160,7 +169,7 @@ sidebar:
 
 時限結束時會失去全部加成並緩速 50% 持續 3 秒，隨後被動重置、可再次累積。
 
-**主動 — 黑金鋼打擊**
+**主動 — 黑金鋼打擊**　圖示：無
 
 右鍵對自身添加標記；下一次攻擊提升 500% 傷害（×6）。
 
@@ -168,33 +177,33 @@ sidebar:
 
 **專屬四式**
 
-| 招式 | 效果 | 冷卻（秒） |
-| --- | --- | --- |
-| 三連斬 | 兩段疾斬後立刻接上躍空劈砍收尾。 | 4 |
-| 蓄力斬 | 突進橫掃後接上裂砍收尾。 | 5 |
-| 沖天斬 | 蓄力5秒後使出擊飛強擊，造成巨額傷害。 | 3 |
-| 旋風斬 | 旋風迴旋後接上裂砍收尾。 | 3 |
+| 圖示 | 招式 | 效果 | 冷卻（秒） |
+| --- | --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/bg_triple_slash.png" alt="" loading="lazy" /> | 三連斬 | 兩段疾斬後立刻接上躍空劈砍收尾。 | 4 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/bg_charge_slash.png" alt="" loading="lazy" /> | 蓄力斬 | 突進橫掃後接上裂砍收尾。 | 5 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/bg_skyward_strike.png" alt="" loading="lazy" /> | 沖天斬 | 蓄力5秒後使出擊飛強擊，造成巨額傷害。 | 3 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/bg_spinning_slash.png" alt="" loading="lazy" /> | 旋風斬 | 旋風迴旋後接上裂砍收尾。 | 3 |
 
 <details><summary>查看基礎數值與固定詞綴</summary>
 
-基礎數值：85 攻擊力、0.5 攻速、5.5 攻擊距離，採厚重雙手巨劍戰鬥姿態。
+攻擊參數 85　·　攻速 0.5　·　攻擊距離加成 +2.5 格
 
-
-
-- 護甲穿透 +20 與 100%
-- 抗性穿透 +10 與 100%
-- 貪生
-- 狂劍
-- 斬殺 15%
-- 真實傷害 +80%
+- 護甲穿透（數值） 20
+- 護甲穿透（%） 100%
+- 抗性穿透（數值） 10
+- 抗性穿透（%） 100%
+- 貪生（HP≥80% 傷害+150%，否則-50%）
+- 狂劍（半血以下×2.5）
+- 斬殺（%） 15%
+- 真實傷害 80%
 
 </details>
 
-## 羅亞歐金斯的天空劍
+## <img class="item-icon" src="/savaru-site/items/sky_sword.png" alt="" loading="lazy" />羅亞歐金斯的天空劍
 
-**主祭品**　天空之羽
+**主祭品**　<img class="item-icon" src="/savaru-site/items/sky_feather.png" alt="" loading="lazy" />天空之羽
 
-**被動 — 天空主宰**
+**被動 — 天空主宰**　圖示：無
 
 手持時不需要鞘翅也能滑翔。
 
@@ -206,7 +215,7 @@ sidebar:
 
 再次命中已標記的目標會消耗標記並落雷，造成 (150 + 500% 護甲值) 傷害；被雷擊的目標 5 秒內無法再被標記。
 
-**主動 — 天與罰**
+**主動 — 天與罰**　圖示：無
 
 右鍵放出半徑 5 格的火焰，標記範圍內最近的一名敵人，並在腳下留下地面標記。自身獲得懸浮、生命回復 II 與魔力回復，持續 12 秒（範圍內沒有敵人時不會發動）。
 
@@ -220,26 +229,25 @@ sidebar:
 
 **專屬四式**
 
-| 招式 | 效果 | 冷卻（秒） |
-| --- | --- | --- |
-| 天羽 | 迴旋斬對 4 格內的敵人造成（30 + 210% 自身最大生命）魔法傷害，同時沿水平面順時針連射 50 顆冰晶球，每 0.02 秒一顆。每顆造成（70% 攻擊力 + 250% 當前魔力）魔法傷害。 | 5 |
-| 天漩 | 向前翻滾斬擊，對路徑上的敵人造成（25 + 350% 自身護甲值）魔法傷害。以翻滾方向為前方，從正上方開始順時針往下掃射 50 顆奧術晶球，每 0.005 秒一顆。每顆造成（70% 攻擊力 + 250% 當前魔力）魔法傷害。 | 5 |
-| 天翔 | 向前突進斬擊，對路徑上的敵人造成（150 + 2.5% 目標最大生命）魔法傷害，同時向前發射 1 顆順時針旋轉的火焰晶球，造成（20% 攻擊力 + 25% 當前魔力）魔法傷害。 | 0.3 |
-| 天命 | 向上騰空並發射追蹤火焰彈，命中造成（500% 自身護甲值 + 150% 自身最大生命）魔法傷害。火彈命中後追加（20 + 15% 目標已損失生命）雷擊傷害。 | 17 |
+| 圖示 | 招式 | 效果 | 冷卻（秒） |
+| --- | --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/sky_sword_feather.png" alt="" loading="lazy" /> | 天羽 | 迴旋斬對 4 格內的敵人造成（30 + 210% 自身最大生命）魔法傷害，同時沿水平面順時針連射 50 顆冰晶球，每 0.02 秒一顆。每顆造成（70% 攻擊力 + 250% 當前魔力）魔法傷害。 | 5 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/sky_sword_vortex.png" alt="" loading="lazy" /> | 天漩 | 向前翻滾斬擊，對路徑上的敵人造成（25 + 350% 自身護甲值）魔法傷害。以翻滾方向為前方，從正上方開始順時針往下掃射 50 顆奧術晶球，每 0.005 秒一顆。每顆造成（70% 攻擊力 + 250% 當前魔力）魔法傷害。 | 5 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/sky_sword_flight.png" alt="" loading="lazy" /> | 天翔 | 向前突進斬擊，對路徑上的敵人造成（150 + 2.5% 目標最大生命）魔法傷害，同時向前發射 1 顆順時針旋轉的火焰晶球，造成（20% 攻擊力 + 25% 當前魔力）魔法傷害。 | 0.3 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/sky_sword_destiny.png" alt="" loading="lazy" /> | 天命 | 向上騰空並發射追蹤火焰彈，命中造成（500% 自身護甲值 + 150% 自身最大生命）魔法傷害。火彈命中後追加（20 + 15% 目標已損失生命）雷擊傷害。 | 17 |
 
 <details><summary>查看基礎數值與固定詞綴</summary>
 
-基礎數值：55 攻擊力、1.4 攻速、3.5 攻擊距離，單手劍招式與「無機」的單手劍型態相同。
+攻擊參數 55　·　攻速 1.4　·　攻擊距離加成 +0.5 格
 
-
-- 貪生
-- 魔劍
+- 貪生（HP≥80% 傷害+150%，否則-50%）
+- 魔劍（傷害轉為魔法）
 - 法力之刃 250%
 - 法力爆發 125%
-- 全法術加成 800%
+- 法術傷害追加 800%
 - 法術爆擊傷害 450%
 - 法術爆擊機率 45%
 - 披荊
-- 抗性穿透 100%
+- 抗性穿透（%） 100%
 
 </details>

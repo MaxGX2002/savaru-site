@@ -29,27 +29,27 @@ sidebar:
 
 ### 階級 2
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 懸浮 | **主動**　在聖光的照耀下騰空而起。效果結束時，你會保持漂浮狀態，並緩緩飄落下來。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 24 秒<br>消耗條件 治癒符文<br>學派 治療強度<br>懸浮 5 秒</details> |
-| 聖光術 | **主動**　引導聖光，每秒治療友方法術強度 ×0.4點生命值，並對敵人造成法術強度 ×0.8點傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 10 秒<br>消耗條件 治癒符文、疲勞 0.2<br>學派 治療強度<br>治療 法術強度 ×0.4<br>傷害 法術強度 ×0.8<br>範圍 32</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/paladins/levitate.png" alt="" loading="lazy" /> | 懸浮 | **主動**　在聖光的照耀下騰空而起。效果結束時，你會保持漂浮狀態，並緩緩飄落下來。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 24 秒<br>消耗條件 治癒符文<br>學派 治療強度<br>懸浮 5 秒</details> |
+| <img class="skill-icon" src="/savaru-site/skills/paladins/holy_beam.png" alt="" loading="lazy" /> | 聖光術 | **主動**　引導聖光，每秒治療友方法術強度 ×0.4點生命值，並對敵人造成法術強度 ×0.8點傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 10 秒<br>消耗條件 治癒符文、疲勞 0.2<br>學派 治療強度<br>治療 法術強度 ×0.4<br>傷害 法術強度 ×0.8<br>範圍 32</details> |
 
 ### 階級 3
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 懺悔 | **主動**　向敵人發射聖光彈幕。3道彈幕中的每一道都會造成法術強度 ×0.55點傷害，並使目標周圍8格內的隊友獲得生命吸收的生命值；你的進攻保護了他們。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 治癒符文、疲勞 0.2<br>學派 治療強度<br>傷害 法術強度 ×0.55<br>吸收傷害 6 秒（增幅 1）<br>範圍 20</details> |
-| 治療之環 | **主動**　治療自身及周圍友方法術強度 ×0.4點生命值。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 10 秒<br>消耗條件 治癒符文、疲勞 0.3<br>學派 治療強度<br>治療 法術強度 ×0.4<br>範圍 8</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/paladins/penance.png" alt="" loading="lazy" /> | 懺悔 | **主動**　向敵人發射聖光彈幕。3道彈幕中的每一道都會造成法術強度 ×0.55點傷害，並使目標周圍8格內的隊友獲得生命吸收的生命值；你的進攻保護了他們。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 治癒符文、疲勞 0.2<br>學派 治療強度<br>傷害 法術強度 ×0.55<br>吸收傷害 6 秒（增幅 1）<br>範圍 20</details> |
+| <img class="skill-icon" src="/savaru-site/skills/paladins/circle_of_healing.png" alt="" loading="lazy" /> | 治療之環 | **主動**　治療自身及周圍友方法術強度 ×0.4點生命值。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 10 秒<br>消耗條件 治癒符文、疲勞 0.3<br>學派 治療強度<br>治療 法術強度 ×0.4<br>範圍 8</details> |
 
 ### 階級 4
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 神聖屏障 | **主動**　召喚一道屏障，保護範圍內的隊友免受彈射物、魔法和敵人的入侵。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 40 秒<br>消耗條件 治癒符文、疲勞 0.4<br>學派 治療強度<br>範圍 4</details> |
-| 採光井 | **主動**　召喚一個採光井，為你和附近受傷的隊友提供治療。採光井持續12秒。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 45 秒<br>消耗條件 治癒符文、疲勞 0.3<br>學派 治療強度<br>召喚採光井</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/paladins/barrier.png" alt="" loading="lazy" /> | 神聖屏障 | **主動**　召喚一道屏障，保護範圍內的隊友免受彈射物、魔法和敵人的入侵。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 40 秒<br>消耗條件 治癒符文、疲勞 0.4<br>學派 治療強度<br>範圍 4</details> |
+| <img class="skill-icon" src="/savaru-site/skills/paladins/lightwell.png" alt="" loading="lazy" /> | 採光井 | **主動**　召喚一個採光井，為你和附近受傷的隊友提供治療。採光井持續12秒。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 45 秒<br>消耗條件 治癒符文、疲勞 0.3<br>學派 治療強度<br>召喚採光井</details> |
 
 ### 階級 5
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 神聖預防 | **主動**　為目標施加保護效果，減少受到的傷害。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 40 秒<br>消耗條件 治癒符文<br>學派 治療強度<br>預防<br>範圍 20</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/lne_paladins/holy_prevention.png" alt="" loading="lazy" /> | 神聖預防 | **主動**　為目標施加保護效果，減少受到的傷害。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 40 秒<br>消耗條件 治癒符文<br>學派 治療強度<br>預防<br>範圍 20</details> |

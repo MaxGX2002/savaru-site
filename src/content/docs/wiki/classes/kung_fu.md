@@ -27,21 +27,21 @@ sidebar:
 
 ### 階級 2
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 蓄力拳 | **主動**　蓄力打出一記重拳，造成 2.5 倍近戰傷害，並干擾 4 秒。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 8 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>傷害 法術強度 ×1.5</details> |
-| 重拳出擊 | **主動**　以一記兇猛的拳頭將敵人向上重擊。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 4 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>上擊 2 秒（增幅 1）</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/tavern_brawl/charge_punch.png" alt="" loading="lazy" /> | 蓄力拳 | **主動**　蓄力打出一記重拳，造成 2.5 倍近戰傷害，並干擾 4 秒。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 8 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>傷害 法術強度 ×1.5</details> |
+| <img class="skill-icon" src="/savaru-site/skills/tavern_brawl/slobberknocker.png" alt="" loading="lazy" /> | 重拳出擊 | **主動**　以一記兇猛的拳頭將敵人向上重擊。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 4 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>上擊 2 秒（增幅 1）</details> |
 
 ### 階級 3
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 猛擊 | **主動**　向前突進，以粉碎性的一擊將目標向下重擊，造成 2 倍近戰傷害。在空中時不會移動你。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 8 秒<br>學派 物理近戰<br>傷害 法術強度 ×1<br>下擊 4 秒（增幅 1）</details> |
-| 升龍拳 | **主動**　向前突進，以上勾拳將敵人向上重擊。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 6 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>上擊 2 秒（增幅 1）</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/tavern_brawl/pummel.png" alt="" loading="lazy" /> | 猛擊 | **主動**　向前突進，以粉碎性的一擊將目標向下重擊，造成 2 倍近戰傷害。在空中時不會移動你。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 8 秒<br>學派 物理近戰<br>傷害 法術強度 ×1<br>下擊 4 秒（增幅 1）</details> |
+| <img class="skill-icon" src="/savaru-site/skills/tavern_brawl/rising_uppercut.png" alt="" loading="lazy" /> | 升龍拳 | **主動**　向前突進，以上勾拳將敵人向上重擊。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 6 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>上擊 2 秒（增幅 1）</details> |
 
 ### 階級 4
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 灌籃 | **主動**　向前衝刺，以突進打擊將敵人向下重擊。冷卻短但傷害低。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 4 秒<br>學派 物理近戰<br>下擊 4 秒（增幅 1）</details> |
-| 過度延伸 | **主動**　站穩腳步果斷出擊。若命中，將鬥志恢復到新的上限，接著 8 秒內最大鬥志 +1，鬥志回復速度提升 50%。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 24 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>過度延伸 8 秒（增幅 0）</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/tavern_brawl/dunk.png" alt="" loading="lazy" /> | 灌籃 | **主動**　向前衝刺，以突進打擊將敵人向下重擊。冷卻短但傷害低。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 4 秒<br>學派 物理近戰<br>下擊 4 秒（增幅 1）</details> |
+| <img class="skill-icon" src="/savaru-site/skills/tavern_brawl/overextend.png" alt="" loading="lazy" /> | 過度延伸 | **主動**　站穩腳步果斷出擊。若命中，將鬥志恢復到新的上限，接著 8 秒內最大鬥志 +1，鬥志回復速度提升 50%。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 24 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>過度延伸 8 秒（增幅 0）</details> |

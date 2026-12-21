@@ -4,7 +4,7 @@ sidebar:
   order: 2
 ---
 
-- 構造解析台：基本失敗率 70%，放入催化物降低失敗率。新道具「強化成功券」放進任一催化槽 → 該次失敗率 0%，會消耗。取得：世界王 0.005%、聖戰之王 0.07%、煉金熔爐通關 5%（3.16.18）。
+- 構造解析台：基本失敗率 70%，放入催化物降低失敗率。<img class="item-icon" src="/savaru-site/items/enhancement_success_ticket.png" alt="" loading="lazy" />強化成功券放進任一催化槽 → 該次失敗率 0%，會消耗。取得：世界王 0.005%、聖戰之王 0.07%、煉金熔爐通關 5%（3.16.18）。
 
 
 
@@ -12,7 +12,7 @@ sidebar:
 
 ### 什麼是強化？
 
-強化系統能提升已鑑定裝備，等級會顯示在名稱後方，例如 [+3]。
+強化系統能提升裝備，等級會顯示在名稱後方，例如 [+3]。
 
 每次成功強化，武器增加 +1 攻擊力、護甲增加 +1 護甲值，並使所有既有負面詞綴減輕原始幅度的 5%，最多減輕 40%。
 
@@ -20,7 +20,7 @@ sidebar:
 
 ### 強化操作步驟
 
-① 準備一件已鑑定的裝備（未鑑定裝備無法強化）
+① 準備一件的裝備
 
 ② 打開鐵砧
 
@@ -30,7 +30,7 @@ sidebar:
 
 強化費用隨等級提升而增加，請確保你有足夠的經驗等級。
 
-### 強化石
+### <img class="item-icon" src="/savaru-site/items/enhancement_stone.png" alt="" loading="lazy" />強化石
 
 最基本的強化材料。掉落自 Boss 等強力怪物，5% 基礎掉率，10% 機率雙倍產出。
 
@@ -44,7 +44,7 @@ sidebar:
 
 失敗後裝備變為 [失敗品]，詞綴效果降低 40%，無法繼續強化。
 
-### 超越的強化石
+### <img class="item-icon" src="/savaru-site/items/supreme_enhancement_stone.png" alt="" loading="lazy" />超越的強化石
 
 無論當前強化等級，成功率永遠 100%。適合在高等級強化時使用，避免裝備變成失敗品。
 
@@ -68,7 +68,7 @@ sidebar:
 
 此操作固定消耗50 等級，適合用來延長高價值裝備的壽命。
 
-### 渾沌的能量石
+### <img class="item-icon" src="/savaru-site/items/chaotic_energy_stone.png" alt="" loading="lazy" />渾沌的能量石
 
 由全套法術寶石圍繞時鐘合成而來的稀有材料，蘊含無法預測的混沌力量。
 
@@ -100,7 +100,7 @@ sidebar:
 
 技能選項包含本模組預設技能，以及遊戲內已載入資料包偵測到的 Spell Engine 技能。
 
-## 建構魔方
+## <img class="item-icon" src="/savaru-site/items/construction_cube.svg" alt="" loading="lazy" />建構魔方
 
 以冷色古老石苔紋路構成的工作方塊，用於繪製並導出專屬武器。
 
@@ -134,7 +134,7 @@ sidebar:
 
 製作完成後會放入建構存檔 UI，之後可從建構魔方初始介面查看已導出的設計。
 
-## 構造解析台
+## <img class="item-icon" src="/savaru-site/items/structure_analyzer.svg" alt="" loading="lazy" />構造解析台
 
 以冷色鋼鐵紋路構成的工作方塊，用於把材料注入專屬武器。
 
@@ -164,7 +164,7 @@ sidebar:
 
 損壞品不能再強化、鑲嵌、解析、改裝或修改模型。
 
-## 超越改裝台
+## <img class="item-icon" src="/savaru-site/items/transcendent_remodeling_table.svg" alt="" loading="lazy" />超越改裝台
 
 以鍛造台為基底、帶有魔法裂縫紋路的冷色工作方塊。只能用於專屬裝備。
 

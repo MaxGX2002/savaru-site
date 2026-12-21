@@ -30,26 +30,26 @@ sidebar:
 
 ### 階級 1
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 荊棘射擊 | **主動**　發射木質彈，造成最多法術強度 ×0.5自然法術傷害並施加致命毒藥<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 2 秒<br>消耗條件 法力<br>學派 自然法術強度<br>傷害 法術強度 ×0.5<br>劇毒 5 秒（增幅 1）<br>範圍 28</details> |
-| 飛鏢射擊 | **主動**　射出飛鏢，造成法術強度 ×0.7傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 0.5 秒<br>消耗條件 法力 ×1<br>學派 自然法術強度<br>傷害 法術強度 ×0.7<br>劇毒 5 秒（增幅 1）<br>範圍 64</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/druids/bramble_shot.png" alt="" loading="lazy" /> | 荊棘射擊 | **主動**　發射木質彈，造成最多法術強度 ×0.5自然法術傷害並施加致命毒藥<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 2 秒<br>消耗條件 法力<br>學派 自然法術強度<br>傷害 法術強度 ×0.5<br>劇毒 5 秒（增幅 1）<br>範圍 28</details> |
+| <img class="skill-icon" src="/savaru-site/skills/druids/dart_shot.png" alt="" loading="lazy" /> | 飛鏢射擊 | **主動**　射出飛鏢，造成法術強度 ×0.7傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 0.5 秒<br>消耗條件 法力 ×1<br>學派 自然法術強度<br>傷害 法術強度 ×0.7<br>劇毒 5 秒（增幅 1）<br>範圍 64</details> |
 
 ### 階級 2
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 樹皮 | **主動**　給予施法者一定的防禦力和荊棘。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 20 秒<br>消耗條件 法力、疲勞 0.5<br>學派 自然法術強度<br>帶刺 17 秒（增幅 1）</details> |
-| 藤鞭 | **主動**　發出藤蔓，牽引並毒害敵人。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 8 秒<br>消耗條件 法力<br>學派 自然法術強度<br>劇毒 5 秒（增幅 2）<br>範圍 16</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/druids/barkskin.png" alt="" loading="lazy" /> | 樹皮 | **主動**　給予施法者一定的防禦力和荊棘。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 20 秒<br>消耗條件 法力、疲勞 0.5<br>學派 自然法術強度<br>帶刺 17 秒（增幅 1）</details> |
+| <img class="skill-icon" src="/savaru-site/skills/druids/vine_whip.png" alt="" loading="lazy" /> | 藤鞭 | **主動**　發出藤蔓，牽引並毒害敵人。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 8 秒<br>消耗條件 法力<br>學派 自然法術強度<br>劇毒 5 秒（增幅 2）<br>範圍 16</details> |
 
 ### 階級 3
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 荊棘凌空 | **主動**　發射 3 枚木質彈，造成高達法術強度 ×0.5的自然法術傷害，造成致命毒藥和重傷。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 3 秒<br>消耗條件 法力<br>學派 自然法術強度<br>傷害 法術強度 ×0.5<br>重傷 5 秒（增幅 1）<br>劇毒 5 秒（增幅 1）<br>範圍 64</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/druids/bramble_volley.png" alt="" loading="lazy" /> | 荊棘凌空 | **主動**　發射 3 枚木質彈，造成高達法術強度 ×0.5的自然法術傷害，造成致命毒藥和重傷。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 3 秒<br>消耗條件 法力<br>學派 自然法術強度<br>傷害 法術強度 ×0.5<br>重傷 5 秒（增幅 1）<br>劇毒 5 秒（增幅 1）<br>範圍 64</details> |
 
 ### 階級 4
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 品質糾纏 | **主動**　定身、傷害並毒害範圍內的所有敵人。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 25 秒<br>消耗條件 法力<br>學派 自然法術強度<br>傷害 法術強度 ×0.15<br>眩暈 15 秒（增幅 1）<br>劇毒 5 秒（增幅 2）<br>範圍 10</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/druids/mass_entanglement.png" alt="" loading="lazy" /> | 品質糾纏 | **主動**　定身、傷害並毒害範圍內的所有敵人。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 25 秒<br>消耗條件 法力<br>學派 自然法術強度<br>傷害 法術強度 ×0.15<br>眩暈 15 秒（增幅 1）<br>劇毒 5 秒（增幅 2）<br>範圍 10</details> |

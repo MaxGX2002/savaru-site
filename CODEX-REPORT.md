@@ -58,3 +58,20 @@ npm run build 建置 62 頁成功，node check.mjs 通過。依語系檔與遊�
 
 ## 2026-12-21　首頁文案
 - 依指定文字更新首頁四行引言，保留原文與分行。未變更遊戲數值。
+
+## 2026-12-21　正式版 v3.3.4 詞綴校正
+- 發布清單、正式客戶端、伺服器的 savaru-affixes-3.16.18.jar 雜湊相符。比對註冊值、語系、詞綴池與伺服器設定。
+- 六類共 254 個列表項目，涵蓋 200 種一般詞綴，排除 3 個已停用項目。核對各稀有度上限與權重，補充潛力倍率。
+- 五把武器改採 ModItems、weapon_attributes 與 UniqueItemHelper 固定詞綴。白龍骨爪鐮刀補千靈毒，移除舊凋零及吞噬。
+- 語系鍵為 affix.savaru_affixes.{weapon_mrpg_bleeding_chance,vulnerability,vulnerability_armor,vulnerability_damage,greedlife,crit_chance,crit_damage}、tooltip.savaru_affixes.white_dragon_scythe.passive_l4。
+- 依 autoIdentifyUnidentifiedEquipment 與 enableIdentificationTicketMobDrops 修訂自動鑑定、強化、灌注、獻祭與入門說明。
+- 35 張物品圖示依正式版模型貼圖，動態材質顯示第一格。物品名稱取自 item.savaru_affixes.*。
+- 63 頁建置與 check.mjs 通過。390 與 1440 像素瀏覽器檢查圖示。未進遊戲實測傷害與面板，未部署。
+
+## 2026-12-21　基礎寶石、技能與工具圖示
+- 按正式版 GemRegistry、GemEffects.describe 與 GemRarity 列出六種基礎寶石、九部位共 54 格效果與 12 種品質倍率。
+- 語系鍵為 item.savaru_affixes.{hex_radiance,welt_wrath,ragnarok,earth_breath,bol_crystal,azka_remnant}、tooltip.savaru_affixes.gem.{label.*,rarity.*}。
+- 職業技能 206 張與武器四式 20 張取自正式版 textures/spell。另十個內建主動與被動沒有專屬圖示，標示「無」。
+- 新增工具與工作方塊索引。五種工作方塊及鐵砧依正式版模型與原材質投影為 SVG，銘刻之証使用烈焰桿圖示。
+- 方塊鍵為 block.savaru_affixes.{construction_cube,structure_analyzer,infusion_station,sacrifice_altar,transcendent_remodeling_table}。
+- 63 頁建置與 check.mjs 通過，390、1440 像素瀏覽器檢查通過。阿茲卡遺骸與諸神黃昏寶石的近戰提示及程式差異已註明，未實測傷害，未部署。

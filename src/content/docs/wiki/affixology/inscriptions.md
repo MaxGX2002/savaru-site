@@ -10,7 +10,7 @@ sidebar:
 
 銘刻系統已移至灌注台。
 
-製作銘刻之証：
+<img class="item-icon" src="/savaru-site/items/inscription_proof.png" alt="" loading="lazy" />製作銘刻之証：
 - 左槽：灌注模具
 - 中槽：1 根烈焰桿
 - 右槽：回聲碎片（異鄉）或終界之眼（秘傳）

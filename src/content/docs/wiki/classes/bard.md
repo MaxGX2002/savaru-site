@@ -35,21 +35,21 @@ sidebar:
 
 ### 階級 2
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 魔法敘事曲 | **主動**　射出魔法敘事曲，穿透 3 個目標並造成法術強度 ×0.75 點傷害，同時使盟友的攻擊屬性提升。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 10 秒<br>消耗條件 疲勞 0.2<br>學派 奧秘法術強度<br>傷害 法術強度 ×0.75<br>敘事曲 8 秒（增幅 1）<br>範圍 20</details> |
-| 惡毒嘲諷 | **主動**　對目標連珠炮般地辱罵，嘲諷它並造成法術強度 ×0.75 點傷害，每層降低其攻擊力並使其受到的傷害增加。最多疊加 5 次。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 15 秒<br>消耗條件 疲勞 0.3<br>學派 奧秘法術強度<br>傷害 法術強度 ×0.75<br>惡毒嘲諷 5 秒（增幅 1）<br>範圍 16</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/bards_rpg/magical_ballad.png" alt="" loading="lazy" /> | 魔法敘事曲 | **主動**　射出魔法敘事曲，穿透 3 個目標並造成法術強度 ×0.75 點傷害，同時使盟友的攻擊屬性提升。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 10 秒<br>消耗條件 疲勞 0.2<br>學派 奧秘法術強度<br>傷害 法術強度 ×0.75<br>敘事曲 8 秒（增幅 1）<br>範圍 20</details> |
+| <img class="skill-icon" src="/savaru-site/skills/bards_rpg/vicious_mockery.png" alt="" loading="lazy" /> | 惡毒嘲諷 | **主動**　對目標連珠炮般地辱罵，嘲諷它並造成法術強度 ×0.75 點傷害，每層降低其攻擊力並使其受到的傷害增加。最多疊加 5 次。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 15 秒<br>消耗條件 疲勞 0.3<br>學派 奧秘法術強度<br>傷害 法術強度 ×0.75<br>惡毒嘲諷 5 秒（增幅 1）<br>範圍 16</details> |
 
 ### 階級 3
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 安可 | **主動**　對附近目標造成法術強度 ×0.6 點傷害，並激勵盟友，稍微縮短其技能冷卻。蓄力越久，範圍越大。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 20 秒<br>消耗條件 疲勞 0.2<br>學派 奧秘法術強度<br>傷害 法術強度 ×0.6<br>範圍 4</details> |
-| 守望者讚歌 | **主動**　接下來施加的狀態效果（最多 4 個）會在 8 秒內被移除：敵人的正面效果、盟友的負面效果。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 25 秒<br>消耗條件 疲勞 0.3<br>學派 奧秘法術強度<br>守望者讚歌 8 秒<br>守望者讚歌 8 秒<br>範圍 10</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/bards_rpg/encore.png" alt="" loading="lazy" /> | 安可 | **主動**　對附近目標造成法術強度 ×0.6 點傷害，並激勵盟友，稍微縮短其技能冷卻。蓄力越久，範圍越大。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 20 秒<br>消耗條件 疲勞 0.2<br>學派 奧秘法術強度<br>傷害 法術強度 ×0.6<br>範圍 4</details> |
+| <img class="skill-icon" src="/savaru-site/skills/bards_rpg/wardens_paean.png" alt="" loading="lazy" /> | 守望者讚歌 | **主動**　接下來施加的狀態效果（最多 4 個）會在 8 秒內被移除：敵人的正面效果、盟友的負面效果。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 25 秒<br>消耗條件 疲勞 0.3<br>學派 奧秘法術強度<br>守望者讚歌 8 秒<br>守望者讚歌 8 秒<br>範圍 10</details> |
 
 ### 階級 4
 
-| 技能名 | 效果與數值 |
-| --- | --- |
-| 軍隊讚歌 | **主動**　強化附近盟友 8 秒；你傷害敵人時會增強他們的力量。此效果最多可疊加 3 次。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 30 秒<br>消耗條件 疲勞 0.2<br>學派 奧秘法術強度<br>軍隊激勵 8 秒（增幅 1）<br>範圍 5</details> |
-| 漸強 | **主動**　奏出無法抗拒的和弦，暈眩所有穿過的敵人並造成法術強度 ×0.8 點傷害。每層還會使受到的傷害增加。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 35 秒<br>消耗條件 疲勞 0.2<br>學派 奧秘法術強度<br>傷害 法術強度 ×0.8<br>漸強 2.5 秒（增幅 1）<br>範圍 30</details> |
+| 圖示 | 技能名 | 效果與數值 |
+| --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/bards_rpg/armys_paeon.png" alt="" loading="lazy" /> | 軍隊讚歌 | **主動**　強化附近盟友 8 秒；你傷害敵人時會增強他們的力量。此效果最多可疊加 3 次。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 30 秒<br>消耗條件 疲勞 0.2<br>學派 奧秘法術強度<br>軍隊激勵 8 秒（增幅 1）<br>範圍 5</details> |
+| <img class="skill-icon" src="/savaru-site/skills/bards_rpg/crescendo.png" alt="" loading="lazy" /> | 漸強 | **主動**　奏出無法抗拒的和弦，暈眩所有穿過的敵人並造成法術強度 ×0.8 點傷害。每層還會使受到的傷害增加。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 35 秒<br>消耗條件 疲勞 0.2<br>學派 奧秘法術強度<br>傷害 法術強度 ×0.8<br>漸強 2.5 秒（增幅 1）<br>範圍 30</details> |
