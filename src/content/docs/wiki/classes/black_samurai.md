@@ -46,24 +46,24 @@ sidebar:
 - 擬態哭 `simplymore:mimicry_great_katana`
 - 擬態哭 `simplymore:mimicry_katana`
 - 月隱 `soulsweapons:moonveil`
--  `simplyswords:mythicmetals_compat/adamantite/adamantite_katana`
--  `simplyswords:mythicmetals_compat/aquarium/aquarium_katana`
--  `simplyswords:mythicmetals_compat/banglum/banglum_katana`
--  `simplyswords:mythicmetals_compat/bronze/bronze_katana`
--  `simplyswords:mythicmetals_compat/carmot/carmot_katana`
--  `simplyswords:mythicmetals_compat/celestium/celestium_katana`
--  `simplyswords:mythicmetals_compat/kyber/kyber_katana`
--  `simplyswords:mythicmetals_compat/metallurgium/metallurgium_katana`
--  `simplyswords:mythicmetals_compat/mythril/mythril_katana`
--  `simplyswords:mythicmetals_compat/orichalcum/orichalcum_katana`
--  `simplyswords:mythicmetals_compat/osmium/osmium_katana`
--  `simplyswords:mythicmetals_compat/palladium/palladium_katana`
--  `simplyswords:mythicmetals_compat/prometheum/prometheum_katana`
--  `simplyswords:mythicmetals_compat/quadrillum/quadrillum_katana`
--  `simplyswords:mythicmetals_compat/runite/runite_katana`
--  `simplyswords:mythicmetals_compat/star_platinum/star_platinum_katana`
--  `simplyswords:mythicmetals_compat/steel/steel_katana`
--  `simplyswords:mythicmetals_compat/stormyx/stormyx_katana`
+- 精金武士刀 `simplyswords:mythicmetals_compat/adamantite/adamantite_katana`
+- 激水武士刀 `simplyswords:mythicmetals_compat/aquarium/aquarium_katana`
+- 聚爆石武士刀 `simplyswords:mythicmetals_compat/banglum/banglum_katana`
+- 青銅武士刀 `simplyswords:mythicmetals_compat/bronze/bronze_katana`
+- 點金石武士刀 `simplyswords:mythicmetals_compat/carmot/carmot_katana`
+- 倚天武士刀 `simplyswords:mythicmetals_compat/celestium/celestium_katana`
+- 凱伯武士刀 `simplyswords:mythicmetals_compat/kyber/kyber_katana`
+- 鍊金武士刀 `simplyswords:mythicmetals_compat/metallurgium/metallurgium_katana`
+- 秘銀武士刀 `simplyswords:mythicmetals_compat/mythril/mythril_katana`
+- 山銅武士刀 `simplyswords:mythicmetals_compat/orichalcum/orichalcum_katana`
+- 鋨武士刀 `simplyswords:mythicmetals_compat/osmium/osmium_katana`
+- 鈀金武士刀 `simplyswords:mythicmetals_compat/palladium/palladium_katana`
+- 鉕武士刀 `simplyswords:mythicmetals_compat/prometheum/prometheum_katana`
+- 兆金武士刀 `simplyswords:mythicmetals_compat/quadrillum/quadrillum_katana`
+- 符石武士刀 `simplyswords:mythicmetals_compat/runite/runite_katana`
+- 星辰鉑金武士刀 `simplyswords:mythicmetals_compat/star_platinum/star_platinum_katana`
+- 鋼武士刀 `simplyswords:mythicmetals_compat/steel/steel_katana`
+- 颶霆武士刀 `simplyswords:mythicmetals_compat/stormyx/stormyx_katana`
 - 祕銀大太刀 `simplymore:mythril_great_katana`
 - 獄髓大太刀 `simplymore:netherite_great_katana`
 - 獄髓武士刀 `simplyswords:netherite_katana`

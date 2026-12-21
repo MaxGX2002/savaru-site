@@ -43,7 +43,7 @@ function school(id) {
   const key = id.toLowerCase().split(':').pop()
   return pack['attribute.name.spell_power.'+key] || schools[key]
 }
-const item = id => pack['item.'+id.replace(':','.')] || ({arrow:'箭矢','minecraft:arrow':'箭矢','savaru_mana:mana':'法力'})[id] || id
+const item = id => pack['item.'+id.replace(/[:/]/g,'.')] || ({arrow:'箭矢','minecraft:arrow':'箭矢','savaru_mana:mana':'法力'})[id] || id
 function skillIcon(id){
   const path = 'skills/'+id.replace(':','/')+'.png'
   return existsSync('public/'+path) ? '<img class="skill-icon" src="/savaru-site/'+path+'" alt="" loading="lazy" />' : '無'

@@ -91,3 +91,10 @@ npm run build 建置 62 頁成功，node check.mjs 通過。依語系檔與遊�
 - 修正每 3 級 2 點天賦、300 級累積點數和技能點數道具額外獎勵。
 - 新增英文測試版及簡中靜態頁、語言切換、網站地圖和三語站內搜尋。英文部分使用離線機翻，未逐句校對，動態公告缺少英文時沿用來源文字。
 - npm run build、node check.mjs、git diff --check 通過。未實機測傷，未逐項驗證所有系統，未推送。
+
+## 12-21 英文版校對與正式版 v3.3.5 名稱
+- 校對 62 個英文靜態頁，修正職業、技能、詞綴、裝備、寶石、攻略、導覽與頁面摘要。修正含斜線的裝備 ID 查找。
+- 職業依 savaru_growthology.json 的 classes[].name，技能與詞綴依 spell.<namespace>.<path>.name、affix.savaru_affixes.<id>。
+- 道具依 item、block、gem.savaru_affixes.<id>，另核對 gem_suffix_name、supreme_enhancement_stone.custom 及 tooltip.savaru_affixes.gem.rarity.*。
+- 26 職業、206 職業技能、200 個現行一般詞綴、69 件職業裝備及 42 個圖示通過比對。獨一無二武器 20 招中 12 招無專屬 en_us 名稱，顯示翻譯鍵與英文動作說明。
+- npm run build、node check.mjs 及英文內部連結檢查通過。未逐一在遊戲中實測，外部公告與留言不在靜態校對範圍。

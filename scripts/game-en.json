@@ -1,0 +1,1875 @@
+{
+ "affixes": {
+  "accessory_berserker_crit_chance": [
+   "Berserker (Crit Chance)",
+   "Increases Berserker (Crit Chance) while equipped."
+  ],
+  "accessory_berserker_crit_dmg": [
+   "Berserker (Crit Damage)",
+   "Increases Berserker (Crit Damage) while equipped."
+  ],
+  "accessory_bulletproof": [
+   "Bulletproof",
+   "Increases Bulletproof while equipped."
+  ],
+  "accessory_fire_resist": [
+   "Fire Resistance",
+   "Increases Fire Resistance while equipped."
+  ],
+  "accessory_hardened": [
+   "Hardened",
+   "Increases Hardened while equipped."
+  ],
+  "accessory_heavy": [
+   "Heavy (Knockback Resist)",
+   "Increases Heavy (Knockback Resist) while equipped."
+  ],
+  "accessory_protection_flat": [
+   "Protection (Flat)",
+   "Increases Protection (Flat) while equipped."
+  ],
+  "accessory_protection_pct": [
+   "Protection (%)",
+   "Increases Protection (%) while equipped."
+  ],
+  "accessory_toughness_flat": [
+   "Toughness (Flat)",
+   "Increases Toughness (Flat) while equipped."
+  ],
+  "accessory_toughness_pct": [
+   "Toughness (%)",
+   "Increases Toughness (%) while equipped."
+  ],
+  "accessory_warrior": [
+   "Warrior",
+   "Increases Warrior while equipped."
+  ],
+  "accessory_wtrpg_aard": [
+   "Aard Sign Intensity",
+   "Increases Aard Sign Intensity while equipped."
+  ],
+  "accessory_wtrpg_adrenaline": [
+   "Adrenaline",
+   "Increases Adrenaline while equipped."
+  ],
+  "accessory_wtrpg_axii": [
+   "Axii Sign Intensity",
+   "Increases Axii Sign Intensity while equipped."
+  ],
+  "accessory_wtrpg_igni": [
+   "Igni Sign Intensity",
+   "Increases Igni Sign Intensity while equipped."
+  ],
+  "accessory_wtrpg_quen": [
+   "Quen Sign Intensity",
+   "Increases Quen Sign Intensity while equipped."
+  ],
+  "accessory_wtrpg_sign": [
+   "All Signs Intensity",
+   "Increases All Signs Intensity while equipped."
+  ],
+  "accessory_wtrpg_yrden": [
+   "Yrden Sign Intensity",
+   "Increases Yrden Sign Intensity while equipped."
+  ],
+  "append_strike": [
+   "Follow-up Strike",
+   "Same target follow-up adds previous damage; resets after target swap or 2s"
+  ],
+  "arcblade": [
+   "Arcblade (convert to magic)",
+   "Converts attack damage into an equal amount of magic damage."
+  ],
+  "armor_adapt_dmg": [
+   "Adaptation (DMG Reduce)",
+   "Matched effect DMG down"
+  ],
+  "armor_adapt_dur": [
+   "Adaptation (Duration Reduce)",
+   "Matched effect DUR down"
+  ],
+  "armor_adapt_lvl": [
+   "Adaptation (Level Reduce)",
+   "Matched effect LVL down"
+  ],
+  "armor_berserker_crit_chance": [
+   "Berserker (Weak Point Chance)",
+   "Weak Point chance"
+  ],
+  "armor_berserker_crit_dmg": [
+   "Berserker (Weak Point Damage)",
+   "Weak Point damage"
+  ],
+  "armor_bulletproof": [
+   "Bulletproof",
+   "Reduces ranged damage"
+  ],
+  "armor_chest_charged_burst": [
+   "Charged Burst",
+   "Every 5 hits taken: fires 20 fireballs in 360deg, dealing total armor+20 explosion damage"
+  ],
+  "armor_chest_flame_steel": [
+   "Flame Steel",
+   "1.5-block fire aura: every second deals (your max HP 20% x your armor 50%) + 2% of the target's current HP as burn damage"
+  ],
+  "armor_chest_shield": [
+   "Shield",
+   "Every 15s: gain 6 absorption; next hit absorbed, gain 12 absorption for 5s"
+  ],
+  "armor_chest_thorns": [
+   "Thorn Armor",
+   "Reflects a % of damage taken back to the attacker"
+  ],
+  "armor_cs_crit_chance_flat": [
+   "Crit Rate (flat)",
+   "CS Crit Rate flat"
+  ],
+  "armor_cs_crit_chance_pct": [
+   "Crit Rate (%)",
+   "CS Crit Rate %"
+  ],
+  "armor_cs_crit_dmg": [
+   "Crit Damage",
+   "CS Crit Damage %"
+  ],
+  "armor_esa_attunement": [
+   "Attunement",
+   "Adds Extra Spell Attributes attunement"
+  ],
+  "armor_esa_defiance": [
+   "Defiance",
+   "Adds Extra Spell Attributes defiance"
+  ],
+  "armor_esa_finesse": [
+   "Finesse",
+   "Adds Extra Spell Attributes finesse"
+  ],
+  "armor_esa_glancing_blow": [
+   "Glancing Blow",
+   "Adds Extra Spell Attributes glancing blow chance"
+  ],
+  "armor_esa_physique": [
+   "Physique",
+   "Adds Extra Spell Attributes physique"
+  ],
+  "armor_esa_reabsorb_cap": [
+   "Reabsorption Armor Cap",
+   "Raises reabsorption armor cap"
+  ],
+  "armor_esa_reabsorption": [
+   "Reabsorption",
+   "Adds reabsorption recovery"
+  ],
+  "armor_esa_recoup": [
+   "Recoup",
+   "Adds recoup recovery"
+  ],
+  "armor_esa_recoup_absorb": [
+   "Recoup Absorb",
+   "Adds absorption recoup recovery"
+  ],
+  "armor_esa_serenity": [
+   "Serenity",
+   "Adds serenity chance after spell suppression"
+  ],
+  "armor_esa_spell_suppression": [
+   "Spell Suppression",
+   "Adds spell suppression chance"
+  ],
+  "armor_evasion": [
+   "Evasion",
+   "Increases dodge chance"
+  ],
+  "armor_fire_resist": [
+   "Fire Resistance",
+   "Reduces fire damage"
+  ],
+  "armor_grace": [
+   "Grace",
+   "Refresh absorption/60s"
+  ],
+  "armor_hardened": [
+   "Hardened",
+   "Reduces melee damage"
+  ],
+  "armor_heavy": [
+   "Heavy Armor",
+   "Knockback resist"
+  ],
+  "armor_limiter_flat": [
+   "Limiter (flat)",
+   "Single hit above threshold: Regen II 5s, damage capped at 50%"
+  ],
+  "armor_limiter_pct": [
+   "Limiter (%)",
+   "Single hit above % max HP: Regen II 5s, damage capped at 50%"
+  ],
+  "armor_mana_damage_reduction": [
+   "Mana Guard",
+   "Take this % less damage while you have mana; mana damage reduction caps at 80%"
+  ],
+  "armor_mind_over_matter": [
+   "Mind over Matter",
+   "Take this % less damage while you have mana; mana damage reduction caps at 80%"
+  ],
+  "armor_mindbarrier": [
+   "Mind Barrier",
+   "Take this % less damage while you have mana; mana damage reduction caps at 80%"
+  ],
+  "armor_mrpg_air_fuse": [
+   "Air Power Fuse",
+   "Increases air power"
+  ],
+  "armor_mrpg_arcane_fuse": [
+   "Arcane Power Fuse",
+   "Increases arcane power"
+  ],
+  "armor_mrpg_dmg_reflect": [
+   "Damage Reflect",
+   "Increases damage reflection"
+  ],
+  "armor_mrpg_earth_fuse": [
+   "Earth Power Fuse",
+   "Increases earth power"
+  ],
+  "armor_mrpg_fire_fuse": [
+   "Fire Power Fuse",
+   "Increases fire power"
+  ],
+  "armor_mrpg_frost_fuse": [
+   "Frost Power Fuse",
+   "Increases frost power"
+  ],
+  "armor_mrpg_healing_fuse": [
+   "Healing Power Fuse",
+   "Increases healing power"
+  ],
+  "armor_mrpg_lifesteal": [
+   "Lifesteal",
+   "Increases lifesteal"
+  ],
+  "armor_mrpg_rage": [
+   "Rage Power",
+   "Increases rage power"
+  ],
+  "armor_mrpg_spell_vampire": [
+   "Spell Vampire",
+   "Increases spell lifesteal"
+  ],
+  "armor_pen_flat": [
+   "Armor Penetration (flat)",
+   "Ignores a fixed amount of armor."
+  ],
+  "armor_pen_pct": [
+   "Armor Penetration (%)",
+   "Ignores a percentage of the target's armor."
+  ],
+  "armor_protection_flat": [
+   "Protection Boost (flat)",
+   "Increases armor"
+  ],
+  "armor_protection_pct": [
+   "Protection Boost (%)",
+   "Increases armor %"
+  ],
+  "armor_ranged_damage": [
+   "Ranged Damage",
+   "Increases ranged weapon damage"
+  ],
+  "armor_regen_flat": [
+   "Natural Regen (flat)",
+   "Heal every 5s; out of combat: 5% max HP every 1.2s"
+  ],
+  "armor_regen_pct": [
+   "Natural Regen (%)",
+   "Heal % max HP every 5s; out of combat: 5% max HP every 1.2s"
+  ],
+  "armor_roll_count": [
+   "Extra Roll Count",
+   "Grants additional dodge rolls"
+  ],
+  "armor_roll_distance": [
+   "Roll Distance",
+   "Increases combat roll distance"
+  ],
+  "armor_roll_recharge": [
+   "Roll Recharge",
+   "Increases roll recharge speed"
+  ],
+  "armor_saint_flat": [
+   "Saint (HP flat)",
+   "Max HP flat"
+  ],
+  "armor_saint_pct": [
+   "Saint (HP %)",
+   "Max HP %"
+  ],
+  "armor_spell_air": [
+   "Air Spell Bonus",
+   "Increases air spell damage"
+  ],
+  "armor_spell_arcane": [
+   "Arcane Spell Bonus",
+   "Increases arcane spell damage"
+  ],
+  "armor_spell_blood": [
+   "Blood Spell Damage",
+   "Increases blood spell damage; counts as soul spell power"
+  ],
+  "armor_spell_crit_chance": [
+   "Spell Crit Chance",
+   "Increases spell crit chance"
+  ],
+  "armor_spell_crit_damage": [
+   "Spell Crit Damage",
+   "Increases spell crit damage"
+  ],
+  "armor_spell_earth": [
+   "Earth Spell Bonus",
+   "Increases earth spell damage"
+  ],
+  "armor_spell_fire": [
+   "Fire Spell Bonus",
+   "Increases fire spell damage"
+  ],
+  "armor_spell_frost": [
+   "Frost Spell Bonus",
+   "Increases frost spell damage"
+  ],
+  "armor_spell_haste": [
+   "Spell Haste",
+   "Increases spell cast speed"
+  ],
+  "armor_spell_holy": [
+   "Holy Spell Damage",
+   "Increases holy spell damage; counts as healing spell power"
+  ],
+  "armor_spell_lightning": [
+   "Lightning Spell Bonus",
+   "Increases lightning spell damage"
+  ],
+  "armor_spell_nature": [
+   "Nature Spell Bonus",
+   "Increases nature spell damage"
+  ],
+  "armor_spell_power": [
+   "Spell Power",
+   "Increases spell power"
+  ],
+  "armor_spell_resistance": [
+   "Spell Resistance",
+   "Reduces damage from all spell types"
+  ],
+  "armor_spell_shadow": [
+   "Shadow Spell Damage",
+   "Increases shadow spell damage; counts as soul spell power"
+  ],
+  "armor_spell_soul": [
+   "Soul Spell Bonus",
+   "Increases soul spell damage"
+  ],
+  "armor_spell_unholy": [
+   "Unholy Spell Damage",
+   "Increases unholy spell damage; counts as soul spell power"
+  ],
+  "armor_spell_water": [
+   "Water Spell Damage",
+   "Increases water spell damage"
+  ],
+  "armor_steal": [
+   "Armor Steal",
+   "Each hit temporarily reduces the target's armor. This effect stacks."
+  ],
+  "armor_toughness_flat": [
+   "Toughness Boost (flat)",
+   "Increases toughness"
+  ],
+  "armor_toughness_pct": [
+   "Toughness Boost (%)",
+   "Increases toughness %"
+  ],
+  "armor_trailblazer": [
+   "Armor Trailblazer",
+   "On hit, deals extra damage equal to 2x your armor"
+  ],
+  "armor_warrior": [
+   "Warrior",
+   "Attack damage %"
+  ],
+  "armor_wtrpg_aard": [
+   "Aard Sign Intensity",
+   "Increases Aard Sign power"
+  ],
+  "armor_wtrpg_adrenaline": [
+   "Adrenaline",
+   "Increases Witcher RPG adrenaline modifier"
+  ],
+  "armor_wtrpg_axii": [
+   "Axii Sign Intensity",
+   "Increases Axii Sign power"
+  ],
+  "armor_wtrpg_igni": [
+   "Igni Sign Intensity",
+   "Increases Igni Sign power"
+  ],
+  "armor_wtrpg_quen": [
+   "Quen Sign Intensity",
+   "Increases Quen Sign power"
+  ],
+  "armor_wtrpg_sign": [
+   "Sign Intensity",
+   "Increases all Sign power"
+  ],
+  "armor_wtrpg_yrden": [
+   "Yrden Sign Intensity",
+   "Increases Yrden Sign power"
+  ],
+  "attack_speed": [
+   "Attack Speed (faster swings)",
+   "Reduces the delay between basic attacks."
+  ],
+  "berserk": [
+   "Berserk Blade (≤50% HP ×2.5)",
+   "Deal 2.5 times normal damage at or below half health."
+  ],
+  "burn": [
+   "Burn (4 ticks in 2s)",
+   "Deals 4 ticks of magic damage over 2 seconds."
+  ],
+  "crit_chance": [
+   "Weakpoint Hit Chance",
+   "Weakpoint hit chance"
+  ],
+  "crit_damage": [
+   "Weakpoint Damage",
+   "Weakpoint damage"
+  ],
+  "cur_hp_pct": [
+   "Current HP Damage",
+   "Adds damage based on the target's current health. Healthier targets take more damage."
+  ],
+  "draw_speed": [
+   "Draw Speed",
+   "Faster charge"
+  ],
+  "durability_bonus": [
+   "High Quality",
+   "Increases effective durability."
+  ],
+  "durability_nocost": [
+   "High Quality",
+   "Grants a chance to avoid durability loss on use."
+  ],
+  "execute_flat": [
+   "Execute (Flat)",
+   "Executes a target if its remaining health after the hit is at or below the threshold."
+  ],
+  "execute_pct": [
+   "Execute (%)",
+   "Executes a target if its remaining health percentage after the hit is at or below the threshold."
+  ],
+  "finisher_shot": [
+   "Pursuit",
+   "Bonus vs low HP"
+  ],
+  "frailty": [
+   "Weakened Target",
+   "Hits have a chance to slow the target for 2 seconds."
+  ],
+  "greedlife": [
+   "Greedlife (HP≥80% +150% dmg, else -50%)",
+   "Deal 150% more damage at 80% health or higher and 50% less below that threshold."
+  ],
+  "hunter_mark": [
+   "Hunter's Sense",
+   "Mark target; huge damage boost"
+  ],
+  "lifeshot": [
+   "Lifeshot",
+   "Heal on hit"
+  ],
+  "lifesteal": [
+   "Lifesteal",
+   "Heals you for a portion of the damage dealt on hit."
+  ],
+  "luminous_arrow": [
+   "Luminous Arrow",
+   "Light up the flight path"
+  ],
+  "magic_arrow": [
+   "Magic Arrow",
+   "Convert arrow damage to magic"
+  ],
+  "magic_blood": [
+   "Magic Blood",
+   "Helmet only. Below 40% health, being hit trades mana for regeneration every half second for 10s. 120s cooldown"
+  ],
+  "magic_explosion": [
+   "Magic Explosion",
+   "Chestplate only. Below 50% health, being hit spends 75% of your mana to detonate, dealing true damage within 10 blocks. 300s cooldown"
+  ],
+  "magic_skates": [
+   "Magic Skates",
+   "Boots only. Grants movement speed worth 0.5% of your maximum mana"
+  ],
+  "mana_blade": [
+   "Mana Blade",
+   "Converts your Mana into attack damage, spell power or ranged damage, by weapon type"
+  ],
+  "mana_burst": [
+   "Mana Burst",
+   "Chance on hit to deal magic damage equal to 20% of your max Mana, no Mana spent, 15s cooldown"
+  ],
+  "mana_cost_pct": [
+   "Mana Haste",
+   "Reduces mana cost"
+  ],
+  "mana_flat": [
+   "Mana Boost",
+   "Adds flat maximum mana, up to +50 per affix"
+  ],
+  "mana_on_hit": [
+   "Mana on Hit",
+   "Chance on hit to restore 5% of your Mana"
+  ],
+  "mana_pct": [
+   "Mana Boost",
+   "Adds maximum mana, up to +30% per affix"
+  ],
+  "mana_regen_pct": [
+   "Spell Charging",
+   "Increases mana regeneration rate by a percentage"
+  ],
+  "max_hp_pct": [
+   "Max HP Damage",
+   "Adds damage based on the target's maximum health."
+  ],
+  "non_equivalent": [
+   "Non-Equivalent",
+   "Spell casts have a chance to consume no mana"
+  ],
+  "overheal": [
+   "Overheal",
+   "Hits have a chance to grant 2 bonus health for 2 seconds, stacking up to 10 health."
+  ],
+  "piercing_path": [
+   "Cloudpiercer",
+   "Pierces targets; subsequent damage decays"
+  ],
+  "pin_arrow": [
+   "Pin Arrow",
+   "Chance to apply true DoT; duration stacks"
+  ],
+  "poison_aoe": [
+   "Poison Nova",
+   "Hits have a chance to inflict Poison I within 5 blocks for 3 seconds. Cooldown is 10 seconds."
+  ],
+  "res_pen_flat": [
+   "Resistance Penetration (Flat)",
+   "Ignores a fixed amount of resistance."
+  ],
+  "res_pen_pct": [
+   "Resistance Penetration (%)",
+   "Ignores a percentage of the target's resistance."
+  ],
+  "reserve": [
+   "Reserve",
+   "Chance to not consume an arrow"
+  ],
+  "ricochet": [
+   "Ricochet",
+   "Bounces up to 5 times; subsequent hits deal 70% damage"
+  ],
+  "rune_apprentice": [
+   "Magic Apprentice",
+   "Spell casts have a chance to refund rune costs"
+  ],
+  "rune_scholar": [
+   "Magic Scholar",
+   "Spell casts do not consume rune materials"
+  ],
+  "shield_grace": [
+   "Grace",
+   "Grants bonus health that refreshes every 60 seconds."
+  ],
+  "shield_regen_flat": [
+   "Natural Regen (Flat)",
+   "Restores a fixed amount of health every 5 seconds."
+  ],
+  "shield_regen_pct": [
+   "Natural Regen (%)",
+   "Restores a percentage of maximum health every 5 seconds."
+  ],
+  "shield_saint_flat": [
+   "Saint (Flat)",
+   "Adds a fixed amount of maximum health."
+  ],
+  "shield_saint_pct": [
+   "Saint (%)",
+   "Increases maximum health by a percentage."
+  ],
+  "spell_cooldown_pct": [
+   "Spell Cooldown",
+   "Reduces cast time / increases spell haste"
+  ],
+  "staff_air_damage": [
+   "Air Spell Damage",
+   "Air spell damage increase"
+  ],
+  "staff_arcane_damage": [
+   "Arcane Spell Damage",
+   "Arcane spell damage increase"
+  ],
+  "staff_armor_pen_flat": [
+   "Spell Precision (Flat)",
+   "Spell hits deal this much extra spell damage"
+  ],
+  "staff_armor_pen_pct": [
+   "Spell Precision (%)",
+   "Spell hits deal this % of the hit as extra spell damage"
+  ],
+  "staff_burst": [
+   "Burst",
+   "On-hit 10 true damage explosion, 2s CD"
+  ],
+  "staff_crit_chance": [
+   "Spell Crit Chance",
+   "Spell crit chance"
+  ],
+  "staff_crit_damage": [
+   "Spell Crit Damage",
+   "Spell crit damage"
+  ],
+  "staff_demon_whisper": [
+   "Demon Whisper",
+   "On-hit 2-5% current HP + Wither 3s"
+  ],
+  "staff_earth_damage": [
+   "Earth Spell Damage",
+   "Earth spell damage increase"
+  ],
+  "staff_fire_damage": [
+   "Fire Spell Damage",
+   "Fire spell damage increase"
+  ],
+  "staff_frost_damage": [
+   "Frost Spell Damage",
+   "Frost spell damage increase"
+  ],
+  "staff_haste": [
+   "Spell Haste",
+   "Spell haste increase"
+  ],
+  "staff_healing_bonus": [
+   "Healing Bonus",
+   "Healing effect increase"
+  ],
+  "staff_lightning_damage": [
+   "Lightning Spell Damage",
+   "Lightning spell damage increase"
+  ],
+  "staff_magic_overflow": [
+   "Magic Overflow",
+   "On-hit extra fixed magic damage"
+  ],
+  "staff_nature_damage": [
+   "Nature Spell Damage",
+   "Nature spell damage increase"
+  ],
+  "staff_res_pen_flat": [
+   "Spell Precision (Flat)",
+   "Spell hits deal this much extra spell damage"
+  ],
+  "staff_res_pen_pct": [
+   "Spell Precision (%)",
+   "Spell hits deal this % of the hit as extra spell damage"
+  ],
+  "staff_soul_damage": [
+   "Soul Spell Damage",
+   "Soul spell damage increase"
+  ],
+  "staff_spell_damage_pct": [
+   "Spell Damage Boost",
+   "Skill damage % boost"
+  ],
+  "staff_spell_leech": [
+   "Spell Leech",
+   "On-hit heal self"
+  ],
+  "thorn_cleaver": [
+   "Thorn Cleaver",
+   "On hit, deals true damage equal to 50% of the target's armor"
+  ],
+  "true_damage": [
+   "True Damage",
+   "Adds damage that bypasses defenses."
+  ],
+  "true_sword": [
+   "True Sword",
+   "After 0.75s, deals magic damage equal to 70% of the original hit"
+  ],
+  "vulnerability": [
+   "Vulnerability Chance",
+   "Adds vulnerability trigger chance"
+  ],
+  "vulnerability_armor": [
+   "Armor Vulnerability Chance",
+   "Adds armor vulnerability trigger chance"
+  ],
+  "vulnerability_damage": [
+   "Vulnerability Damage",
+   "Adds vulnerability damage"
+  ],
+  "vulnerability_spell_crit_chance": [
+   "Spell Vulnerability Chance",
+   "Retired: old rolls count as Extra Spell Damage vs Vulnerable"
+  ],
+  "vulnerability_spell_crit_damage": [
+   "Extra Spell Damage vs Vulnerable",
+   "Your spell hits on a vulnerable target deal this much more, added to the vulnerability bonus"
+  ],
+  "weakness": [
+   "Weaken Target",
+   "Hits have a chance to reduce the target's melee damage."
+  ],
+  "weapon_arcane_rupture_chance": [
+   "Arcane Rupture Chance",
+   "Chance on hit to deal Arcane Rupture Damage % of the hit as magic damage, default 50%"
+  ],
+  "weapon_arcane_rupture_damage": [
+   "Arcane Rupture Damage",
+   "Arcane Rupture damage, % of the hit"
+  ],
+  "weapon_chain_lightning_chance": [
+   "Chain Lightning Chance",
+   "Chance on hit to deal 40% of the hit to 2 + Chain Lightning Count enemies within 6 blocks"
+  ],
+  "weapon_chain_lightning_count": [
+   "Chain Lightning Count",
+   "Extra Chain Lightning targets"
+  ],
+  "weapon_fire_tornado_chance": [
+   "Fire Tornado Chance",
+   "Chance on hit to deal 30% of the hit to enemies within 4 blocks and set them on fire for 4 s"
+  ],
+  "weapon_frost_nova_chance": [
+   "Frost Nova Chance",
+   "Chance on hit to deal 30% of the hit to enemies within 4 blocks and slow them (III, 3 s)"
+  ],
+  "weapon_mrpg_bleeding_chance": [
+   "Bleeding Chance",
+   "Adds More RPG Classes bleeding chance"
+  ],
+  "weapon_mrpg_burning_chance": [
+   "Burning Chance",
+   "Adds More RPG Classes burning chance"
+  ],
+  "weapon_mrpg_freeze_chance": [
+   "Freeze Chance",
+   "Adds More RPG Classes freeze chance"
+  ],
+  "weapon_mrpg_poison_chance": [
+   "Poison Chance",
+   "Adds More RPG Classes poison chance"
+  ],
+  "weapon_mrpg_stagger_chance": [
+   "Stagger Chance",
+   "Adds More RPG Classes stagger chance"
+  ],
+  "weapon_mrpg_stun_chance": [
+   "Stun Chance",
+   "Adds More RPG Classes stun chance"
+  ],
+  "weapon_multistrike_chance": [
+   "Multistrike Chance",
+   "Chance on hit to strike 1 + Multistrike Count more times, each at Multistrike Damage % of the hit, default 50%"
+  ],
+  "weapon_multistrike_count": [
+   "Multistrike Count",
+   "Extra strikes when Multistrike procs"
+  ],
+  "weapon_multistrike_damage": [
+   "Multistrike Damage",
+   "Damage of each extra strike, % of the hit"
+  ],
+  "weapon_pierce_chance": [
+   "Pierce Chance",
+   "Chance on hit to deal 50% of the hit again as armor-piercing magic damage"
+  ],
+  "weapon_soul_link_chance": [
+   "Soul Link Chance",
+   "Chance on hit to heal Soul Link Damage % of the hit, default 20%"
+  ],
+  "weapon_soul_link_damage": [
+   "Soul Link Damage",
+   "Soul Link healing, % of the hit"
+  ],
+  "wenwu": [
+   "Wenwu (per enchant +15% dmg, per level +0.2 AD; no ench -50%)",
+   "Gain 15% damage per enchantment and 0.2 attack damage per enchantment level. Unenchanted weapons deal 50% less damage."
+  ],
+  "wither": [
+   "Wither Target",
+   "Hits have a chance to inflict Wither, causing health loss over time."
+  ]
+ },
+ "skills": {
+  "archers:barrage": [
+   "Barrage",
+   "Fires multiple arrows in quick succession.",
+   "Arrow damage ×1.15"
+  ],
+  "archers:entangling_roots": [
+   "Entangling Roots",
+   "Summon roots for 8 seconds to slow nearby enemies."
+  ],
+  "archers:magic_arrow": [
+   "Magic Arrow",
+   "Shoots a magical arrow piercing all enemies in its path, dealing damage to each target. The longer the cast is held, the harder it hits and the further the arrow flies.",
+   "Damage (Physical Ranged) ×1.8"
+  ],
+  "archers:power_shot": [
+   "Power Shot",
+   "Your next 2 arrows apply Hunter's Mark for 12 seconds. Each stack increases damage taken, up to 2 stacks."
+  ],
+  "archers:rain_of_arrows": [
+   "Rain of Arrows",
+   "Rains arrows over the targeted area for 5 seconds, each dealing damage to enemies within 1.5 blocks.",
+   "Damage (Physical Ranged) ×0.92"
+  ],
+  "archers:spirit_wolf": [
+   "Spirit Wolf Pack",
+   "Summons a pack of 2–10 Spirit Wolves to fight by your side for 30 seconds, empowered by your Ranged Damage.",
+   "Wolf attack bonus = Ranged Damage ×4.75"
+  ],
+  "archers_expansion:alter_ego": [
+   "Alter Ego",
+   "Turn invisible for 8 seconds and create decoys that explode when destroyed, when they expire or when an enemy touches them."
+  ],
+  "archers_expansion:arctic_volley": [
+   "Arctic Volley",
+   "Fire 8 arctic arrows that damage and chill targets.",
+   "Damage (Frost Ranged) ×0.15"
+  ],
+  "archers_expansion:bearward": [
+   "Polar Bearward",
+   "Summons a Polar Bear to fight by your side for 30 seconds, empowered by your Ranged Damage. The Bear gets a short raging speed boost if its target is some distance away."
+  ],
+  "archers_expansion:bouncing_arrow": [
+   "Bouncing Arrow",
+   "Fire an arrow that ricochets between enemies.",
+   "Damage (Physical Ranged) ×0.85"
+  ],
+  "archers_expansion:choking_gas": [
+   "Choking Gas",
+   "Create a damaging poison cloud on impact.",
+   "Damage (Physical Ranged) ×0.95"
+  ],
+  "archers_expansion:disabling_shot": [
+   "Disabling Shot",
+   "Shoot a target and jump back. The shot deals damage and slows the target for 2 seconds.",
+   "Damage (Physical Ranged) ×1.2"
+  ],
+  "archers_expansion:dual_shot": [
+   "Dual Shot",
+   "Fire two arrows at once. The second arrow ignores the target's temporary immunity after a hit.",
+   "Arrow damage ×0.88"
+  ],
+  "archers_expansion:enchanted_crystal_arrow": [
+   "Enchanted Crystal Arrow",
+   "Deals damage, stuns and freezes the target.",
+   "Damage (Frost Ranged) ×2.8",
+   "Damage (Frost Spell Power) ×3.2"
+  ],
+  "archers_expansion:explosive_barrel": [
+   "Explosive Barrel",
+   "Place a barrel that explodes when struck or approached by an enemy, damaging and igniting nearby enemies."
+  ],
+  "archers_expansion:fast_shot": [
+   "Fast Shot",
+   "Your next shots grant ranged haste."
+  ],
+  "archers_expansion:frozen_fusillade": [
+   "Frozen Fusillade",
+   "Summons a barrage of ice around you, slowing nearby enemies and speeding your allies for 3 seconds."
+  ],
+  "archers_expansion:frozen_pact": [
+   "Frozen Pact",
+   "Damages the target according to their Frozen ticks and reduces its attack for 5 seconds."
+  ],
+  "archers_expansion:frozen_shot": [
+   "Frozen Shot",
+   "Your next shots stack the frosted effect on targets, slowing them and freezing"
+  ],
+  "archers_expansion:pin_down": [
+   "Pin Down",
+   "Damage the target and prevent movement and jumping for 4 seconds.",
+   "Damage (Fire Ranged) ×1.2"
+  ],
+  "archers_expansion:point_blank_shot": [
+   "Point-Blank Shot",
+   "Shoot a target at close range. Knockback increases at shorter distances.",
+   "Damage (Physical Ranged) ×1.4"
+  ],
+  "archers_expansion:scorched_earth": [
+   "Scorched Earth",
+   "Fires a bolt that ignites a line of ground in front of you, dealing damage.",
+   "Damage (Physical Ranged) ×1.6"
+  ],
+  "archers_expansion:smoldering_arrow": [
+   "Smoldering Arrow",
+   "Your next shot creates a small explosion near the target, damaging and burning entities around.",
+   "Damage (Physical Ranged) ×0.7"
+  ],
+  "archers_expansion:venom_cask": [
+   "Venom Cask",
+   "Throw a venom cask that shatters on impact, damaging enemies and leaving a poisonous cloud.",
+   "Damage (Physical Ranged) ×0.85"
+  ],
+  "artificers:1_placemine": [
+   "Place Mine",
+   "Carefully construct a mine on the ground or on the wall. Mines await your input before activating."
+  ],
+  "artificers:arcane_force": [
+   "Arcane Launch",
+   "The explosive deals negligible arcane damage, and launches the triggering enemies into the sky upon detonation.",
+   "Damage (Physical Ranged) ×0.4"
+  ],
+  "artificers:detonate_mines": [
+   "Detonate Mines",
+   "All your placed mines detonate in reverse order of placement, up to 4 per second."
+  ],
+  "artificers:disengage": [
+   "Disengage",
+   "Place down a cloud of smoke, giving friendlies inside it the Shrouded buff, increasing Stealth by 400%. Enemies in the cloud glow."
+  ],
+  "artificers:explosion": [
+   "Flameblast",
+   "The explosive combusts upon activation, dealing fire ranged damage in a 3.5 block radius with multiple explosions.",
+   "Damage (Physical Ranged) ×0.4"
+  ],
+  "artificers:focus_shot": [
+   "Martial Cadence",
+   "Activate to give yourself 8 stacks of Martial Cadence, draw speed by 12.5% per stack. Firing a shot expends a stack of Martial Cadence, but if the shot hits the stack is reapplied."
+  ],
+  "artificers:icenova": [
+   "Ice Nova",
+   "The explosive performs an ice nova upon activation, dealing frost ranged damage in a 6 block radius",
+   "Damage (Physical Ranged) ×1"
+  ],
+  "artificers:laytrap": [
+   "Lay Trap",
+   "Lay down a trap, which activates when a hostile walks on top of it. Traps are invisible to enemies more than 8 blocks away."
+  ],
+  "artificers:lights_out": [
+   "Lights Out",
+   "Give yourself a buff for 8 seconds that doubles your Ranged Damage, until you next hit with a Rifle, Bow, or Crossbow, expending the buff. If an enemy dies immediately after expending this buff, the cooldown of this ability is refreshed and the buff is reapplied."
+  ],
+  "artificers:place_mortar": [
+   "Place Mortar",
+   "Place a mortar in front of you which targets nearby enemies with a rain of fire projectiles."
+  ],
+  "artificers:pocket_mortar": [
+   "Pocket Rocket",
+   "25% chance on hit with a Rifle or Arrow to send a flame projectile in an arc towards the hit enemy, dealing ranged damage.",
+   "Damage (Physical Ranged) ×0.8"
+  ],
+  "artificers:reengage": [
+   "Coup de Grace",
+   "Blink forward up to 4 blocks, immediately loading your weapon and refreshing its magazine, if it has one. For the next eight seconds, you have 100% armor penetration for an amount of arrows that hit equal to your magazine size."
+  ],
+  "artificers:siege_cascade": [
+   "Siege Cascade",
+   "Mark enemies in a cone in front of you to be bombarded by fire projectiles.",
+   "Damage (Physical Ranged) ×0.6"
+  ],
+  "artificers:throwbomb": [
+   "Throw Bomb",
+   "Throw a bomb which activates upon collision with a block or entity."
+  ],
+  "bards_rpg:armys_paeon": [
+   "Army's Paeon",
+   "Buff nearby allies for 8 seconds, enhance their strength if you damage enemies. The effect can be stacked 3 times."
+  ],
+  "bards_rpg:crescendo": [
+   "Crescendo",
+   "Play a chord that damages and stuns enemies in its path. Each stack increases damage taken.",
+   "Damage (Arcane Spell Power) ×0.8"
+  ],
+  "bards_rpg:encore": [
+   "Encore",
+   "Deals damage to nearby targets and motivates allies by slightly reducing active spells cooldowns. The range increases, the longer you charge.",
+   "Damage (Arcane Spell Power) ×0.6"
+  ],
+  "bards_rpg:magical_ballad": [
+   "Magical Ballad",
+   "Fire a piercing magical ballad that damages enemies and empowers nearby allies.",
+   "Damage (Arcane Spell Power) ×0.75"
+  ],
+  "bards_rpg:vicious_mockery": [
+   "Vicious Mockery",
+   "Taunt and damage a target. Each stack reduces its offensive power and increases damage taken, up to 5 stacks.",
+   "Damage (Arcane Spell Power) ×0.75"
+  ],
+  "bards_rpg:wardens_paean": [
+   "Warden's Paean",
+   "The next applied status effects (up to 4), for 8 seconds get removed. Beneficial Effects from Enemies, Harmful Effects from allies."
+  ],
+  "berserker_rpg:apprehend": [
+   "Apprehend",
+   "Sweep the area ahead, pulling enemies toward you and reducing their armor.",
+   "Damage (Rage Melee) ×0.5"
+  ],
+  "berserker_rpg:blood_reckoning": [
+   "Blood Reckoning",
+   "Gain absorption based on missing health. When it expires, convert part of the remaining absorption into healing."
+  ],
+  "berserker_rpg:bloody_strike": [
+   "Bloody Strike",
+   "Deal physical damage and trade some health for absorption. This trade is skipped below half a heart.",
+   "Damage (Rage Melee) ×0.65"
+  ],
+  "berserker_rpg:northerners_guillotine": [
+   "Northerners Guillotine",
+   "Leap at the target for 20% bonus damage. Each level of a harmful effect increases damage. The hit always crits below the target health threshold."
+  ],
+  "berserker_rpg:outrage": [
+   "Outrage",
+   "Remove harmful effects and increase attack damage. Active Rage extends the duration."
+  ],
+  "berserker_rpg:wild_rage": [
+   "Wild Rage",
+   "Gain rage and attack speed, stacking up to 9 times."
+  ],
+  "brimstone-battlemages:aether_ray": [
+   "Albrecht's Aether Ray",
+   "Disintegrate enemies in front of you, dealing Arcane damage per second.",
+   "Damage (Arcane Spell Power) ×4.8"
+  ],
+  "brimstone-battlemages:arcanopulse": [
+   "Allagast's Arcanopulse",
+   "Blast all enemies in a cone in front of you, dealing Arcane damage as well as heavy knockback.",
+   "Damage (Arcane Spell Power) ×2.8"
+  ],
+  "brimstone-battlemages:devastation": [
+   "Ulzuin's Devastation",
+   "Drop four shards from the sky, each dealing Fire and Arcane damage.",
+   "Damage (Fire Spell Power) ×2.65",
+   "Damage (Arcane Spell Power) ×2.65"
+  ],
+  "brimstone-battlemages:drain_essence": [
+   "Dreeg's Essence Drain",
+   "Shoot a projectile that deals arcane damage, giving you Regeneration 3 for 1 second.",
+   "Damage (Arcane Spell Power) ×1.85"
+  ],
+  "brimstone-battlemages:fire_burst": [
+   "Ignaffar's Combustion",
+   "Make the target area combust, dealing fire damage in a localized area.",
+   "Damage (Fire Spell Power) ×2.1"
+  ],
+  "brimstone-battlemages:flame_torrent": [
+   "Kalastor's Flame Torrent",
+   "Channel while moving unimpaired, dealing fire damage to enemies in a narrow cone in front of you.",
+   "Damage (Fire Spell Power) ×4.25"
+  ],
+  "brimstone-battlemages:frost_barrage": [
+   "Iskandra's Icicle Barrage",
+   "Fire a sequence of 6 icicles, each dealing frost damage.",
+   "Damage (Frost Spell Power) ×1.65"
+  ],
+  "brimstone-battlemages:frost_fan": [
+   "Haggarad's Frost Fan",
+   "Shoot five frostbolts in a fan in front of you, each dealing frost damage.",
+   "Damage (Frost Spell Power) ×1.95"
+  ],
+  "brimstone-battlemages:frost_glyph": [
+   "Iskandra's Frost Glyph",
+   "Place a short-lived frost glyph on the ground which activates after a short delay, deaing frost damage in an area.",
+   "Damage (Frost Spell Power) ×3.2"
+  ],
+  "brimstone-battlemages:ignition": [
+   "Solael's Gaze",
+   "Unleash a burst of flame in a cone, dealing fire damage",
+   "Damage (Fire Spell Power) ×3.65"
+  ],
+  "brimstone-battlemages:lightning_tendrils": [
+   "Ulzuin's Grasp",
+   "Electrify a single enemy, dealing Lightning damage per second, based on your Arcane power.",
+   "Damage (Arcane Spell Power) ×2.3"
+  ],
+  "brimstone-battlemages:replicating_missile": [
+   "Panetti's Replicating Missile",
+   "Shoot a replicating missile at an enemy, which chain reacts and ricochets on hit, dealing Arcane damage.",
+   "Damage (Arcane Spell Power) ×1.2"
+  ],
+  "brimstone-battlemages:sigil_of_consumption": [
+   "Bysmiel's Sigil",
+   "Mark the ground under you to erupt after a delay, dealing arcane damage in an area, and giving you 1 stack of Regeneration per enemy for 1 second.",
+   "Damage (Arcane Spell Power) ×2.5"
+  ],
+  "brimstone-battlemages:sky_shard": [
+   "Trozan's Sky Shards",
+   "Channel to drop shards from the sky, dealing Frost damage per second.",
+   "Damage (Frost Spell Power) ×1.2"
+  ],
+  "brimstone-battlemages:tempest": [
+   "Callidor's Tempest",
+   "Release a nova that deals both fire and arcane damage.",
+   "Damage (Fire Spell Power) ×2.8",
+   "Damage (Arcane Spell Power) ×2.8"
+  ],
+  "druids:barkskin": [
+   "Barkskin",
+   "Gives the caster some defense and thorns."
+  ],
+  "druids:bramble_shot": [
+   "Bramble Shot",
+   "Launches a wood projectile, dealing nature spell damage and applying Fatal Poison",
+   "Damage (Nature Spell Power) ×0.5"
+  ],
+  "druids:bramble_volley": [
+   "Bramble Volley",
+   "Fire 3 wooden projectiles that deal nature damage.",
+   "Damage (Nature Spell Power) ×0.5"
+  ],
+  "druids:dart_shot": [
+   "Dart Shot",
+   "Shoots a dart that deals damage.",
+   "Damage (Nature Spell Power) ×0.7"
+  ],
+  "druids:mass_entanglement": [
+   "Mass Entanglement",
+   "Roots, damages and poisons all enemies in range.",
+   "Damage (Nature Spell Power) ×0.15"
+  ],
+  "druids:vine_whip": [
+   "Vine Whip",
+   "Send forth vines that pull and poison an enemy."
+  ],
+  "elemental_wizards_rpg:aqua_bubble_beam": [
+   "Bubble Beam",
+   "Channel a cone of bubbles that damages enemies and heals allies.",
+   "Healing (Water Spell Power) ×0.3",
+   "Damage (Water Spell Power) ×0.85"
+  ],
+  "elemental_wizards_rpg:aqua_healing_rain": [
+   "Healing Rain Cloud",
+   "Create a rain cloud for 12 seconds that heals allies and damages enemies.",
+   "Healing (Water Spell Power) ×0.5",
+   "Damage (Water Spell Power) ×0.7"
+  ],
+  "elemental_wizards_rpg:aqua_hydro_beam": [
+   "Hydro Beam",
+   "Channel a powerful beam of pressurized water that deals damage and soaks enemies in its path.",
+   "Damage (Water Spell Power) ×0.8"
+  ],
+  "elemental_wizards_rpg:aqua_springwater": [
+   "Springwater",
+   "Release a burst of cleansing water that heals allies and damages enemies around you.",
+   "Healing (Water Spell Power) ×0.2",
+   "Damage (Water Spell Power) ×0.7"
+  ],
+  "elemental_wizards_rpg:aqua_tidal_wave": [
+   "Tidal Wave",
+   "Send a wave back and forth to damage and repel targets.",
+   "Damage (Water Spell Power) ×1"
+  ],
+  "elemental_wizards_rpg:aqua_waterball": [
+   "Waterballs",
+   "Shoots multiple water balls that deal damage.",
+   "Damage (Water Spell Power) ×2.1",
+   "Healing (Water Spell Power) ×0.1"
+  ],
+  "elemental_wizards_rpg:terra_drip_circle": [
+   "Terra Circle",
+   "Drop two rings of stalactites that damage enemies and cause bleeding.",
+   "Per hit = 1.2 × Earth Spell Power × 3.7 × your armor"
+  ],
+  "elemental_wizards_rpg:terra_earth_golem": [
+   "Earth Golem",
+   "Summon an Earth Golem that slams the ground, throws rocks and summons spikes that launch enemies.",
+   "Melee damage ×5. Slam and spike power multipliers are 0.5 ×5 and 0.8 ×5, respectively."
+  ],
+  "elemental_wizards_rpg:terra_earthquake": [
+   "Earthquake",
+   "Shake the ground to damage and launch enemies and inflict tremors.",
+   "Per hit = 3 × Earth Spell Power × 5.8 × your armor"
+  ],
+  "elemental_wizards_rpg:terra_impale": [
+   "Impale",
+   "Impale and immobilize the target. Generic Spell Power bonus equals current power minus base power.",
+   "Damage = max(0, 5 × (1.2 × Generic Spell Power bonus + 2 × Earth Spell Power))"
+  ],
+  "elemental_wizards_rpg:terra_shattering_stone": [
+   "Shattering Stone",
+   "Launch a stone that shatters on impact, sending fragments in all directions that cause damage and bleeding wounds.",
+   "Damage (Earth Spell Power) ×0.7"
+  ],
+  "elemental_wizards_rpg:terra_stone_flesh": [
+   "Stone Flesh",
+   "Encase yourself and nearby allies in stone armor. At full health, the next hit deals 50% less damage. Each stack adds armor and armor toughness."
+  ],
+  "elemental_wizards_rpg:wind_aeroblast": [
+   "Aeroblast",
+   "Unleash a powerful blast of concentrated air that launches enemies skyward and deals damage.",
+   "Damage (Air Spell Power) ×0.8"
+  ],
+  "elemental_wizards_rpg:wind_stormdraft": [
+   "Storm Draft",
+   "Channel bursts of high pressure air that deal damage and shortly stun enemies.",
+   "Damage (Air Spell Power) ×1.1"
+  ],
+  "elemental_wizards_rpg:wind_tornado": [
+   "Tornado",
+   "Summons a devastating tornado, pulling and lifting enemies while dealing damage to them.",
+   "Damage (Air Spell Power) ×0.2"
+  ],
+  "elemental_wizards_rpg:wind_twister": [
+   "Twister",
+   "Release a circling whirlwind that damages and knocks back enemies.",
+   "Damage (Air Spell Power) ×0.7"
+  ],
+  "elemental_wizards_rpg:wind_updraft": [
+   "Updraft",
+   "Create a powerful updraft that lifts enemies into the air, leaving them vulnerable while suspended and dealing damage.",
+   "Damage (Air Spell Power) ×0.75"
+  ],
+  "elemental_wizards_rpg:wind_windfield": [
+   "Windfield",
+   "Create a wind field that damages enemies and slows them for 5 seconds.",
+   "Damage (Air Spell Power) ×0.8"
+  ],
+  "extraspellattributes:sneak_attack": [
+   "Sneak Attack",
+   "Strike an enemy with a precise melee attack for 1.5x damage. If you are under the effect of a concealment effect (Invisibility, Vanish..), consume the concealment to guarantee a critical strike. If the attack also critically strikes naturally, it ignores armor.",
+   "Damage (Physical Melee) ×1.5"
+  ],
+  "forcemaster_rpg:asal": [
+   "Asalraalaikum",
+   "A devastating charged punch that deals massive damage. Consumes Arcane Overflow and exhausts the caster.",
+   "Damage (Arcane Spell Power) ×3"
+  ],
+  "forcemaster_rpg:baraqijal_esna": [
+   "Baraqijal Esna",
+   "Launches a bolt of Baraqijal's light, dealing arcane damage and stacking the target with Light of Baraqijal for 9 seconds, lowering their resistance to arcane magic and damaging them over time.",
+   "Damage (Arcane Spell Power) ×0.35"
+  ],
+  "forcemaster_rpg:belial_smashing": [
+   "Belial Smashing",
+   "Charges to the targets direction, punching all enemies in your path."
+  ],
+  "forcemaster_rpg:nen_sphere": [
+   "Nen Sphere",
+   "Charge a magic sphere, unleashing it as a piercing beam. The longer you charge, the further and harder it strikes, dealing damage and overloading you with Arcane Overflow, scaling with your charge.",
+   "Damage (Arcane Spell Power) ×0.7"
+  ],
+  "forcemaster_rpg:sonic_hand": [
+   "Sonic Hand",
+   "Unleashes 5 blindingly fast fist strikes, each dealing melee damage. Consumes Arcane Overflow."
+  ],
+  "forcemaster_rpg:stonehand": [
+   "Stonehand",
+   "Temporarily gain a chance to stun on hit with fist weapons."
+  ],
+  "lne_archers:rangers_focus": [
+   "Ranger´s Focus",
+   "Charge while stationary to boost ranged damage, haste and velocity for 12 seconds. Your shots create damaging magic zones on impact.",
+   "Damage (Physical Ranged) ×0.95"
+  ],
+  "lne_paladins:holy_prevention": [
+   "Holy Prevention",
+   "Protect a target by reducing incoming damage."
+  ],
+  "lne_paladins:paladin_sky_splitter": [
+   "Templar's Sky Splitter",
+   "Call down a ring of swords to damage enemies around you and boost your attack damage.",
+   "Damage (Life Spell Power) ×1.2"
+  ],
+  "lne_rogues:dancing_dagger": [
+   "Dancing Dagger",
+   "Throw a dagger that ricochets between enemies, dealing damage and applying grievous wounds for 5 seconds.",
+   "Damage (Physical Melee) ×1.2"
+  ],
+  "lne_rogues:second_wind": [
+   "Second Wind",
+   "Recover some missing health every 2 seconds for 12.5 seconds and gain absorption based on maximum health."
+  ],
+  "lne_wizards:arcane_starfall": [
+   "Falling Star",
+   "Calls a falling astral star, causing arcane spell damage. Consumes all Arcane Charges.",
+   "Damage (Arcane Spell Power) ×4.78"
+  ],
+  "lne_wizards:fire_flamerush": [
+   "Flamerush",
+   "Dash forward, leaving damaging flames in your wake. Gain movement speed and Fire Spell Power for 4 seconds."
+  ],
+  "lne_wizards:frost_ray": [
+   "Ray of Frost",
+   "Casts a cold beam, causing damage and slowly freezes the target.",
+   "Damage (Frost Spell Power) ×1"
+  ],
+  "oathswornpaladins:consecrate": [
+   "Consecrate",
+   "Consecrate the ground underneath you, dealing damage to enemies while healing allies over time.",
+   "Damage (Life Spell Power) ×0.3",
+   "Healing (Life Spell Power) ×0.2"
+  ],
+  "oathswornpaladins:oath_of_determination": [
+   "Oath of Determination",
+   "4 seconds after taking damage, recover health and gain Strength for 4 seconds.",
+   "Healing (Life Spell Power) ×0.8"
+  ],
+  "oathswornpaladins:oath_of_discipline": [
+   "Oath of Discipline",
+   "Upon casting a spell, gain stacking Spell Haste for 4 seconds, up to 3, and Regeneration 1."
+  ],
+  "oathswornpaladins:oath_of_grace": [
+   "Oath of Grace",
+   "Grants absorption to yourself and your recipient when you heal a person."
+  ],
+  "oathswornpaladins:smite": [
+   "Smite",
+   "Smite enemies ahead for holy and melee damage and heal allies.",
+   "Damage (Life Spell Power) ×1.6",
+   "Damage (Life Spell Power) ×1",
+   "Healing (Life Spell Power) ×0.8"
+  ],
+  "paladins:barrier": [
+   "Barrier",
+   "Summons a circular barrier, protecting you and allies from projectiles, magic or enemies intruding the area."
+  ],
+  "paladins:battle_banner": [
+   "Battle Banner",
+   "Increases attack speed and knockback resistance for you and allies nearby, within 3 blocks, for 10 seconds."
+  ],
+  "paladins:blessed_strikes": [
+   "Blessed Strikes",
+   "Channels holy light into your weapon, blessing it up to 5 times. Each melee strike spends a blessing to deal additional spell damage.",
+   "Damage (Life Spell Power) ×0.5"
+  ],
+  "paladins:circle_of_healing": [
+   "Circle of Healing",
+   "Heals you and friendly targets around you.",
+   "Healing (Healing Power) ×0.4"
+  ],
+  "paladins:divine_protection": [
+   "Divine Protection",
+   "Protects you from the next incoming attacks (up to 2), for 8 seconds."
+  ],
+  "paladins:flash_heal": [
+   "Flash Heal",
+   "Heals you or a friendly target.",
+   "Healing (Life Spell Power) ×1.2"
+  ],
+  "paladins:holy_beam": [
+   "Holy Light",
+   "Channels a beam of light, healing friends, and dealing spell damage to enemies every second.",
+   "Healing (Healing Power) ×0.4",
+   "Damage (Healing Power) ×0.8"
+  ],
+  "paladins:immolation": [
+   "Immolation",
+   "Erupts in holy fire, dealing damage to nearby enemies and setting them ablaze, while healing you and nearby allies.",
+   "Damage (Life Spell Power) ×1.2",
+   "Healing (Life Spell Power) ×0.5"
+  ],
+  "paladins:judgement": [
+   "Judgement",
+   "Strikes your target and enemies around it, within 6 blocks, causing damage and stunning them for 3 seconds.",
+   "Damage (Life Spell Power) ×0.9"
+  ],
+  "paladins:levitate": [
+   "Levitate",
+   "Channel to rise into the air on holy light. When you stop, you keep floating and drift gently back down."
+  ],
+  "paladins:lightwell": [
+   "Lightwell",
+   "Summons a Lightwell that heals you and nearby wounded allies. It lasts 12 seconds."
+  ],
+  "paladins:penance": [
+   "Penance",
+   "Channel a volley of holy bolts at an enemy. Each of the three bolts deals damage and radiates an absorption shield to allies within 8 blocks of your target — your offense is their protection.",
+   "Damage (Healing Power) ×0.55"
+  ],
+  "rogues:bear_trap": [
+   "Bear Trap",
+   "Set 3 bear traps around you, lasting 20 seconds. The first enemy to step into a trap springs it shut, taking damage and being held in place for 3 seconds.",
+   "Damage (Dual Wield) ×1"
+  ],
+  "rogues:charge": [
+   "Charge",
+   "Increases movement speed and knockback resistance, lasts for 2 seconds."
+  ],
+  "rogues:last_stand": [
+   "Last Stand",
+   "Channel to increase maximum health and knockback resistance, up to +100% at 4 stacks.",
+   "Healing (Health) ×0.32"
+  ],
+  "rogues:mortal_strike": [
+   "Mortal Strike",
+   "Strike overhead and inflict Bleeding for 6 seconds.",
+   "Weapon damage ×3.7"
+  ],
+  "rogues:mutilate": [
+   "Mutilate",
+   "Tear into everything in front of you with both weapons. Strikes with the damage of both held weapons."
+  ],
+  "rogues:shadow_step": [
+   "Shadowstep",
+   "Step through the shadows to appear behind your target."
+  ],
+  "rogues:shock_powder": [
+   "Shock Powder",
+   "Stuns nearby enemies for 2 seconds."
+  ],
+  "rogues:shout": [
+   "Demoralizing Shout",
+   "Shout at nearby enemies to deal damage and reduce their attack damage for 8 seconds.",
+   "Damage (Physical Melee) ×0.2"
+  ],
+  "rogues:slice_and_dice": [
+   "Slice & Dice",
+   "Enter a trance that grants power on each attack, up to 9 stacks."
+  ],
+  "rogues:throw": [
+   "Shattering Throw",
+   "Throw your weapon to damage the target and reduce armor for 8 seconds. Charging increases damage and range.",
+   "Damage (Physical Melee) ×1.4"
+  ],
+  "rogues:throw_net": [
+   "Throw Net",
+   "Hurl a weighted net, dealing damage and pinning the target in place for 3 seconds. The longer the cast is held, the harder it lands and the further it flies.",
+   "Damage (Physical Melee) ×0.1"
+  ],
+  "rogues:vanish": [
+   "Vanish",
+   "Vanish from sight, entering stealth for 8 seconds. Performing any action or taking damage will break the effect."
+  ],
+  "samurai_rpg:bushido": [
+   "Bushido",
+   "Temporarily boost attack damage, attack speed, movement speed, critical chance and critical damage."
+  ],
+  "samurai_rpg:full_moon": [
+   "Roar of the Full Moon",
+   "Charge and slash in a cone ahead of you.",
+   "Damage (Physical Melee) ×3.5"
+  ],
+  "samurai_rpg:issen": [
+   "Issen",
+   "Charge and dash forward to deal damage. Charging longer increases dash distance.",
+   "Damage (Physical Melee) ×1.5"
+  ],
+  "samurai_rpg:noto": [
+   "Noto",
+   "Empower your next basic melee attack or Samurai attack skill. Parrying only consumes the effect if the counterattack hits."
+  ],
+  "samurai_rpg:shinto_mekkyaku": [
+   "Shinto Mekkyaku",
+   "Restore a portion of maximum health on each successful attack, once per attack regardless of target count."
+  ],
+  "samurai_rpg:tenko": [
+   "Tenko",
+   "Focus and throughst in your aim direction. Distance scales with melee reach.",
+   "Damage (Physical Melee) ×2"
+  ],
+  "savaru_affixes:bg_charge_slash": [
+   "Charge Slash",
+   "A charging swipe flowing into a cleave finisher."
+  ],
+  "savaru_affixes:bg_skyward_strike": [
+   "Skyward Strike",
+   "Charge for 5s, then a launching strike for massive damage."
+  ],
+  "savaru_affixes:bg_spinning_slash": [
+   "Spinning Slash",
+   "A whirlwind spin flowing into a cleave finisher."
+  ],
+  "savaru_affixes:bg_triple_slash": [
+   "Triple Slash",
+   "Two rapid slashes flowing straight into a vaulting slam finisher."
+  ],
+  "savaru_affixes:noname_cleave": [
+   "spell.savaru_affixes.noname_cleave.name",
+   "Spin to strike enemies around you."
+  ],
+  "savaru_affixes:noname_flurry": [
+   "spell.savaru_affixes.noname_flurry.name",
+   "Slash twice in quick succession."
+  ],
+  "savaru_affixes:noname_smash": [
+   "spell.savaru_affixes.noname_smash.name",
+   "Knock the target back and temporarily disable shields and item use."
+  ],
+  "savaru_affixes:noname_vaulting_slam": [
+   "spell.savaru_affixes.noname_vaulting_slam.name",
+   "Leap and slam the ground, dealing melee damage and knocking back nearby enemies."
+  ],
+  "savaru_affixes:sky_sword_destiny": [
+   "Sky Destiny",
+   "Launch yourself upward and fire a homing fireball for (500% of your armor + 150% of your maximum health) magic damage. Follow the hit with lightning for (20 + 15% of the target's missing health)."
+  ],
+  "savaru_affixes:sky_sword_feather": [
+   "Sky Feather",
+   "Spin-slash enemies within 4 blocks for (30 + 210% of your maximum health) magic damage. Fire 50 ice crystals clockwise in a horizontal ring, one every 0.02 seconds. Each crystal deals (70% of attack damage + 250% of current mana) magic damage."
+  ],
+  "savaru_affixes:sky_sword_flight": [
+   "Sky Flight",
+   "Dash and slash enemies in your path for (150 + 2.5% of the target's maximum health) magic damage. Fire 1 clockwise-spinning flame crystal forward for (20% of attack damage + 25% of current mana) magic damage."
+  ],
+  "savaru_affixes:sky_sword_vortex": [
+   "Sky Vortex",
+   "Roll forward and slash enemies in your path for (25 + 350% of your armor) magic damage. Fire 50 arcane crystals in a clockwise vertical ring, sweeping from overhead toward the direction of your roll and down. Fire one every 0.005 seconds. Each crystal deals (70% of attack damage + 250% of current mana) magic damage."
+  ],
+  "savaru_affixes:soul_eater_cleave": [
+   "spell.savaru_affixes.soul_eater_cleave.name",
+   "Spin to strike enemies around you."
+  ],
+  "savaru_affixes:soul_eater_flurry": [
+   "spell.savaru_affixes.soul_eater_flurry.name",
+   "Slash twice in quick succession."
+  ],
+  "savaru_affixes:soul_eater_skyward_strike": [
+   "spell.savaru_affixes.soul_eater_skyward_strike.name",
+   "Slash upward to launch enemies ahead."
+  ],
+  "savaru_affixes:soul_eater_swipe": [
+   "spell.savaru_affixes.soul_eater_swipe.name",
+   "Slide forward and slash enemies along your path."
+  ],
+  "savaru_affixes:white_dragon_scythe_cleave": [
+   "spell.savaru_affixes.white_dragon_scythe_cleave.name",
+   "Spin to strike enemies around you."
+  ],
+  "savaru_affixes:white_dragon_scythe_ground_slam": [
+   "spell.savaru_affixes.white_dragon_scythe_ground_slam.name",
+   "Leap and slam the ground to damage enemies near the landing point."
+  ],
+  "savaru_affixes:white_dragon_scythe_swipe": [
+   "spell.savaru_affixes.white_dragon_scythe_swipe.name",
+   "Slide forward and slash enemies along your path."
+  ],
+  "savaru_affixes:white_dragon_scythe_whirlwind": [
+   "spell.savaru_affixes.white_dragon_scythe_whirlwind.name",
+   "Spin continuously to attack nearby enemies."
+  ],
+  "soulwarden:ancestral_guardian": [
+   "Ancestral Guardian",
+   "Summon an Ancestral Guardian to protect you. This minion's health and damage scale with Soul Power (+12.5% per 1 Soul Power)"
+  ],
+  "soulwarden:ancestral_totem": [
+   "Ancestral Totem",
+   "Summon forth an ancestral totem that emits a shockwave every three seconds, dealing physical damage in an area based on your melee weapon. Health and Duration is based on your Soul Power."
+  ],
+  "soulwarden:bind": [
+   "Bind",
+   "Bind the nearest Soul Fragment to your servitude, manifesting as a zombie minion that fights alongside you for a limited time. Minion health and damage scale with Soul Power (+12.5% per 1 Soul Power)."
+  ],
+  "soulwarden:guide": [
+   "Guide",
+   "Guide the nearest Soul Fragment to the afterlife, granting you 1 stack of Soul Power, up to 10."
+  ],
+  "soulwarden:pain_attunement": [
+   "Pain Attunement",
+   "Take 5 magic damage to create a Soul Fragment at your feet."
+  ],
+  "soulwarden:pilgrimage": [
+   "Exodus",
+   "Guide all nearby Soul Fragments to the afterlife, providing Regeneration 5 and Exodus (100% increased Soul Power) for a three seconds per soul."
+  ],
+  "spellblades:arcane_burst": [
+   "Arcane Burst",
+   "Fire arcane tendrils on melee hit, dealing arcane damage each.",
+   "Damage (Arcane Spell Power) ×2.1"
+  ],
+  "spellblades:cinder_burst": [
+   "Cinder Burst",
+   "Bring your blade down and detonate the ground, dealing damage to everything within 5 blocks, hurling enemies back and setting them ablaze for 9 seconds. Scales with both your attack damage and Fire Spell Power.",
+   "Damage (Fire Spell Power) ×1"
+  ],
+  "spellblades:cleave": [
+   "Frost Cleave",
+   "Cleave enemies around you, dealing melee damage plus an additional frost damage.",
+   "Damage (Physical Melee) ×1",
+   "Damage (Frost Spell Power) ×1.2"
+  ],
+  "spellblades:ember_whirl": [
+   "Ember Whirl",
+   "Lunge forward and spin the blade in a full circle, dealing fire damage to everything around you and setting it alight for 5 seconds.",
+   "Damage (Fire Spell Power) ×0.9",
+   "Weapon damage ×1.3"
+  ],
+  "spellblades:flame_burst": [
+   "Flame Burst",
+   "Deal fire damage in an area on melee hit.",
+   "Damage (Fire Spell Power) ×2.1"
+  ],
+  "spellblades:flurry": [
+   "Dragon's Flurry",
+   "Perform a series of strikes, dealing melee damage with each strike, plus an additional fire damage.",
+   "Damage (Fire Spell Power) ×3.2"
+  ],
+  "spellblades:frost_burst": [
+   "Frost Burst",
+   "Fire frost projectiles on melee hit, dealing frost damage each.",
+   "Damage (Frost Spell Power) ×2.1"
+  ],
+  "spellblades:gale_step": [
+   "Gale Step",
+   "Dash forward with a slashing cut, dealing arcane damage and marking whatever it touches with a glow for 3 seconds.",
+   "Damage (Arcane Spell Power) ×0.7",
+   "Weapon damage ×1.2"
+  ],
+  "spellblades:glacial_plunge": [
+   "Glacial Plunge",
+   "Lunge in with a plunging cut for frost damage, shattering into an icy burst that slows everything within 3 blocks for 4 seconds.",
+   "Damage (Frost Spell Power) ×1.4",
+   "Weapon damage ×1.3"
+  ],
+  "spellblades:hoarfrost_wave": [
+   "Hoarfrost Wave",
+   "Sweep a wave of rime through a cone in front of you, dealing damage, heavily slowing everything it touches for 6 seconds and sapping the strength of their blows. Scales with both your attack damage and Frost Spell Power; the Weakness deepens with Spell Power.",
+   "Damage (Frost Spell Power) ×1"
+  ],
+  "spellblades:piercing_lance": [
+   "Piercing Lance",
+   "Plant your feet and drive the blade straight out, dealing arcane damage to everything in its path and opening a 6 second bleed. The bleed deepens with your Spell Power.",
+   "Damage (Arcane Spell Power) ×1.5",
+   "Weapon damage ×1.4"
+  ],
+  "spellblades:radiant_descent": [
+   "Radiant Descent",
+   "Raise your blade and call down pillars of light, dealing damage to everything within 7 blocks, briefly stunning them and disrupting shields and item use for 3 seconds. Scales with both your attack damage and Arcane Spell Power.",
+   "Damage (Arcane Spell Power) ×1"
+  ],
+  "spellblades:rising_flame": [
+   "Rising Flame",
+   "A rising cut that deals fire damage, lofts the target into the air, and sets it ablaze for 4 seconds.",
+   "Damage (Fire Spell Power) ×1.3",
+   "Weapon damage ×1.4"
+  ],
+  "spellblades:smash": [
+   "Force Smash",
+   "Smash an enemy in front of you, dealing melee damage plus an additional arcane damage. Deals heavy knockback.",
+   "Damage (Arcane Spell Power) ×1.4"
+  ],
+  "spellblades:warding_sweep": [
+   "Warding Sweep",
+   "Sweep your blade into a guard, turning aside every arrow and projectile for 4 seconds and granting Resistance while it lasts. The Resistance strengthens with your Spell Power."
+  ],
+  "stormcaller:chain_lightning": [
+   "Chain Lightning",
+   "Chain lightning between nearby targets.",
+   "Damage (Lightning Spell Power) ×0.665"
+  ],
+  "stormcaller:lightning_bolt": [
+   "Lightning Bolt",
+   "Fire a fast lightning bolt that jumps to nearby targets.",
+   "Damage (Lightning Spell Power) ×0.76"
+  ],
+  "stormcaller:lightning_nova": [
+   "Lightning Nova",
+   "Release lightning around you to damage, repel and stun enemies. Bosses are slowed instead of stunned.",
+   "Damage (Lightning Spell Power) ×0.475"
+  ],
+  "stormcaller:static_shield": [
+   "Static Shield",
+   "Reduce incoming damage for 8 seconds and strike melee attackers with lightning.",
+   "Damage (Lightning Spell Power) ×0.38"
+  ],
+  "stormcaller:storm_elemental": [
+   "Storm Elemental",
+   "Summons a Storm Elemental for 30 seconds. It follows you and hurls Lightning Bolts at your enemies, empowered by your Lightning Spell Power."
+  ],
+  "stormcaller:thunderstorm": [
+   "Thunderstorm",
+   "Summon a thundercloud for 6 seconds. Every second it strikes enemies within 4 blocks below it.",
+   "Damage (Lightning Spell Power) ×0.28"
+  ],
+  "tavern_brawl:charge_punch": [
+   "Charge Punch",
+   "Charge a heavy punch to disrupt the target for 4 seconds.",
+   "Damage (Physical Melee) ×1.5",
+   "Weapon damage ×1.5"
+  ],
+  "tavern_brawl:dunk": [
+   "Dunk",
+   "Sprint forward and Smash an enemy downward with a lunging strike. Low cooldown but low damage."
+  ],
+  "tavern_brawl:overextend": [
+   "Overextend",
+   "Plant yourself and strike decisively. If you hit, restore your Grit to its new maximum, then for 8 seconds, gain 1 Max Grit and 50% increased Grit Recharge Speed.",
+   "Weapon damage ×1.2"
+  ],
+  "tavern_brawl:pummel": [
+   "Pummel",
+   "Lunge forward with a crushing blow that Smashes the target downward, dealing 2x melee damage. Doesn't move you if you're airborne.",
+   "Damage (Physical Melee) ×1"
+  ],
+  "tavern_brawl:rising_uppercut": [
+   "Rising Uppercut",
+   "Lunge forward and Smash an enemy upward with an uppercut.",
+   "Weapon damage ×1.3"
+  ],
+  "tavern_brawl:slobberknocker": [
+   "Slobberknocker",
+   "Smash an enemy upwards with a brutal punch.",
+   "Weapon damage ×1.2"
+  ],
+  "witcher_rpg:aard": [
+   "Aard",
+   "Telekinetic throughst that knocks targets back and deals sign-damage around the caster.",
+   "Damage (Aard) ×0.75"
+  ],
+  "witcher_rpg:aard_sweep": [
+   "Aard Sweep",
+   "A 360 degree telekinetic blast dealing damage and knocking back all nearby enemies.",
+   "Damage (Aard) ×0.6"
+  ],
+  "witcher_rpg:axii": [
+   "Axii",
+   "Charm the target for 5 seconds, stopping its attacks and increasing damage taken."
+  ],
+  "witcher_rpg:axii_puppet": [
+   "Axii Puppet",
+   "Take control of a target for 8 seconds. It fights on your side with increased attack damage."
+  ],
+  "witcher_rpg:battle_trance": [
+   "Battle Trance",
+   "Enter a battle trance for 5 seconds to increase attack damage."
+  ],
+  "witcher_rpg:fast_attack": [
+   "Fast Attack",
+   "Performs some fast attacks with small forward momentum."
+  ],
+  "witcher_rpg:igni": [
+   "Igni",
+   "Unleashes a stream of fire dealing damage and setting enemies ablaze.",
+   "Damage (Igni) ×0.8"
+  ],
+  "witcher_rpg:igni_firestream": [
+   "Igni Firestream",
+   "Unleashes a concentrated stream of fire dealing damage and setting enemies ablaze.",
+   "Damage (Igni) ×0.9"
+  ],
+  "witcher_rpg:quen": [
+   "Quen",
+   "Create a protective shield that grants absorption."
+  ],
+  "witcher_rpg:quen_active_shield": [
+   "Quen Active Shield",
+   "Raise an active shield that grants absorption and heals you."
+  ],
+  "witcher_rpg:rend": [
+   "Rend",
+   "A powerful overhead strike that deals heavy damage and disables shields. Range and Damage increases the longer you charge.",
+   "Weapon damage ×2.5"
+  ],
+  "witcher_rpg:strong_attack": [
+   "Strong Attack",
+   "Performs two heavy blows.",
+   "Weapon damage ×1.5",
+   "Weapon damage ×1.5"
+  ],
+  "witcher_rpg:whirl": [
+   "Whirl",
+   "A spinning attack dealing damage to all nearby enemies and blocking arrows.",
+   "Damage (Witcher Melee) ×1.35"
+  ],
+  "witcher_rpg:witcher_senses": [
+   "Witcher Senses",
+   "Reveals all enemies within range, making them Glow and exposing their weaknesses for 6 seconds. Critical hits against exposed enemies deal more damage and are more likely to land."
+  ],
+  "witcher_rpg:yrden": [
+   "Yrden",
+   "Slow enemies inside the circle."
+  ],
+  "witcher_rpg:yrden_magic_trap": [
+   "Yrden Magic Trap",
+   "Places a magical trap that damages and slows enemies that enter it."
+  ],
+  "wizards:arcane_barrage": [
+   "Arcane Barrage",
+   "Conjures 3 Arcane Emitters behind you, firing at your target or where you aim. They last 12 seconds and are empowered by your Arcane Spell Power."
+  ],
+  "wizards:arcane_beam": [
+   "Arcane Beam",
+   "Channels a beam of energy, dealing arcane damage every second. Consumes all Arcane Charges.",
+   "Damage (Arcane Spell Power) ×1"
+  ],
+  "wizards:arcane_blink": [
+   "Blink",
+   "Teleports you forwards for 15 blocks."
+  ],
+  "wizards:arcane_evocation": [
+   "Evocation",
+   "Channel to gain up to 9 stacks of Evocation. Each stack boosts spell critical chance and haste but increases damage taken."
+  ],
+  "wizards:arcane_explosion": [
+   "Arcane Explosion",
+   "Creates a magical explosion around you, causing arcane spell damage to nearby enemies.",
+   "Damage (Arcane Spell Power) ×3.2"
+  ],
+  "wizards:arcane_missile": [
+   "Arcane Missiles",
+   "Channel piercing arcane bolts that deal damage every second.",
+   "Damage (Arcane Spell Power) ×1.2"
+  ],
+  "wizards:fire_breath": [
+   "Fire Breath",
+   "Incinerates targets in front, dealing fire spell damage every second.",
+   "Damage (Fire Spell Power) ×2.6"
+  ],
+  "wizards:fire_hydra": [
+   "Fire Hydra",
+   "Conjures a group of 3 Fire Hydra heads near you, attacking nearby enemies. They last 30 seconds and are empowered by your Fire Spell Power."
+  ],
+  "wizards:fire_meteor": [
+   "Meteor",
+   "Call down meteors that deal fire damage on impact.",
+   "Damage (Fire Spell Power) ×3.65"
+  ],
+  "wizards:fire_slash": [
+   "Flame Slash",
+   "Launches a wide wave of flame, dealing fire spell damage to enemies in its path. The longer the cast is held, the harder it hits and the larger it grows.",
+   "Damage (Fire Spell Power) ×2.2"
+  ],
+  "wizards:fire_storm": [
+   "Firestorm",
+   "Incinerates targets around you, dealing fire spell damage every second.",
+   "Damage (Fire Spell Power) ×1.3"
+  ],
+  "wizards:fire_wall": [
+   "Wall of Flames",
+   "Creates a wall of fire, lasting 8 seconds, dealing fire spell damage continuously to enemies passing through.",
+   "Damage (Fire Spell Power) ×0.8"
+  ],
+  "wizards:frost_blizzard": [
+   "Blizzard",
+   "Channels a rain of frost shards down onto your target and nearby enemies, dealing frost spell damage slowing the target, in 3 blocks radius.",
+   "Damage (Frost Spell Power) ×0.7"
+  ],
+  "wizards:frost_elemental": [
+   "Frost Elemental",
+   "Summons a Frost Elemental to fight by your side for 30 seconds, empowered by your Frost Spell Power."
+  ],
+  "wizards:frost_lance": [
+   "Ice Lance",
+   "Launches a lance of ice, piercing all enemies along its path, dealing frost spell damage and slowing targets for 5 seconds. The longer the cast is held, the harder it hits, the larger and faster the lance, and the further it flies.",
+   "Damage (Frost Spell Power) ×1"
+  ],
+  "wizards:frost_nova": [
+   "Frost Nova",
+   "Freezes targets around you for 6 seconds, causing frost spell damage and blocking their movement. Frozen targets are vulnerable to frost magic.",
+   "Damage (Frost Spell Power) ×0.2"
+  ],
+  "wizards:frost_shield": [
+   "Frost Shield",
+   "Protects you from attacks, projectiles and fire for 8 seconds, but also slows down your movement."
+  ],
+  "wizards:frost_spikes": [
+   "Frost Spikes",
+   "Raises a line of frost spikes from the ground, dealing frost spell damage and freezing enemies caught in their path for 6 seconds. Frozen targets are vulnerable to frost magic.",
+   "Damage (Frost Spell Power) ×0.5"
+  ]
+ }
+}

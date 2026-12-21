@@ -5,7 +5,7 @@ const path = Astro.url.pathname.slice(cfg.base.length)
 <nav aria-label="Language" translate="no">
   <a href={cfg.base+path} lang="zh-TW">繁體</a>
   <a href={cfg.base+'/zh-cn'+path} lang="zh-CN">简体</a>
-  <a href={cfg.base+'/en'+path} lang="en" title="English includes machine translations">English (Beta)</a>
+  <a href={cfg.base+'/en'+path} lang="en">English</a>
 </nav>
 <script>
   for (const link of document.querySelectorAll<HTMLAnchorElement>('nav[translate="no"] a[lang]')) {

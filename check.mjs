@@ -46,6 +46,29 @@ for (const [path,lang,label] of [['en','en','Download Launcher'],['zh-cn','zh-CN
 assert.ok(html('en/wiki/classes/ranger/').includes('up to 60 extra arrows'))
 assert.ok(html('en/wiki/growth/').includes('Gain 2 points every 3 levels'))
 assert.ok(!html('wiki/classes/witcher/').includes(' ×0<'))
+// Compare rendered IDs with the v3.3.5 English catalog, including duplicate Chinese names.
+const game = JSON.parse(read('scripts/game-en.json'))
+const english = [...globSync('dist/en/**/index.html')].map(read)
+assert.equal(english.length,62)
+const skillIds = new Set(), affixIds = new Set()
+for (const page of english) {
+  for (const [,path,name] of page.matchAll(/src="\/savaru-site\/skills\/([^"]+)\.png"[^>]*><\/td>\s*<td[^>]*>([^<]+)<\/td>/g)) {
+    const id = path.replace('/',':')
+    assert.equal(name.replaceAll('&amp;','&'),game.skills[id][0],id)
+    skillIds.add(id)
+  }
+  for (const [,id,name] of page.matchAll(/data-affix="([^"]+)"><strong>([^<]+)<\/strong>/g)) {
+    assert.equal(name.replaceAll('&amp;','&'),game.affixes[id][0],id)
+    affixIds.add(id)
+  }
+}
+assert.deepEqual(skillIds,new Set(Object.keys(game.skills)))
+assert.equal(affixIds.size,200)
+assert.ok(html('en/wiki/affixology/unique/').includes('the translation key is shown'))
+for (const {id,en} of roster) assert.ok(html('en/wiki/classes/'+id+'/').includes('>'+en+'</h1>'),id)
+assert.ok(html('en/wiki/classes/black_samurai/').includes('Adamantite Katana'))
+assert.ok(html('en/wiki/classes/druid/').includes('Nature Staff'))
+assert.ok(html('en/wiki/affixology/gems/').includes('Earth Breath Gem'))
 const special = JSON.parse(read('_sources/affixes-special.json'))
 const wings = html('wiki/affixology/wing-effects/')
 assert.equal(wings.match(/<table>/g).length, Object.keys(special.wingPoolsByEquipment).length)
