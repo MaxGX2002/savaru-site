@@ -1,5 +1,6 @@
 ---
 title: 吟遊詩人
+description: "Savaru IV 吟遊詩人屬於魔法職業，以讚歌支援隊友，用惡毒嘲諷干擾敵人。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 18
 ---

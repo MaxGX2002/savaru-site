@@ -13,6 +13,7 @@ export default defineConfig({
     favicon: '/brand/icon.png',
     credits: false,
     head: [
+      { tag: 'meta', attrs: { property: 'og:image', content: cfg.site+cfg.base+'/brand/dusk.webp' } },
       { tag: 'link', attrs: { rel: 'stylesheet', href: cfg.font } },
     ],
     sidebar: [

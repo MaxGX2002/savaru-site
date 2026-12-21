@@ -75,3 +75,8 @@ npm run build 建置 62 頁成功，node check.mjs 通過。依語系檔與遊�
 - 新增工具與工作方塊索引。五種工作方塊及鐵砧依正式版模型與原材質投影為 SVG，銘刻之証使用烈焰桿圖示。
 - 方塊鍵為 block.savaru_affixes.{construction_cube,structure_analyzer,infusion_station,sacrifice_altar,transcendent_remodeling_table}。
 - 63 頁建置與 check.mjs 通過，390、1440 像素瀏覽器檢查通過。阿茲卡遺骸與諸神黃昏寶石的近戰提示及程式差異已註明，未實測傷害，未部署。
+
+## 2026-12-21　搜尋引擎收錄準備
+- 更新首頁搜尋標題、介紹、主要導覽與分享圖，保留四行引言。62 個內容頁各有獨立摘要。
+- 新增網站地圖、標準網址與摘要檢查，排除 404 頁。建置與檢查通過。
+- 依授權加入 IndexNow 公開驗證檔。實際收錄狀態以各搜尋引擎為準，尚未驗證 Google Search Console。

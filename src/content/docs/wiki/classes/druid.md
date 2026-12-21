@@ -1,5 +1,6 @@
 ---
 title: 德魯伊
+description: "Savaru IV 德魯伊屬於魔法職業，持法杖射出荊棘，以樹皮保護自己。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 25
 ---

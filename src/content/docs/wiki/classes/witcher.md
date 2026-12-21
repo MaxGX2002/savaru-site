@@ -1,5 +1,6 @@
 ---
 title: 獵魔巫師
+description: "Savaru IV 獵魔巫師屬於近戰職業，交替使用快速攻擊、強擊與各種法印。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 23
 ---

@@ -1,4 +1,5 @@
 ---
+description: "對照 Savaru IV 區域階級、怪物等級和擊殺經驗，了解區域如何影響探索難度。"
 title: 區域與難度
 sidebar:
   order: 1

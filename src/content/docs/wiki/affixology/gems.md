@@ -1,5 +1,6 @@
 ---
 title: 寶石
+description: "Savaru IV 寶石。比較六種基礎寶石在九個裝備部位的效果，查詢品質倍率、寶石來源與鑲嵌方法。"
 sidebar:
   order: 7
 ---

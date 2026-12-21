@@ -1,5 +1,6 @@
 ---
 title: 機制總覽
+description: "Savaru IV 機制總覽。比較稀有度、潛力、詞綴條數與數值倍率，查找工具和工作方塊的用途。"
 sidebar:
   order: 0
 ---

@@ -1,5 +1,6 @@
 ---
 title: 凍原獵人
+description: "Savaru IV 凍原獵人屬於遠程職業，以冰結射擊和冰凍彈幕牽制敵人，也能召喚北極熊。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 4
 ---

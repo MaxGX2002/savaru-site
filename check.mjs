@@ -4,6 +4,18 @@ import { runInNewContext } from 'node:vm'
 
 const read = path => readFileSync(path, 'utf8')
 const html = page => read('dist/' + page + 'index.html')
+const sitemap = read('dist/sitemap-0.xml')
+const descriptions = new Set()
+for (const path of globSync('dist/**/index.html')) {
+  const content = read(path)
+  const url = 'https://maxgx2002.github.io/savaru-site/'+path.replaceAll('\\','/').slice(5,-10)
+  assert.ok(content.includes('rel="canonical" href="'+url+'"') && sitemap.includes('<loc>'+url+'</loc>'),path)
+  assert.doesNotMatch(content,/noindex|Savaru IV \| Savaru IV/i,path)
+  const desc = content.match(/<meta name="description" content="([^"]+)"/)?.[1]
+  assert.ok(desc && !desc.includes('undefined') && !descriptions.has(desc),path)
+  descriptions.add(desc)
+}
+assert.match(html(''),/<title>Savaru IV 官方網站｜Minecraft/)
 const classes = html('wiki/classes/')
 const {classes: roster} = JSON.parse(read('_sources/classes-full.json'))
 assert.ok(!existsSync('dist/_sources'))

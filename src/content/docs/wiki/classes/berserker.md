@@ -1,5 +1,6 @@
 ---
 title: 野蠻人
+description: "Savaru IV 野蠻人屬於近戰職業，以擒拿拉近距離，接續怒氣與鮮血攻擊。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 6
 ---

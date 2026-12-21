@@ -1,5 +1,6 @@
 ---
 title: 雷電法師
+description: "Savaru IV 雷電法師屬於魔法職業，持法杖施放連鎖閃電，以靜電屏蔽防守。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 26
 ---

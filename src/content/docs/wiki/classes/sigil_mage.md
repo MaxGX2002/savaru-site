@@ -1,5 +1,6 @@
 ---
 title: 符印法師
+description: "Savaru IV 符印法師屬於魔法職業，使用法術之刃與長袍，施展符印、飛彈和射線。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 15
 ---

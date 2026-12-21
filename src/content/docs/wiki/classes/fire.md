@@ -1,5 +1,6 @@
 ---
 title: 火焰法師
+description: "Savaru IV 火焰法師屬於魔法職業，用烈焰吐息與火牆攻擊，也能召喚火焰九頭蛇。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 10
 ---

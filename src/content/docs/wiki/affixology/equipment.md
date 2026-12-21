@@ -1,5 +1,6 @@
 ---
 title: 法杖、遠程、盔甲與飾品
+description: "Savaru IV 法杖、遠程、盔甲與飾品。依戰鬥方式挑選法杖、遠程武器、盔甲、飾品和盾牌詞綴。"
 sidebar:
   order: 10
 ---

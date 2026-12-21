@@ -1,5 +1,6 @@
 ---
 title: 戰弓手
+description: "Savaru IV 戰弓手屬於遠程職業，以悶燃箭點火，搭配爆炸物和近距射擊。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 5
 ---

@@ -1,5 +1,6 @@
 ---
 title: 戰士
+description: "Savaru IV 戰士屬於近戰職業，投擲武器破甲，再以衝鋒接近目標。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 1
 ---

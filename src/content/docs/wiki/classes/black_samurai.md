@@ -1,5 +1,6 @@
 ---
 title: 黑武士
+description: "Savaru IV 黑武士屬於近戰職業，以太刀施展一閃與納刀。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 24
 ---

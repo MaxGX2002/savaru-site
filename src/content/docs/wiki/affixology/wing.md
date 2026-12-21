@@ -1,5 +1,6 @@
 ---
 title: 奇異與添翼
+description: "Savaru IV 奇異與添翼。查看添翼所需的裝備品質、飾品潛力、材料和灌注台放置順序。"
 sidebar:
   order: 5
 ---

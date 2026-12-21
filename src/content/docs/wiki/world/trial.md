@@ -1,4 +1,5 @@
 ---
+description: "查閱 Savaru IV 境界突破條件，確認有職業玩家與散人的等級、戰力及挑戰目標。"
 title: 境界突破
 sidebar:
   order: 4

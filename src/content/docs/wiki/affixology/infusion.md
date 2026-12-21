@@ -1,5 +1,6 @@
 ---
 title: 灌注
+description: "Savaru IV 灌注。查詢灌注台槽位、灌注模具與複製品規則，了解如何用破咒石移除負面詞綴。"
 sidebar:
   order: 3
 ---

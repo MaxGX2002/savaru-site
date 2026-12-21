@@ -1,5 +1,6 @@
 ---
 title: 銘刻
+description: "Savaru IV 銘刻。查閱銘刻之証的製作與鑲嵌方法，比較近戰、弓箭與法杖的異鄉和秘傳銘刻。"
 sidebar:
   order: 6
 ---

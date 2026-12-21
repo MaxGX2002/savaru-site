@@ -1,5 +1,6 @@
 ---
 title: 風暴法師
+description: "Savaru IV 風暴法師屬於魔法職業，用氣流推動目標，召喚龍捲。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 14
 ---

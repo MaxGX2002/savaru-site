@@ -7,9 +7,29 @@ const pack = json('pack-zh_tw')
 const { classes } = json('classes-full')
 const formulas = read('class-formula-notes.md').split(/\r?\n/)
 const wiki = 'src/content/docs/wiki/'
+const guides = {
+  index:'比較稀有度、潛力、詞綴條數與數值倍率，查找工具和工作方塊的用途。',
+  identification:'了解自動鑑定與解構石的操作步驟，將詞綴刻入適用的裝備部位。',
+  enhancement:'查詢強化石的使用方式、成功率、損壞品修復、武器建構與改裝流程。',
+  infusion:'查詢灌注台槽位、灌注模具與複製品規則，了解如何用破咒石移除負面詞綴。',
+  transfer:'了解轉移詞綴的數量上限、同名詞綴取值，以及鑲嵌束縛與轉移束縛的差異。',
+  wing:'查看添翼所需的裝備品質、飾品潛力、材料和灌注台放置順序。',
+  'wing-effects':'按武器、防具、法杖、盾牌與飾品查閱添翼效果和觸發條件。',
+  inscriptions:'查閱銘刻之証的製作與鑲嵌方法，比較近戰、弓箭與法杖的異鄉和秘傳銘刻。',
+  gems:'比較六種基礎寶石在九個裝備部位的效果，查詢品質倍率、寶石來源與鑲嵌方法。',
+  overflow:'查詢爆擊率超出上限後的轉換效果，了解如何指定生效的飾品。',
+  unique:'比較嗜魂者、無名、白龍骨爪鐮刀、黑金鋼石大劍與羅亞歐金斯的天空劍的主祭品、專屬四式及固定詞綴。',
+  equipment:'依戰鬥方式挑選法杖、遠程武器、盔甲、飾品和盾牌詞綴。',
+  sacrifice:'查閱獻祭壇的主祭品、材料、槽位、成功條件與失敗懲罰。',
+  commands:'查閱自訂怪物掉落與武器池指令的用法和參數。'
+}
 function page(path, title, order, body) {
+  const id = path.split('/')[1]
+  const description = path==='classes/index' ? 'Savaru IV 職業總覽，依近戰、遠程與魔法比較 26 個職業的主要屬性加成，查看技能與天賦。'
+    : path.startsWith('classes/') ? 'Savaru IV '+body.split('。')[0]+'。查閱各階技能、冷卻時間與職業裝備。'
+    : 'Savaru IV '+title+'。'+(guides[id] || '查詢'+categories[id]+'可抽取的詞綴、觸發條件、權重及各稀有度的數值上限。')
   mkdirSync(wiki + path.split('/')[0], {recursive:true})
-  writeFileSync(wiki + path + '.md', '---\ntitle: ' + title + '\nsidebar:\n  order: ' + order + '\n---\n\n' + body.replaceAll('~','～').replace(/，?需(?:要)?[\w +.-]+模組/g,'').replace(/[（(][）)]/g,'').replace(/§[0-9a-fk-or]/gi, '').trim() + '\n')
+  writeFileSync(wiki + path + '.md', '---\ntitle: ' + title + '\ndescription: '+JSON.stringify(description)+'\nsidebar:\n  order: ' + order + '\n---\n\n' + body.replaceAll('~','～').replace(/，?需(?:要)?[\w +.-]+模組/g,'').replace(/[（(][）)]/g,'').replace(/§[0-9a-fk-or]/gi, '').trim() + '\n')
 }
 function table(head, rows) {
   const cols = Array.isArray(head) ? head : head.split(' ')

@@ -1,4 +1,5 @@
 ---
+description: "了解 Savaru IV 怪物生命、攻擊和盔甲如何隨等級成長，並查詢菁英怪物與生成限制。"
 title: 怪物成長
 sidebar:
   order: 2

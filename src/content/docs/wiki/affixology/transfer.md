@@ -1,5 +1,6 @@
 ---
 title: 轉移
+description: "Savaru IV 轉移。了解轉移詞綴的數量上限、同名詞綴取值，以及鑲嵌束縛與轉移束縛的差異。"
 sidebar:
   order: 4
 ---

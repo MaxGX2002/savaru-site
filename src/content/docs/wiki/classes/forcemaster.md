@@ -1,5 +1,6 @@
 ---
 title: 拳王
+description: "Savaru IV 拳王屬於近戰職業，以火龍拳近身攻擊，也能發射念力球。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 17
 ---

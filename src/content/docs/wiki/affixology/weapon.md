@@ -1,5 +1,6 @@
 ---
 title: 武器詞綴列表
+description: "Savaru IV 武器詞綴列表。查詢武器可抽取的詞綴、觸發條件、權重及各稀有度的數值上限。"
 sidebar:
   order: 30
 ---

@@ -1,5 +1,6 @@
 ---
 title: 牧師
+description: "Savaru IV 牧師屬於魔法職業，以聖光術和治療之環恢復生命，用神聖屏障保護隊友。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 16
 ---

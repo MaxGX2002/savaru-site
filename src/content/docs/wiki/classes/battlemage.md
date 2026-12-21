@@ -1,5 +1,6 @@
 ---
 title: 戰鬥法師
+description: "Savaru IV 戰鬥法師屬於近戰職業，使用法術之刃，配合疾風步與冰火攻擊。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 22
 ---

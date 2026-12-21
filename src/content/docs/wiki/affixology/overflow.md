@@ -1,5 +1,6 @@
 ---
 title: 溢流
+description: "Savaru IV 溢流。查詢爆擊率超出上限後的轉換效果，了解如何指定生效的飾品。"
 sidebar:
   order: 8
 ---

@@ -1,5 +1,6 @@
 ---
 title: 遠程詞綴列表
+description: "Savaru IV 遠程詞綴列表。查詢遠程可抽取的詞綴、觸發條件、權重及各稀有度的數值上限。"
 sidebar:
   order: 31
 ---

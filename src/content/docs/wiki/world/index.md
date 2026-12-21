@@ -1,4 +1,5 @@
 ---
+description: "查詢 Savaru IV 各世界學等級所需的世界經驗、經驗來源與地城開啟條件。"
 title: 等級與經驗
 sidebar:
   order: 0

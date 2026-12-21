@@ -1,5 +1,6 @@
 ---
 title: 盾牌詞綴列表
+description: "Savaru IV 盾牌詞綴列表。查詢盾牌可抽取的詞綴、觸發條件、權重及各稀有度的數值上限。"
 sidebar:
   order: 35
 ---

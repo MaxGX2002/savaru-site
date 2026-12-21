@@ -1,5 +1,6 @@
 ---
 title: 裝備與解構石
+description: "Savaru IV 裝備與解構石。了解自動鑑定與解構石的操作步驟，將詞綴刻入適用的裝備部位。"
 sidebar:
   order: 1
 ---

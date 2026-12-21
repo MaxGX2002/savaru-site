@@ -1,5 +1,6 @@
 ---
 title: 神射手
+description: "Savaru IV 神射手屬於遠程職業，以彈跳箭矢攻擊多個目標，並用毒氣封鎖區域。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 3
 ---

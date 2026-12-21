@@ -1,5 +1,6 @@
 ---
 title: 添翼效果列表
+description: "Savaru IV 添翼效果列表。按武器、防具、法杖、盾牌與飾品查閱添翼效果和觸發條件。"
 sidebar:
   order: 5.5
 ---

@@ -1,5 +1,6 @@
 ---
 title: 冰霜法師
+description: "Savaru IV 冰霜法師屬於魔法職業，以寒冰護盾防守，用暴風雪與冰霜射線進攻。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 11
 ---

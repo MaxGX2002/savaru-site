@@ -1,5 +1,6 @@
 ---
 title: 靈魂守護
+description: "Savaru IV 靈魂守護屬於魔法職業，以束縛控制敵人，召喚先祖守護者和圖騰。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 19
 ---

@@ -1,5 +1,6 @@
 ---
 title: 職業總覽
+description: "Savaru IV 職業總覽，依近戰、遠程與魔法比較 26 個職業的主要屬性加成，查看技能與天賦。"
 sidebar:
   order: 0
 ---

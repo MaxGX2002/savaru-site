@@ -1,5 +1,6 @@
 ---
 title: 水元素法師
+description: "Savaru IV 水元素法師屬於魔法職業，以水球和高壓水炮攻擊，也能召來治療雨雲。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 12
 ---

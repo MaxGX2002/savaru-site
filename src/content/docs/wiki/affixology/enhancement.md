@@ -1,5 +1,6 @@
 ---
 title: 強化與構造解析台
+description: "Savaru IV 強化與構造解析台。查詢強化石的使用方式、成功率、損壞品修復、武器建構與改裝流程。"
 sidebar:
   order: 2
 ---

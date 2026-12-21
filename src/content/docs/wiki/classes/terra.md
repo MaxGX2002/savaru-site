@@ -1,5 +1,6 @@
 ---
 title: 大地法師
+description: "Savaru IV 大地法師屬於魔法職業，用石化肌膚防護自身，以地震和大地魔像作戰。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 13
 ---

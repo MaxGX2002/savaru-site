@@ -1,4 +1,5 @@
 ---
+description: "Savaru IV 世界王討伐指南，包含生成預告、集結方式、傳送限制與戰鬥獎勵。"
 title: 世界王
 sidebar:
   order: 3

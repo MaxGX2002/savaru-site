@@ -1,5 +1,6 @@
 ---
 title: 遊俠
+description: "Savaru IV 遊俠屬於遠程職業，以箭矢標記敵人，也能召喚靈狼作戰。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 2
 ---

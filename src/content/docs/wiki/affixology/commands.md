@@ -1,5 +1,6 @@
 ---
 title: 指令
+description: "Savaru IV 指令。查閱自訂怪物掉落與武器池指令的用法和參數。"
 sidebar:
   order: 12
 ---

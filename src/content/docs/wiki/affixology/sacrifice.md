@@ -1,5 +1,6 @@
 ---
 title: 獻祭
+description: "Savaru IV 獻祭。查閱獻祭壇的主祭品、材料、槽位、成功條件與失敗懲罰。"
 sidebar:
   order: 11
 ---

@@ -1,5 +1,6 @@
 ---
 title: 功夫宗師
+description: "Savaru IV 功夫宗師屬於近戰職業，以蓄力拳和升龍拳展開近身攻擊。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 21
 ---

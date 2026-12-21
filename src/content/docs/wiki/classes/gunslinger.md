@@ -1,5 +1,6 @@
 ---
 title: 神槍
+description: "Savaru IV 神槍屬於遠程職業，佈置地雷與陷阱，部署迫擊炮後撤退。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 20
 ---

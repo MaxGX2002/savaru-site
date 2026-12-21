@@ -1,5 +1,6 @@
 ---
 title: 忍者
+description: "Savaru IV 忍者屬於近戰職業，以暗影步接近敵人，用匕首偷襲後消失。查閱各階技能、冷卻時間與職業裝備。"
 sidebar:
   order: 8
 ---
