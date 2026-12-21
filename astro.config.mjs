@@ -6,6 +6,7 @@ export default defineConfig({
   site: cfg.site, base: cfg.base,
   integrations: [starlight({
     title: 'Savaru IV',
+    components: { LanguageSelect: './src/Language.astro' },
     locales: { root: { label: '繁體中文', lang: 'zh-TW' } },
     editLink: { baseUrl: cfg.edit },
     customCss: ['./src/styles/theme.css'],

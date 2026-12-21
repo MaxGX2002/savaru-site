@@ -31,7 +31,7 @@ sidebar:
 
 ## 技能
 
-從[天賦](../../growth/)學習職業技能。跨職學習會成為散人，無法學習大招。展開「等級與數值」查看學習成本、冷卻與係數。多段係數依命中順序列出。
+從[天賦](../../growth/)學習職業技能。跨職學習會成為散人，無法學習大招。展開「等級與數值」查看學習成本與冷卻。係數依技能設定分項列出，實際傷害還會受到天賦、爆擊與目標減傷影響。
 
 ### 階級 2
 
@@ -44,18 +44,18 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/archers/barrage.png" alt="" loading="lazy" /> | 連箭射擊 | **主動**　快速地連續發射多支箭。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 5 秒<br>消耗條件 箭矢（不消耗）<br>學派 物理遠程<br>箭矢傷害 ×1.15<br>無視無敵時間</details> |
-| <img class="skill-icon" src="/savaru-site/skills/archers/spirit_wolf.png" alt="" loading="lazy" /> | 靈魂狼群 | **主動**　召喚一群靈狼，共2～10隻，為你作戰30秒，攻擊力受遠端傷害影響。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 45 秒<br>學派 物理遠程<br>召喚靈狼<br>範圍 16</details> |
+| <img class="skill-icon" src="/savaru-site/skills/archers/barrage.png" alt="" loading="lazy" /> | 連箭射擊 | **主動**　快速地連續發射多支箭。<br>箭矢傷害 ×1.15<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 5 秒<br>消耗條件 箭矢（不消耗）<br>學派 物理遠程<br>無視無敵時間</details> |
+| <img class="skill-icon" src="/savaru-site/skills/archers/spirit_wolf.png" alt="" loading="lazy" /> | 靈魂狼群 | **主動**　召喚一群靈狼，共2～10隻，為你作戰30秒，攻擊力受遠端傷害影響。<br>靈狼攻擊力額外增加 遠程傷害 ×4.75<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 45 秒<br>學派 物理遠程<br>召喚靈狼<br>範圍 16</details> |
 
 ### 階級 4
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/archers/rain_of_arrows.png" alt="" loading="lazy" /> | 劍雨 | **主動**　在目標區域傾瀉劍雨，持續5秒，每支箭對1.5方塊範圍內造成法術強度 ×0.92傷害。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 8 秒<br>學派 物理遠程<br>傷害 法術強度 ×0.92<br>範圍 32</details> |
-| <img class="skill-icon" src="/savaru-site/skills/archers/magic_arrow.png" alt="" loading="lazy" /> | 魔法箭 | **主動**　射出一支魔法箭，穿透路徑上的所有敵人，對每個目標造成法術強度 ×1.8傷害。施法越久，造成的傷害更高，魔法箭飛行得更遠。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 8 秒<br>消耗條件 箭矢<br>學派 物理遠程<br>傷害 法術強度 ×1.8<br>範圍 16</details> |
+| <img class="skill-icon" src="/savaru-site/skills/archers/rain_of_arrows.png" alt="" loading="lazy" /> | 劍雨 | **主動**　在目標區域傾瀉劍雨，持續5秒，每支箭對1.5方塊範圍內造成物理遠程 ×0.92傷害。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 8 秒<br>學派 物理遠程<br>範圍 32</details> |
+| <img class="skill-icon" src="/savaru-site/skills/archers/magic_arrow.png" alt="" loading="lazy" /> | 魔法箭 | **主動**　射出一支魔法箭，穿透路徑上的所有敵人，對每個目標造成物理遠程 ×1.8傷害。施法越久，造成的傷害更高，魔法箭飛行得更遠。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 8 秒<br>消耗條件 箭矢<br>學派 物理遠程<br>範圍 16</details> |
 
 ### 階級 5
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/lne_archers/rangers_focus.png" alt="" loading="lazy" /> | 遊俠的專注 | **主動**　站定蓄力後施放，強化遠程射擊，箭矢命中時會產生魔法傷害區域。持續 12 秒，蓄力越久效果越強。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 33 秒<br>消耗條件 疲勞 0.5<br>學派 物理遠程<br>傷害（物理遠程） 法術強度 ×0.95<br>無視無敵時間</details> |
+| <img class="skill-icon" src="/savaru-site/skills/lne_archers/rangers_focus.png" alt="" loading="lazy" /> | 遊俠的專注 | **主動**　站定蓄力後施放，強化遠程射擊，箭矢命中時會產生魔法傷害區域。持續 12 秒，蓄力越久效果越強。<br>傷害 物理遠程 ×0.95<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 33 秒<br>消耗條件 疲勞 0.5<br>學派 物理遠程<br>無視無敵時間</details> |

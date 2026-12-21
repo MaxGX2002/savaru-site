@@ -58,6 +58,17 @@ function skill(node, cls) {
   const coefficients = [], effects = [], statuses = []
   const perks = deliver?.projectile?.projectile?.perks
   const values = {stash_duration:deliver?.stash_effect?.duration,impact_range:s.area_impact?.radius,ricochet:perks?.ricochet ?? arrow?.ricochet,pierce:perks?.pierce ?? arrow?.pierce,trigger_chance_1:(s.passive ?? deliver?.stash_effect)?.triggers?.[0]?.chance!=null?pct((s.passive ?? deliver.stash_effect).triggers[0].chance):null}
+  // Growthology 0.5.19 EarthSpellDamage 與正式版 helper spells
+  const special = {
+    'elemental_wizards_rpg:terra_impale':'傷害 max(0, 5 × (1.2 × 通用法術強度加成 + 2 × 大地法術強度))',
+    'elemental_wizards_rpg:terra_drip_circle':'每次命中 1.2 × 大地法術強度 × 3.7 × 自身護甲值',
+    'elemental_wizards_rpg:terra_earthquake':'每次命中 3 × 大地法術強度 × 5.8 × 自身護甲值',
+    'elemental_wizards_rpg:terra_earth_golem':'近戰傷害 ×5，重擊與尖刺的法術強度分別乘以 0.5 ×5、0.8 ×5',
+    'elemental_wizards_rpg:aqua_healing_rain':'治療 水流法術強度 ×0.5，傷害 水流法術強度 ×0.7',
+    'elemental_wizards_rpg:aqua_tidal_wave':'傷害 水流法術強度 ×1',
+    'elemental_wizards_rpg:wind_twister':'傷害 空氣法術強度 ×0.7'
+  }[s.id]
+  if (special) coefficients.push(special)
   let damage = 0
   for (const i of impacts) {
     const status = i.status_effect
@@ -66,11 +77,12 @@ function skill(node, cls) {
       effects.push((status.name || ({strength:'力量',regeneration:'回復',glowing:'發光'})[status.effect_id] || '移除狀態') + (status.duration!=null?' '+status.duration+' 秒':'') + (status.amplifier!=null?'（增幅 '+status.amplifier+'）':''))
     }
     if (i.summon) effects.push('召喚'+(pack['entity.'+i.summon.entity.replace(':','.')] || i.summon.entity))
-    if (i.damage || i.heal) {
+    if (!special && (i.damage || i.heal)) {
       const coef = (i.damage || i.heal).spell_power_coefficient
-      const power = cls==='paladin'?'生命法術強度':'法術強度'
-      const value = coef==null?'依法術強度計算':power+' ×'+coef
-      coefficients.push((i.heal?'治療':'傷害')+(i.school && cls!=='paladin'?'（'+school(i.school)+'）':'')+' '+value)
+      if (coef===0 && deliver?.melee) continue
+      const power = cls==='paladin'?'生命法術強度':school(i.school || s.school) || '法術強度'
+      const value = power+' ×'+(coef ?? 1)
+      coefficients.push((i.heal?'治療':'傷害')+' '+value)
       if (i.damage) values['damage_'+ ++damage] = value
       else values.heal = value
     }
@@ -82,7 +94,10 @@ function skill(node, cls) {
       if (!j) values['effect_'+key] = x[key]
     }
   })
-  if (s.name==='致死打擊') coefficients.push('武器傷害 ×3.7，另計弱點倍率')
+  for (const hit of deliver?.melee?.attacks ?? []) {
+    if (hit.damage_bonus!=null) coefficients.push('武器傷害 ×'+num(1+hit.damage_bonus))
+  }
+  if (s.id==='archers:spirit_wolf') coefficients.push('靈狼攻擊力額外增加 遠程傷害 ×'+impacts[0].summon.attribute_scaling.entries[2].modifiers[0].coefficient)
   // 正式版 data/*/spell 中的 summon、clouds 與 teleport 設定
   Object.assign(values, {
     靈魂狼群:{summon_count:'2～10',summon_duration:30},北極熊護衛:{summon_duration:30},
@@ -95,7 +110,11 @@ function skill(node, cls) {
   if (arrow?.bypass_iframes) effects.push('無視無敵時間')
   if (s.range>0) effects.push('範圍 '+s.range)
   const plain = {
-    雙重射擊:'同時射出兩發箭矢，每發造成 88% 箭矢傷害，第二發可無視受擊後的無敵時間。',
+    蓄力拳:'蓄力打出一記重拳並干擾目標。武器攻擊與命中效果分開列出。',
+    怒氣爆發:'發動重擊並干擾目標，效果隨腎上腺素提升。',
+    強擊:'以劍連續發動兩次強力攻擊。',
+    穿刺:'以尖銳石塊刺穿目標，限制其移動。通用法術強度為目前數值減去基礎值。',
+    雙重射擊:'同時射出兩發箭矢，第二發可無視受擊後的無敵時間。',
     致死打擊:'造成武器傷害並使目標流血，弱點傷害加成見特殊公式。',
     滿月咆哮:'蓄力後向前方扇形範圍斬擊。',一閃:'蓄力後向前衝刺並造成傷害。蓄力越久，衝刺距離越遠。',
     納刀:'強化下一次普通近戰攻擊或武士攻擊技能。招架時，只有反擊命中才會消耗效果。',
@@ -121,12 +140,13 @@ function skill(node, cls) {
       return '※'
     }).replace(/，持續※|持續\s*※\s*秒?的?|可存在※，|※\s*(?:點|秒|顆心)?/g,'').replace('依法術強度計算點','依法術強度計算的').replace(/\s+([，。])/g,'$1').replace(/造成 +([\u4e00-\u9fff])/g,'造成$1').replace('投技傷害','投擲傷害').replace('持續 4。','持續 4 秒。')
   const stats = ['最高等級 '+node.maxRank,'學習點數 '+node.cost,'每級威力 +'+pct(powerPerRank)]
-  if(unknown || (plain[s.name] && /\{/.test(s.description) && !['致死打擊','糾纏根鬚'].includes(s.name))) stats.push('部分數值未確認')
+  if(!special && (unknown || (plain[s.name] && /\{/.test(s.description) && !['致死打擊','糾纏根鬚','強擊','怒氣爆發'].includes(s.name)))) stats.push('部分數值未確認')
   if(cost.cooldown?.duration!=null) stats.push('冷卻 '+cost.cooldown.duration+' 秒')
   if(costs.length) stats.push('消耗條件 '+costs.join('、'))
   const schoolName = cls==='paladin'&&coefficients.length?'生命法術強度':school(s.school)
   if(schoolName && schoolName!=='—') stats.push('學派 '+schoolName)
-  return [skillIcon(s.id),s.name,'**'+(s.passive?'被動':'主動')+'**　'+desc+'<details><summary>等級與數值</summary>'+[...stats,...coefficients,...effects].join('<br>')+'</details>']
+  const extra = coefficients.filter(x => !desc.includes(x.replace(/^(傷害|治療) /,'')) || coefficients.length>1)
+  return [skillIcon(s.id),s.name,'**'+(s.passive?'被動':'主動')+'**　'+desc+(extra.length?'<br>'+extra.join('、'):'')+'<details><summary>等級與數值</summary>'+[...stats,...effects].join('<br>')+'</details>']
 }
 const themes = [
 '投擲武器破甲，再以衝鋒接近目標','以箭矢標記敵人，也能召喚靈狼作戰','以彈跳箭矢攻擊多個目標，並用毒氣封鎖區域','以冰結射擊和冰凍彈幕牽制敵人，也能召喚北極熊','以悶燃箭點火，搭配爆炸物和近距射擊',
@@ -154,7 +174,7 @@ const overview = classes.map((c,index)=>{
   body+='## 職業裝備\n\n依裝備標籤（#）、模組（@）或物品識別碼判定，星號可匹配多個名稱。\n\n'+c.gear.map(id=>'- '+gearName(id,c.zh)+' '+'`'+id+'`').join('\n')+'\n\n'
   const notes = formulas.filter(line=>line.startsWith('- ')&&line.split(/[：「]/)[0].includes(c.zh))
   if(notes.length) body+='## 特殊公式\n\n'+notes.join('\n').replace('「箭雨」','「劍雨」（公式稱「箭雨」）').replace('卡利多風暴','卡利多的暴風').replace('烏祖因的毀滅','烏爾祖因的毀滅')+'\n\n'
-  body+='## 技能\n\n從[天賦](../../growth/)學習職業技能。跨職學習會成為散人，無法學習大招。展開「等級與數值」查看學習成本、冷卻與係數。多段係數依命中順序列出。\n\n'
+  body+='## 技能\n\n從[天賦](../../growth/)學習職業技能。跨職學習會成為散人，無法學習大招。展開「等級與數值」查看學習成本與冷卻。係數依技能設定分項列出，實際傷害還會受到天賦、爆擊與目標減傷影響。\n\n'
   for(const [tier,nodes] of Object.entries(Object.groupBy(c.nodes,x=>x.tier))) body+='### 階級 '+tier+'\n\n'+table('圖示 技能名 效果與數值',nodes.map(x=>skill(x,c.id)))
   page('classes/'+c.id,c.zh,index+1,body)
   return ['['+c.zh+'](./'+c.id+'/)',group,key]

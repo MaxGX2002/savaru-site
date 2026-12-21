@@ -27,14 +27,14 @@ sidebar:
 
 ## 技能
 
-從[天賦](../../growth/)學習職業技能。跨職學習會成為散人，無法學習大招。展開「等級與數值」查看學習成本、冷卻與係數。多段係數依命中順序列出。
+從[天賦](../../growth/)學習職業技能。跨職學習會成為散人，無法學習大招。展開「等級與數值」查看學習成本與冷卻。係數依技能設定分項列出，實際傷害還會受到天賦、爆擊與目標減傷影響。
 
 ### 階級 1
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/druids/bramble_shot.png" alt="" loading="lazy" /> | 荊棘射擊 | **主動**　發射木質彈，造成最多法術強度 ×0.5自然法術傷害並施加致命毒藥<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 2 秒<br>消耗條件 法力<br>學派 自然法術強度<br>傷害 法術強度 ×0.5<br>劇毒 5 秒（增幅 1）<br>範圍 28</details> |
-| <img class="skill-icon" src="/savaru-site/skills/druids/dart_shot.png" alt="" loading="lazy" /> | 飛鏢射擊 | **主動**　射出飛鏢，造成法術強度 ×0.7傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 0.5 秒<br>消耗條件 法力 ×1<br>學派 自然法術強度<br>傷害 法術強度 ×0.7<br>劇毒 5 秒（增幅 1）<br>範圍 64</details> |
+| <img class="skill-icon" src="/savaru-site/skills/druids/bramble_shot.png" alt="" loading="lazy" /> | 荊棘射擊 | **主動**　發射木質彈，造成最多自然法術強度 ×0.5自然法術傷害並施加致命毒藥<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 2 秒<br>消耗條件 法力<br>學派 自然法術強度<br>劇毒 5 秒（增幅 1）<br>範圍 28</details> |
+| <img class="skill-icon" src="/savaru-site/skills/druids/dart_shot.png" alt="" loading="lazy" /> | 飛鏢射擊 | **主動**　射出飛鏢，造成自然法術強度 ×0.7傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 0.5 秒<br>消耗條件 法力 ×1<br>學派 自然法術強度<br>劇毒 5 秒（增幅 1）<br>範圍 64</details> |
 
 ### 階級 2
 
@@ -47,10 +47,10 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/druids/bramble_volley.png" alt="" loading="lazy" /> | 荊棘凌空 | **主動**　發射 3 枚木質彈，造成高達法術強度 ×0.5的自然法術傷害，造成致命毒藥和重傷。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 3 秒<br>消耗條件 法力<br>學派 自然法術強度<br>傷害 法術強度 ×0.5<br>重傷 5 秒（增幅 1）<br>劇毒 5 秒（增幅 1）<br>範圍 64</details> |
+| <img class="skill-icon" src="/savaru-site/skills/druids/bramble_volley.png" alt="" loading="lazy" /> | 荊棘凌空 | **主動**　發射 3 枚木質彈，造成高達自然法術強度 ×0.5的自然法術傷害，造成致命毒藥和重傷。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 3 秒<br>消耗條件 法力<br>學派 自然法術強度<br>重傷 5 秒（增幅 1）<br>劇毒 5 秒（增幅 1）<br>範圍 64</details> |
 
 ### 階級 4
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/druids/mass_entanglement.png" alt="" loading="lazy" /> | 品質糾纏 | **主動**　定身、傷害並毒害範圍內的所有敵人。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 25 秒<br>消耗條件 法力<br>學派 自然法術強度<br>傷害 法術強度 ×0.15<br>眩暈 15 秒（增幅 1）<br>劇毒 5 秒（增幅 2）<br>範圍 10</details> |
+| <img class="skill-icon" src="/savaru-site/skills/druids/mass_entanglement.png" alt="" loading="lazy" /> | 品質糾纏 | **主動**　定身、傷害並毒害範圍內的所有敵人。<br>傷害 自然法術強度 ×0.15<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 25 秒<br>消耗條件 法力<br>學派 自然法術強度<br>眩暈 15 秒（增幅 1）<br>劇毒 5 秒（增幅 2）<br>範圍 10</details> |

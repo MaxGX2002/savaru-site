@@ -26,7 +26,7 @@ sidebar:
 
 ## 技能
 
-從[天賦](../../growth/)學習職業技能。跨職學習會成為散人，無法學習大招。展開「等級與數值」查看學習成本、冷卻與係數。多段係數依命中順序列出。
+從[天賦](../../growth/)學習職業技能。跨職學習會成為散人，無法學習大招。展開「等級與數值」查看學習成本與冷卻。係數依技能設定分項列出，實際傷害還會受到天賦、爆擊與目標減傷影響。
 
 ### 階級 2
 
@@ -39,12 +39,12 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/archers_expansion/arctic_volley.png" alt="" loading="lazy" /> | 極寒齊射 | **主動**　射出8支極寒箭，造成法術強度 ×0.15傷害並使目標凍結。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 10 秒<br>消耗條件 箭矢、疲勞 0.3<br>學派 冰霜遠程<br>傷害 法術強度 ×0.15<br>凍結 5 秒<br>範圍 32</details> |
+| <img class="skill-icon" src="/savaru-site/skills/archers_expansion/arctic_volley.png" alt="" loading="lazy" /> | 極寒齊射 | **主動**　射出8支極寒箭，造成冰霜遠程 ×0.15傷害並使目標凍結。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 10 秒<br>消耗條件 箭矢、疲勞 0.3<br>學派 冰霜遠程<br>凍結 5 秒<br>範圍 32</details> |
 | <img class="skill-icon" src="/savaru-site/skills/archers_expansion/frozen_fusillade.png" alt="" loading="lazy" /> | 冰凍彈幕 | **主動**　在你周圍召喚一波冰彈，使附近敵人減速，並使你的隊友加速，持續3秒。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 7 秒<br>消耗條件 疲勞 0.3<br>學派 冰霜遠程<br>遲緩冰凍彈幕 3 秒<br>急迫冰凍彈幕 3 秒</details> |
 
 ### 階級 4
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/archers_expansion/enchanted_crystal_arrow.png" alt="" loading="lazy" /> | 附魔水晶箭 | **主動**　造成法術強度 ×2.8傷害，擊暈並凍結目標。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 13 秒<br>消耗條件 箭矢、疲勞 0.3<br>學派 冰霜遠程<br>傷害 法術強度 ×2.8<br>傷害（冰霜法術強度） 法術強度 ×3.2<br>水晶箭 3 秒<br>範圍 32</details> |
+| <img class="skill-icon" src="/savaru-site/skills/archers_expansion/enchanted_crystal_arrow.png" alt="" loading="lazy" /> | 附魔水晶箭 | **主動**　造成冰霜遠程 ×2.8傷害，擊暈並凍結目標。<br>傷害 冰霜遠程 ×2.8、傷害 冰霜法術強度 ×3.2<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 13 秒<br>消耗條件 箭矢、疲勞 0.3<br>學派 冰霜遠程<br>水晶箭 3 秒<br>範圍 32</details> |
 | <img class="skill-icon" src="/savaru-site/skills/archers_expansion/bearward.png" alt="" loading="lazy" /> | 北極熊護衛 | **主動**　召喚一隻北極熊與你並肩作戰，持續30秒，北極熊會因你的遠端傷害而獲得增益。如果距離目標較遠，北極熊會獲得短暫的狂暴加速效果。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 20 秒<br>消耗條件 疲勞 0.4<br>學派 冰霜遠程<br>召喚北極熊</details> |

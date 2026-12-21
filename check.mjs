@@ -34,6 +34,18 @@ for (const {id, zh, nodes} of roster) {
   }
   assert.doesNotMatch(page, /<td>[^<]*(?:undefined|NaN|\{\w+\})/)
 }
+const impale = html('wiki/classes/terra/').split('<td>穿刺</td>')[1].split('</tr>')[0]
+assert.ok(impale.includes('1.2 × 通用法術強度加成 + 2 × 大地法術強度') && !impale.includes('×0.7'))
+assert.match(html('wiki/classes/witcher/'),/武器傷害 ×1.5、武器傷害 ×1.5/)
+assert.ok(html('wiki/growth/').includes('每 3 級 2 點'))
+for (const [path,lang,label] of [['en','en','Download Launcher'],['zh-cn','zh-CN','下载启动器']]) {
+  const home=html(path+'/')
+  assert.ok(home.includes('lang="'+lang+'"') && home.includes(label) && home.includes('href="/savaru-site/'+path+'/wiki/start/"'),path)
+  for (const {id,nodes} of roster) assert.equal(html(path+'/wiki/classes/'+id+'/').match(/<summary>/g)?.length,nodes.length,id)
+}
+assert.ok(html('en/wiki/classes/ranger/').includes('up to 60 extra arrows'))
+assert.ok(html('en/wiki/growth/').includes('Gain 2 points every 3 levels'))
+assert.ok(!html('wiki/classes/witcher/').includes(' ×0<'))
 const special = JSON.parse(read('_sources/affixes-special.json'))
 const wings = html('wiki/affixology/wing-effects/')
 assert.equal(wings.match(/<table>/g).length, Object.keys(special.wingPoolsByEquipment).length)

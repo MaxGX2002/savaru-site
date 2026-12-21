@@ -1,0 +1,20 @@
+---
+import cfg from './site.config'
+const path = Astro.url.pathname.slice(cfg.base.length)
+---
+<nav aria-label="Language" translate="no">
+  <a href={cfg.base+path} lang="zh-TW">繁體</a>
+  <a href={cfg.base+'/zh-cn'+path} lang="zh-CN">简体</a>
+  <a href={cfg.base+'/en'+path} lang="en" title="English includes machine translations">English (Beta)</a>
+</nav>
+<script>
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('nav[translate="no"] a[lang]')) {
+    link.search = location.search
+    link.hash = location.hash
+  }
+</script>
+<style>
+  nav {display:flex;gap:.75rem;align-items:center;white-space:nowrap}
+  a {padding:.5rem 0;color:inherit}
+  :global(html[lang="zh-TW"]) [lang="zh-TW"], :global(html[lang="zh-CN"]) [lang="zh-CN"], :global(html[lang="en"]) [lang="en"] {font-weight:bold;text-decoration:underline}
+</style>

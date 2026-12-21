@@ -27,21 +27,21 @@ sidebar:
 
 ## 技能
 
-從[天賦](../../growth/)學習職業技能。跨職學習會成為散人，無法學習大招。展開「等級與數值」查看學習成本、冷卻與係數。多段係數依命中順序列出。
+從[天賦](../../growth/)學習職業技能。跨職學習會成為散人，無法學習大招。展開「等級與數值」查看學習成本與冷卻。係數依技能設定分項列出，實際傷害還會受到天賦、爆擊與目標減傷影響。
 
 ### 階級 1
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/aard.png" alt="" loading="lazy" /> | 阿爾德法印 | **主動**　釋放意念衝擊波擊退目標，並對施法者周圍造成法術強度 ×0.75 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 8 秒<br>消耗條件 疲勞 0.4<br>學派 阿爾德法印<br>傷害 法術強度 ×0.75<br>範圍 7.5</details> |
-| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/igni.png" alt="" loading="lazy" /> | 伊格尼法印 | **主動**　釋放火花束引燃敵人，並造成法術強度 ×0.8 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 8 秒<br>消耗條件 疲勞 0.4<br>學派 伊格尼法印<br>傷害 法術強度 ×0.8<br>範圍 5</details> |
+| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/aard.png" alt="" loading="lazy" /> | 阿爾德法印 | **主動**　釋放意念衝擊波擊退目標，並對施法者周圍造成阿爾德法印 ×0.75 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 8 秒<br>消耗條件 疲勞 0.4<br>學派 阿爾德法印<br>範圍 7.5</details> |
+| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/igni.png" alt="" loading="lazy" /> | 伊格尼法印 | **主動**　釋放火花束引燃敵人，並造成伊格尼法印 ×0.8 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 8 秒<br>消耗條件 疲勞 0.4<br>學派 伊格尼法印<br>範圍 5</details> |
 
 ### 階級 2
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
 | <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/fast_attack.png" alt="" loading="lazy" /> | 快速攻擊 | **主動**　進行數次快速攻擊，並稍微向前推進。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 8 秒<br>學派 獵魔巫師近戰</details> |
-| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/strong_attack.png" alt="" loading="lazy" /> | 強擊 | **主動**　使用劍進行強力的攻擊，造成物理傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 8 秒<br>學派 獵魔巫師近戰</details> |
+| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/strong_attack.png" alt="" loading="lazy" /> | 強擊 | **主動**　以劍連續發動兩次強力攻擊。<br>武器傷害 ×1.5、武器傷害 ×1.5<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 8 秒<br>學派 獵魔巫師近戰</details> |
 | <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/axii.png" alt="" loading="lazy" /> | 亞克席法印 | **主動**　使目標喪失行動能力並在 5 秒內變得更易受到傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 20 秒<br>消耗條件 疲勞 0.4<br>學派 亞克席法印<br>亞克席法印 5 秒<br>範圍 10</details> |
 | <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/quen.png" alt="" loading="lazy" /> | 昆恩法印 | **主動**　賦予你傷害吸收效果，並清除所有負面狀態。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 24 秒<br>消耗條件 疲勞 0.4<br>學派 昆恩法印<br>昆恩護盾</details> |
 | <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/yrden.png" alt="" loading="lazy" /> | 亞登法印 | **主動**　使敵人減速，並對亡靈實體造成傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 15 秒<br>消耗條件 疲勞 0.4<br>學派 亞登法印<br>魔法陷阱 1 秒</details> |
@@ -52,15 +52,15 @@ sidebar:
 | --- | --- | --- |
 | <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/witcher_senses.png" alt="" loading="lazy" /> | 獵魔士感官 | **主動**　揭露範圍內的所有敵人，使其發光並暴露弱點 6 秒。對被揭露的敵人造成的暴擊傷害更高，也更容易暴擊。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 25 秒<br>消耗條件 疲勞 0.6<br>學派 獵魔巫師近戰<br>被揭露 6 秒<br>範圍 16</details> |
 | <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/battle_trance.png" alt="" loading="lazy" /> | 戰鬥狂瀾 | **主動**　在 5 秒內增加移動速度，且每層腎上腺素加成可提升 10% 近戰傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 30 秒<br>消耗條件 疲勞 0.8<br>學派 獵魔巫師近戰<br>戰鬥狂瀾 5 秒</details> |
-| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/aard_sweep.png" alt="" loading="lazy" /> | 阿爾德掃擊 | **主動**　發射意念衝擊波擊退目標，並造成法術強度 ×0.6 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 15 秒<br>消耗條件 疲勞 0.5<br>學派 阿爾德法印<br>傷害 法術強度 ×0.6<br>範圍 4</details> |
-| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/igni_firestream.png" alt="" loading="lazy" /> | 伊格尼火焰噴流 | **主動**　噴射持續的火焰流，造成法術強度 ×0.9 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 疲勞 0.5<br>學派 伊格尼法印<br>傷害 法術強度 ×0.9<br>範圍 6</details> |
+| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/aard_sweep.png" alt="" loading="lazy" /> | 阿爾德掃擊 | **主動**　發射意念衝擊波擊退目標，並造成阿爾德法印 ×0.6 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 15 秒<br>消耗條件 疲勞 0.5<br>學派 阿爾德法印<br>範圍 4</details> |
+| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/igni_firestream.png" alt="" loading="lazy" /> | 伊格尼火焰噴流 | **主動**　噴射持續的火焰流，造成伊格尼法印 ×0.9 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 疲勞 0.5<br>學派 伊格尼法印<br>範圍 6</details> |
 
 ### 階級 4
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/whirl.png" alt="" loading="lazy" /> | 迴旋砍 | **主動**　旋轉揮劍造成法術強度 ×1.35 點物理傷害。腎上腺素越高，移動速度越快。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 30 秒<br>消耗條件 疲勞 1<br>學派 獵魔巫師近戰<br>傷害 法術強度 ×1.35<br>範圍 1</details> |
-| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/rend.png" alt="" loading="lazy" /> | 怒氣爆發 | **主動**　強力的重型打擊，造成法術強度 ×0 點物理傷害，效果隨腎上腺素提升。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 22 秒<br>消耗條件 疲勞 1<br>學派 獵魔巫師近戰<br>傷害 法術強度 ×0<br>範圍 0.5</details> |
+| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/whirl.png" alt="" loading="lazy" /> | 迴旋砍 | **主動**　旋轉揮劍造成獵魔巫師近戰 ×1.35 點物理傷害。腎上腺素越高，移動速度越快。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 30 秒<br>消耗條件 疲勞 1<br>學派 獵魔巫師近戰<br>範圍 1</details> |
+| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/rend.png" alt="" loading="lazy" /> | 怒氣爆發 | **主動**　發動重擊並干擾目標，效果隨腎上腺素提升。<br>武器傷害 ×2.5<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 22 秒<br>消耗條件 疲勞 1<br>學派 獵魔巫師近戰<br>範圍 0.5</details> |
 | <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/axii_puppet.png" alt="" loading="lazy" /> | 亞克席傀儡 | **主動**　支配目標 8 秒，使其成為你的盟友，攻擊傷害提升。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 25 秒<br>消耗條件 疲勞 0.4<br>學派 亞克席法印<br>亞克席傀儡大師 8 秒<br>範圍 10</details> |
 | <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/quen_active_shield.png" alt="" loading="lazy" /> | 昆恩主動護盾 | **主動**　展開主動護盾，清除負面效果，提供傷害吸收並將所受傷害的 50% 轉化為治療。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 36 秒<br>消耗條件 疲勞 0.4<br>學派 昆恩法印</details> |
 | <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/yrden_magic_trap.png" alt="" loading="lazy" /> | 亞登魔法陷阱 | **主動**　召喚一個亞登刻印，可摧毀投射物、傷害並減速敵人。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 35 秒<br>消耗條件 疲勞 0.4<br>學派 亞登法印<br>範圍 3</details> |

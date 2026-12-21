@@ -26,13 +26,13 @@ sidebar:
 
 ## 技能
 
-從[天賦](../../growth/)學習職業技能。跨職學習會成為散人，無法學習大招。展開「等級與數值」查看學習成本、冷卻與係數。多段係數依命中順序列出。
+從[天賦](../../growth/)學習職業技能。跨職學習會成為散人，無法學習大招。展開「等級與數值」查看學習成本與冷卻。係數依技能設定分項列出，實際傷害還會受到天賦、爆擊與目標減傷影響。
 
 ### 階級 1
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/extraspellattributes/sneak_attack.png" alt="" loading="lazy" /> | 偷襲 | **主動**　以精準的近戰攻擊打擊敵人，造成 1.5 倍傷害。若你處於隱蔽效果（隱形、消失……）之下，會消耗隱蔽以保證暴擊。若攻擊同時自然暴擊，則無視盔甲。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 6 秒<br>學派 物理近戰<br>傷害 法術強度 ×1.5<br>範圍 4</details> |
+| <img class="skill-icon" src="/savaru-site/skills/extraspellattributes/sneak_attack.png" alt="" loading="lazy" /> | 偷襲 | **主動**　以精準的近戰攻擊打擊敵人，造成 1.5 倍傷害。若你處於隱蔽效果（隱形、消失……）之下，會消耗隱蔽以保證暴擊。若攻擊同時自然暴擊，則無視盔甲。<br>傷害 物理近戰 ×1.5<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 6 秒<br>學派 物理近戰<br>範圍 4</details> |
 
 ### 階級 2
 
@@ -45,7 +45,7 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/rogues/bear_trap.png" alt="" loading="lazy" /> | 捕熊夾 | **主動**　在你周圍佈置3個陷阱，持續20秒。第一個踏入陷阱的敵人會觸發陷阱，受到依法術強度計算的傷害並被困住3秒。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 15 秒<br>消耗條件 疲勞 0.3<br>學派 雙持近戰<br>傷害 依法術強度計算<br>受困 3 秒</details> |
+| <img class="skill-icon" src="/savaru-site/skills/rogues/bear_trap.png" alt="" loading="lazy" /> | 捕熊夾 | **主動**　在你周圍佈置3個陷阱，持續20秒。第一個踏入陷阱的敵人會觸發陷阱，受到雙持近戰 ×1點傷害並被困住3秒。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 15 秒<br>消耗條件 疲勞 0.3<br>學派 雙持近戰<br>受困 3 秒</details> |
 | <img class="skill-icon" src="/savaru-site/skills/rogues/shadow_step.png" alt="" loading="lazy" /> | 暗影步 | **主動**　如同暗影般瞬移到目標身後。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 疲勞 0.4<br>學派 物理近戰<br>暗影步 1.5 秒<br>範圍 15</details> |
 
 ### 階級 4
@@ -59,4 +59,4 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/lne_rogues/dancing_dagger.png" alt="" loading="lazy" /> | 舞動匕首 | **主動**　擲出一把在敵人之間彈射的匕首，造成法術強度 ×1.2 點傷害，並施加重創 5 秒。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 15 秒<br>消耗條件 疲勞 0.5<br>學派 物理近戰<br>傷害 法術強度 ×1.2<br>重傷 5 秒<br>範圍 26</details> |
+| <img class="skill-icon" src="/savaru-site/skills/lne_rogues/dancing_dagger.png" alt="" loading="lazy" /> | 舞動匕首 | **主動**　擲出一把在敵人之間彈射的匕首，造成物理近戰 ×1.2 點傷害，並施加重創 5 秒。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 15 秒<br>消耗條件 疲勞 0.5<br>學派 物理近戰<br>重傷 5 秒<br>範圍 26</details> |

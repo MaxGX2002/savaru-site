@@ -5,12 +5,16 @@
   "scripts": {
     "dev": "astro dev",
     "prebuild": "node scripts/gen-wiki.mjs",
-    "build": "astro build",
+    "build": "astro build && node scripts/localize.mjs && pagefind --site dist",
     "preview": "astro preview"
   },
   "dependencies": {
     "@astrojs/starlight": "^0.43.3",
     "astro": "^7.5.2",
     "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "opencc-js": "^1.4.2",
+    "parse5": "^8.1.1"
   }
 }

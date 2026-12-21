@@ -58,16 +58,19 @@ const {base, feedUrl, statusUrl, giscus} = cfg
     // ponytail: one giscus thread per board (term = board name), no GitHub category per board
     const id = new URLSearchParams(location.search).get('b')
     const b = boards.find(x => x[0] === id) || boards[0]
-    document.getElementById('board-title').textContent = b[1]
+    document.getElementById('board-title').textContent = document.querySelector('[data-b="'+b[0]+'"] strong').textContent
     document.querySelector('[data-b="'+b[0]+'"]').setAttribute('aria-current', 'page')
     const g = Object.assign(document.createElement('script'), {src, async: true, crossOrigin: 'anonymous'})
     for (const [k, v] of Object.entries({repo: giscus.repo, 'repo-id': giscus.repoId, category: giscus.category, 'category-id': giscus.categoryId,
-      lang: 'zh-TW', mapping: 'specific', term: b[1], strict: '1', 'reactions-enabled': '1', theme: 'light'})) g.setAttribute('data-'+k, v)
+      lang: document.documentElement.lang, mapping: 'specific', term: b[1], strict: '1', 'reactions-enabled': '1', theme: 'light'})) g.setAttribute('data-'+k, v)
     document.getElementById('board').append(g)
   </script>
 </> : <p>論壇即將開放</p>)}
 {cfg.discordUrl && <a href={cfg.discordUrl}>加入 Discord</a>}
 {page!=='forum' && page!=='download' && <script define:vars={{feedUrl,statusUrl,home}}>
+  const lang = document.documentElement?.lang
+  const en = lang==='en'
+  const cn = lang==='zh-CN'
   const byId = id => document.getElementById(id)
   const target = byId('news') || byId('server')
   const status = byId('status')
@@ -103,28 +106,28 @@ const {base, feedUrl, statusUrl, giscus} = cfg
     if (target.id === 'news') {
       const news = home ? feed.news.slice(0,3) : feed.news
       target.innerHTML = news.map(n => {
-        const body = (n.i18n?.['zh-Hant'] || n.markdown).trim()
+        const body = (n.i18n?.[en?'en':cn?'zh-Hans':'zh-Hant'] || n.markdown).trim()
         const title = String(n.title)
         const content = body.split(/\r?\n/)[0] === 'Savaru IV '+title ? body.slice(body.indexOf('\n')+1) : body
         return '<article><header><h3>'+escapeText(title)+'</h3><time>'+escapeText(n.date)+'</time></header>'+markdown(content)+'</article>'
-      }).join('') || '目前沒有公告'
+      }).join('') || (en?'No announcements':cn?'暂无公告':'目前沒有公告')
       if (status) json(statusUrl+encodeURIComponent(feed.server.address)).then(s => {
-        status.textContent = s.online ? '線上 · '+s.players.online+' / '+s.players.max+' 人' : '離線'
+        status.textContent = s.online ? (en?'Online · ':cn?'在线 · ':'線上 · ')+s.players.online+' / '+s.players.max+(en?' players':' 人') : en?'Offline':cn?'离线':'離線'
         status.classList.toggle('online',s.online)
-      }).catch(()=>status.textContent='暫時無法查詢')
+      }).catch(()=>status.textContent=en?'Status unavailable':cn?'暂时无法查询':'暫時無法查詢')
     } else if (target.id === 'server') {
       const address = feed.server.address
       if (!/^[a-z0-9.-]+[a-z](?::\d+)?$/i.test(address)) throw Error()
-      target.textContent = '整合包版本 '+feed.pack.version+'　伺服器位址 '+address
+      target.textContent = (en?'Modpack ':cn?'整合包版本 ':'整合包版本 ')+feed.pack.version+(en?' · Server address ':cn?'　服务器地址 ':'　伺服器位址 ')+address
       const copy = byId('copy')
       copy.hidden = false
       copy.onclick = async () => {
-        try { await navigator.clipboard.writeText(address); copy.textContent='已複製' }
-        catch { copy.textContent='複製失敗，請手動複製' }
+        try { await navigator.clipboard.writeText(address); copy.textContent=en?'Copied':cn?'已复制':'已複製' }
+        catch { copy.textContent=en?'Please copy manually':cn?'请手动复制':'複製失敗，請手動複製' }
       }
     }
   }).catch(() => {
-    target.textContent = '暫時無法載入資料，請稍後再試。'
+    target.textContent = en?'Unable to load data. Please try again later.':cn?'暂时无法加载数据，请稍后再试。':'暫時無法載入資料，請稍後再試。'
     if (status) status.textContent = '暫時無法查詢'
   })
 </script>}
