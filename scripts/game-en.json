@@ -1870,6 +1870,22 @@
    "Frost Spikes",
    "Raises a line of frost spikes from the ground, dealing frost spell damage and freezing enemies caught in their path for 6 seconds. Frozen targets are vulnerable to frost magic.",
    "Damage (Frost Spell Power) ×0.5"
+  ],
+  "savaru_affixes:nightsky_flurry": [
+   "Night Sky Flurry",
+   "Slash twice in quick succession."
+  ],
+  "savaru_affixes:nightsky_cleave": [
+   "Night Sky Cleave",
+   "Spin to strike enemies around you."
+  ],
+  "savaru_affixes:nightsky_smash": [
+   "Night Sky Upstrike",
+   "Knock the target back and temporarily disable shields and item use."
+  ],
+  "savaru_affixes:nightsky_vaulting_slam": [
+   "Night Sky Vaulting Slam",
+   "Leap and slam the ground, dealing melee damage and knocking back nearby enemies."
   ]
  }
 }

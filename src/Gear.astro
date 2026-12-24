@@ -1,0 +1,134 @@
+---
+import cfg from './site.config'
+---
+<div id="gear" translate="no" class="not-content" data-base={cfg.base + '/gear/'}>
+  <form class="bar" role="search" onsubmit="return false">
+    <input type="search" id="gear-q" autocomplete="off" />
+    <select id="gear-mod"></select>
+  </form>
+  <div class="cats" id="gear-cats"></div>
+  <p id="gear-count" role="status"></p>
+  <div class="grid" id="gear-grid"></div>
+  <div id="gear-more"></div>
+  <dialog id="gear-box"><button type="button" class="close">×</button><div class="body"></div></dialog>
+</div>
+<script>
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById('gear-' + id) as T
+  const root = document.getElementById('gear')!
+  const lang = { en: 'en', 'zh-CN': 'zh-cn' }[document.documentElement.lang] || 'zh-tw'
+  const T = {
+    'zh-tw': { q: '搜尋名稱、技能或效果', mods: '所有模組', all: '全部', count: '件裝備', none: '找不到符合的裝備', load: '正在載入裝備…', fail: '暫時無法載入裝備資料，請重新整理頁面。', craft: '合成', smith: '鍛造', other: '其他製作方式', drop: '怪物掉落', close: '關閉', from: '來源' },
+    'zh-cn': { q: '搜索名称、技能或效果', mods: '所有模组', all: '全部', count: '件装备', none: '找不到符合的装备', load: '正在加载装备…', fail: '暂时无法加载装备数据，请刷新页面。', craft: '合成', smith: '锻造', other: '其他制作方式', drop: '怪物掉落', close: '关闭', from: '来源' },
+    en: { q: 'Search names, skills or effects', mods: 'All mods', all: 'All', count: 'items', none: 'No matching equipment', load: 'Loading equipment…', fail: 'The equipment data could not be loaded. Please refresh the page.', craft: 'Crafting', smith: 'Smithing', other: 'Other recipes', drop: 'Dropped by', close: 'Close', from: 'From' },
+  }[lang]!
+  type Seg = [string, string | null, number]
+  type Gear = { i: string, n: string, c: number, m: number, x: number, t: Seg[][], r?: [string, [string, number][]][], l?: string[], s?: string }
+  let data: { atlas: string[], cols: number, rows: number, cats: string[], mods: string[], items: Gear[] }
+  let hits: Gear[] = [], shown = 0, cat = -1
+
+  // textContent only: every string below comes from mod language files
+  const el = (tag: string, cls = '', text = '') => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e }
+  function icon(g: Gear) {
+    const e = el('span', 'icon'), page = data.cols * data.rows, n = g.x % page
+    e.style.backgroundImage = `url(${root.dataset.base}${data.atlas[Math.floor(g.x / page)]})`
+    e.style.setProperty('--x', String(n % data.cols)); e.style.setProperty('--y', String(Math.floor(n / data.cols)))
+    return e
+  }
+  function more() {
+    for (const g of hits.slice(shown, shown += 120)) {
+      const b = el('button', 'tile') as HTMLButtonElement
+      b.type = 'button'; b.append(icon(g), el('span', 'name', g.n)); b.onclick = () => { location.hash = g.i }
+      $('grid').append(b)
+    }
+  }
+  function filter() {
+    const words = $<HTMLInputElement>('q').value.toLowerCase().split(/\s+/).filter(Boolean), mod = +$<HTMLSelectElement>('mod').value
+    const match = data.items.filter(g => (mod < 0 || g.m === mod) && words.every(w => g.s!.includes(w)))
+    hits = cat < 0 ? match : match.filter(g => g.c === cat)
+    const chips = $('cats'); chips.replaceChildren()
+    ;[[T.all, -1, match.length] as const, ...data.cats.map((n, i) => [n, i, match.filter(g => g.c === i).length] as const)].forEach(([name, i, n]) => {
+      const b = el('button', '', name) as HTMLButtonElement
+      b.type = 'button'; b.disabled = !n && i !== cat; b.setAttribute('aria-pressed', String(i === cat)); b.append(el('small', '', String(n)))
+      b.onclick = () => { cat = i; filter() }
+      chips.append(b)
+    })
+    $('count').textContent = hits.length ? `${hits.length} ${T.count}` : T.none
+    $('grid').replaceChildren(); shown = 0; more()
+  }
+  const box = $<HTMLDialogElement>('box')
+  function open() {
+    const g = data.items.find(g => g.i === decodeURIComponent(location.hash.slice(1)))
+    if (!g) return box.open && box.close()
+    const body = box.querySelector('.body')!, tip = el('div', 'tip')
+    for (const line of g.t) {
+      const p = el('p')
+      for (const [text, color, flags] of line) { const s = el('span', '', text); if (color) s.style.color = color; if (flags & 1) s.style.fontWeight = '700'; if (flags & 2) s.style.fontStyle = 'italic'; p.append(s) }
+      tip.append(p)
+    }
+    body.replaceChildren(icon(g), tip)
+    const info = el('div', 'info')
+    for (const [kind, list] of g.r || []) {
+      info.append(el('h3', '', T[kind as 'craft']))
+      const ul = el('ul'); for (const [name, n] of list) ul.append(el('li', '', n > 1 ? `${name} ×${n}` : name)); info.append(ul)
+    }
+    if (g.l) info.append(el('h3', '', T.drop), el('p', '', g.l.join(lang === 'en' ? ', ' : '、')))
+    info.append(el('p', 'src', `${T.from}　${data.mods[g.m]}`))
+    body.append(info)
+    if (!box.open) box.showModal()
+    box.scrollTop = 0
+  }
+  box.querySelector<HTMLButtonElement>('.close')!.onclick = () => box.close()
+  box.querySelector('.close')!.setAttribute('aria-label', T.close)
+  box.onclick = e => { if (e.target === box) box.close() }
+  box.onclose = () => history.replaceState(null, '', location.pathname + location.search)
+  const q = $<HTMLInputElement>('q')
+  q.placeholder = T.q; q.setAttribute('aria-label', T.q)
+  $('mod').setAttribute('aria-label', T.mods)
+  $('count').textContent = T.load
+  fetch(`${root.dataset.base}${lang}.json`).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(d => {
+    data = d
+    for (const g of data.items) g.s = [g.n, g.i, data.mods[g.m], ...g.t.map(l => l.map(s => s[0]).join(''))].join('\n').toLowerCase()
+    const sel = $<HTMLSelectElement>('mod')
+    sel.add(new Option(T.mods, '-1')); data.mods.forEach((m, i) => sel.add(new Option(m, String(i))))
+    sel.onchange = filter
+    let timer = 0
+    q.oninput = () => { clearTimeout(timer); timer = window.setTimeout(filter, 120) }
+    filter()
+    new IntersectionObserver(e => { if (e[0].isIntersecting && shown < hits.length) more() }, { rootMargin: '600px' }).observe($('more'))
+    addEventListener('hashchange', open)
+    if (location.hash.length > 1) open()
+  }).catch(() => { $('count').textContent = T.fail })
+</script>
+<style is:global>
+  #gear .bar {display:flex;gap:.6rem;flex-wrap:wrap}
+  #gear :is(input,select) {font:inherit;color:var(--ink);background:#fff9;border:1px solid var(--ink-3);border-radius:2px;padding:.6rem .75rem;min-width:0}
+  #gear input {flex:3 1 14rem} #gear select {flex:1 1 11rem;max-width:100%}
+  #gear .cats {display:flex;flex-wrap:wrap;gap:.4rem;margin:.9rem 0}
+  #gear .cats button {font:inherit;font-size:.95rem;color:var(--ink);background:none;border:1px solid var(--line);border-radius:2px;padding:.35rem .7rem;cursor:pointer}
+  #gear .cats button[aria-pressed=true] {background:var(--crimson);border-color:var(--crimson);color:var(--paper)}
+  #gear .cats button:disabled {opacity:.4;cursor:default}
+  #gear .cats small {margin-inline-start:.4rem;font-variant-numeric:tabular-nums;opacity:.75}
+  #gear-count {color:var(--ink-2);margin:.2rem 0 .7rem}
+  #gear .grid {display:grid;grid-template-columns:repeat(auto-fill,minmax(8.5rem,1fr));gap:.5rem}
+  #gear .icon {--s:48px;display:block;flex:none;width:var(--s);height:var(--s);background-size:calc(var(--s)*32) auto;background-position:calc(var(--s)*-1*var(--x)) calc(var(--s)*-1*var(--y));background-repeat:no-repeat}
+  #gear .tile {display:flex;flex-direction:column;align-items:center;gap:.45rem;padding:.8rem .5rem .65rem;font:inherit;font-size:.9rem;line-height:1.35;color:var(--ink);background:#fff9;border:1px solid var(--line);border-radius:2px;cursor:pointer;content-visibility:auto;contain-intrinsic-size:auto 7rem}
+  #gear .tile .name {overflow-wrap:anywhere}
+  #gear .tile:hover {border-color:var(--crimson);background:var(--paper-2)}
+  #gear :is(button,input,select):focus-visible {outline:2px solid var(--crimson);outline-offset:2px}
+  #gear-box {margin:auto;width:min(34rem,calc(100vw - 1.5rem));max-height:88dvh;padding:0;border:1px solid var(--ink-3);border-radius:3px;background:var(--paper);color:var(--ink);overflow:auto}
+  #gear-box::backdrop {background:#110f15b8}
+  #gear-box .close {position:sticky;top:.4rem;float:right;margin:.4rem .5rem 0 0;width:2.2rem;height:2.2rem;font-size:1.4rem;line-height:1;border:0;border-radius:2px;background:#ffffff1f;color:#fff;cursor:pointer;z-index:1}
+  #gear-box .body > .icon {--s:96px}
+  #gear-box .body {background:var(--night)}
+  #gear-box .body > .icon {margin:0 auto;position:relative;top:1.1rem}
+  #gear-box .tip {padding:1.9rem 1.3rem 1.2rem;color:#fff;line-height:1.55;overflow-wrap:anywhere;white-space:pre-wrap}
+  #gear-box .tip p {margin:0;min-height:.8em}
+  #gear-box .tip p:first-child {font-size:1.2rem;font-weight:700;text-align:center;margin-bottom:.4rem}
+  #gear-box .info {background:var(--paper);padding:1rem 1.3rem 1.2rem}
+  #gear-box .info h3 {font-size:1rem;margin:0 0 .35rem}
+  #gear-box .info ul {display:flex;flex-wrap:wrap;gap:.35rem;list-style:none;margin:0 0 .9rem;padding:0}
+  #gear-box .info li {margin:0;padding:.2rem .55rem;border:1px solid var(--line);background:#fff9}
+  #gear-box .info p {margin:0 0 .9rem}
+  #gear-box .info .src {margin:0;color:var(--ink-2);font-size:.92rem}
+  @media (max-width:30rem) {#gear .grid {grid-template-columns:repeat(3,1fr)}}
+</style>

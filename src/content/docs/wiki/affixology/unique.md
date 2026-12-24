@@ -1,11 +1,11 @@
 ---
 title: 獨一無二裝備
-description: "Savaru IV 獨一無二裝備。比較嗜魂者、無名、白龍骨爪鐮刀、黑金鋼石大劍與羅亞歐金斯的天空劍的主祭品、專屬四式及固定詞綴。"
+description: "Savaru IV 獨一無二裝備。比較嗜魂者、無名、白龍骨爪鐮刀、黑金鋼石大劍、羅亞歐金斯的天空劍與夜空之劍的主祭品、專屬四式及固定詞綴。"
 sidebar:
   order: 9
 ---
 
-五把武器各有一個被動、一個右鍵主動技能，以及技能列上的四式。招式表列出施放效果與冷卻秒數。展開下方數值可查看武器設定，攻擊參數尚未計入材質與角色加成。
+六把武器各有一個被動、一個右鍵主動技能，以及技能列上的四式。招式表列出施放效果與冷卻秒數。展開下方數值可查看武器設定，攻擊參數尚未計入材質與角色加成。
 
 - **取得**　將主祭品放入[獻祭壇](../sacrifice/)中央，再放入肉類、寶石與材料。每個世界每種武器只能有一把。重複拾取的副本會消失，原件自然消失或掉入虛空後可重新獻祭。
 - **強化與轉移**　可強化，內建詞綴與數值固定。轉入的詞綴數值乘以 10。
@@ -250,5 +250,54 @@ sidebar:
 - 法術爆擊機率 45%
 - 披荊
 - 抗性穿透（%） 100%
+
+</details>
+
+## <img class="item-icon" src="/savaru-site/items/nightsky_sword.png" alt="" loading="lazy" />夜空之劍
+
+**主祭品**　<img class="item-icon" src="/savaru-site/items/nightsky_shard.png" alt="" loading="lazy" />夜空碎片
+
+**被動 — 基家斯西達**　圖示：無
+
+手持時，每秒吸取半徑 30 格內每個敵人 2% 攻擊力，每個目標使自身攻擊傷害 +3.5%。
+
+目標沒有攻擊力時改為吸取 2% 當前生命並治療自身；攻擊力被吸到 0% 的目標，防禦額外降低 80%。
+
+**基家斯西達 — 範圍**
+
+吸取的攻擊傷害加成超過 50% 時，攻擊範圍變為 7。
+
+停止吸取 15 秒後，加成消失，敵人也會恢復原本的數值。
+
+**主動 — 武裝完全支配術**　圖示：無
+
+右鍵使半徑 50 格內的所有敵人失去 80% 防禦（60 秒）與 50% 當前生命，自身立即回復 20% 最大生命。
+
+60 秒內，範圍內每個敵人使自身攻擊傷害 +170%，最高 18763%。
+
+冷卻 120 秒。
+
+**專屬四式**
+
+| 圖示 | 招式 | 效果 | 冷卻（秒） |
+| --- | --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/nightsky_flurry.png" alt="" loading="lazy" /> | 夜空連擊 | 向前連續揮出兩次斬擊。 | 2 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/nightsky_cleave.png" alt="" loading="lazy" /> | 夜空橫掃 | 旋身攻擊周圍敵人。 | 2 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/nightsky_smash.png" alt="" loading="lazy" /> | 夜空上擊 | 重擊前方敵人並擊退，使其暫時無法使用護盾與物品。 | 2 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/nightsky_vaulting_slam.png" alt="" loading="lazy" /> | 夜空躍擊 | 躍起後落地重擊，對範圍內的敵人造成近戰傷害並擊退。 | 2 |
+
+<details><summary>查看基礎數值與固定詞綴</summary>
+
+攻擊參數 67　·　攻速 3.1　·　攻擊距離加成 +1 格
+
+- 魔劍（傷害轉為魔法）
+- 最大生命值傷害 5%
+- 護甲偷取 50%
+- 弱點命中率 25%
+- 弱點傷害 1250%
+- 護甲穿透（數值） 10
+- 護甲穿透（%） 15%
+- 貪生（HP≥80% 傷害+150%，否則-50%）
+- 狂劍（半血以下×2.5）
 
 </details>

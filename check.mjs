@@ -49,7 +49,7 @@ assert.ok(!html('wiki/classes/witcher/').includes(' ×0<'))
 // Compare rendered IDs with the v3.3.5 English catalog, including duplicate Chinese names.
 const game = JSON.parse(read('scripts/game-en.json'))
 const english = [...globSync('dist/en/**/index.html')].map(read)
-assert.equal(english.length,62)
+assert.equal(english.length,63)
 const skillIds = new Set(), affixIds = new Set()
 for (const page of english) {
   for (const [,path,name] of page.matchAll(/src="\/savaru-site\/skills\/([^"]+)\.png"[^>]*><\/td>\s*<td[^>]*>([^<]+)<\/td>/g)) {
@@ -130,14 +130,14 @@ for (const line of ['攻擊參數 95　·　攻速 0.7　·　攻擊距離加成
 assert.doesNotMatch(scythe,/凋零|吞噬|易傷攻擊加成 700%/)
 const items = [...globSync('dist/wiki/affixology/**/*.html')].map(read).join('\n')
 for (const file of globSync('public/items/*')) assert.ok(items.includes('items/'+file.split(/[\\/]/).pop()),file)
-assert.equal(unique.match(/class="skill-icon"/g)?.length,20)
-assert.equal(unique.match(/圖示：無/g)?.length,10)
+assert.equal(unique.match(/class="skill-icon"/g)?.length,24)
+assert.equal(unique.match(/圖示：無/g)?.length,12)
 const basic = html('wiki/affixology/gems/').split('特殊寶石與飾品效果</h2>')[0]
 for (const slot of ['近戰武器','遠程武器','法杖','頭盔','胸甲','護腿','靴子','盾牌','飾品'])
   assert.equal(basic.split('<td>'+slot+'</td>').length-1,6,slot)
 assert.ok(basic.includes('法術爆擊 +17.5%'))
 assert.doesNotMatch(unique,/獨一無二詞綴|鑑定券|未鑑定|已鑑定|配方見下一頁|⨝/)
-assert.deepEqual([...unique.matchAll(/<tbody>(.*?)<\/tbody>/gs)].map(m=>m[1].split('<tr>').length-1),[4,4,4,4,4])
+assert.deepEqual([...unique.matchAll(/<tbody>(.*?)<\/tbody>/gs)].map(m=>m[1].split('<tr>').length-1),[4,4,4,4,4,4])
 for (const asset of ['ruins.jpg','dusk.webp','trail.webp','showcase.mp4','preview.jpg'])
   assert.ok(existsSync('dist/brand/'+asset),asset)
 assert.match(html('showcase/'), /<video [^>]*preload="none"[^>]*showcase\.mp4/)

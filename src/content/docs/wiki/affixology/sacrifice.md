@@ -118,6 +118,10 @@ sidebar:
 
 天空之羽是召喚羅亞歐金斯的天空劍的主祭品。
 
+### <img class="item-icon" src="/savaru-site/items/nightsky_shard.png" alt="" loading="lazy" />夜空之劍：夜空碎片
+
+夜空碎片是召喚夜空之劍的主祭品。擊敗星墜古道的首領「夜空守望者」時有 0.05% 機率取得。
+
 ## 隨機裝備主祭品
 
 ### 新主祭品
