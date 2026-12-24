@@ -18,7 +18,7 @@ const guides = {
   inscriptions:'查閱銘刻之証的製作與鑲嵌方法，比較近戰、弓箭與法杖的異鄉和秘傳銘刻。',
   gems:'比較六種基礎寶石在九個裝備部位的效果，查詢品質倍率、寶石來源與鑲嵌方法。',
   overflow:'查詢爆擊率超出上限後的轉換效果，了解如何指定生效的飾品。',
-  unique:'比較嗜魂者、無名、白龍骨爪鐮刀、黑金鋼石大劍、羅亞歐金斯的天空劍與夜空之劍的主祭品、專屬四式及固定詞綴。',
+  unique:'比較嗜魂者、無名、白龍骨爪鐮刀、黑金鋼石大劍、羅亞歐金斯的天空劍、夜空之劍與藍薔薇之劍的主祭品、專屬四式及固定詞綴。',
   equipment:'依戰鬥方式挑選法杖、遠程武器、盔甲、飾品和盾牌詞綴。',
   sacrifice:'查閱獻祭壇的主祭品、材料、槽位、成功條件與失敗懲罰。',
   commands:'查閱自訂怪物掉落與武器池指令的用法和參數。'
@@ -199,6 +199,7 @@ const weaponStats = {
   [affixItem('white_dragon_scythe')]: [95,0.7,1.5,{weapon_mrpg_bleeding_chance:80, vulnerability:100, vulnerability_armor:40, vulnerability_damage:3450, greedlife:1, armor_pen_flat:10, armor_pen_pct:100, res_pen_flat:10, res_pen_pct:100, crit_chance:100, crit_damage:1240}],
   [affixItem('black_gold_greatsword')]: [85,0.5,2.5,{armor_pen_flat:20, armor_pen_pct:100, res_pen_flat:10, res_pen_pct:100, greedlife:1, berserk:1, execute_pct:15, true_damage:80}],
   [affixItem('sky_sword')]: [55,1.4,0.5,{greedlife:1, arcblade:1, mana_blade:250, mana_burst:125, staff_spell_damage_pct:800, staff_crit_damage:450, staff_crit_chance:45, armor_trailblazer:1, res_pen_pct:100}],
+  [affixItem('blue_rose_sword')]: [40,1.1,1,{arcblade:1, max_hp_pct:5, armor_steal:50, crit_chance:25, crit_damage:1250, armor_pen_flat:10, armor_pen_pct:15, greedlife:1, berserk:1}],
   [affixItem('nightsky_sword')]: [67,3.1,1,{arcblade:1, max_hp_pct:5, armor_steal:50, crit_chance:25, crit_damage:1250, armor_pen_flat:10, armor_pen_pct:15, greedlife:1, berserk:1}],
 }
 const slots = {MELEE_WEAPON:'近戰武器',RANGED_WEAPON:'遠程武器',STAFF:'法杖',SHIELD:'盾牌',HELMET:'頭盔',CHESTPLATE:'胸甲',LEGGINGS:'護腿',BOOTS:'靴子',ACCESSORY:'飾品'}
@@ -218,6 +219,7 @@ const weaponSpells = {
   [affixItem('black_gold_greatsword')]: ["savaru_affixes:bg_triple_slash","savaru_affixes:bg_charge_slash","savaru_affixes:bg_skyward_strike","savaru_affixes:bg_spinning_slash"],
   [affixItem('noname')]: ["savaru_affixes:noname_flurry","savaru_affixes:noname_cleave","savaru_affixes:noname_smash","savaru_affixes:noname_vaulting_slam"],
   [affixItem('sky_sword')]: ["savaru_affixes:sky_sword_feather","savaru_affixes:sky_sword_vortex","savaru_affixes:sky_sword_flight","savaru_affixes:sky_sword_destiny"],
+  [affixItem('blue_rose_sword')]: ["savaru_affixes:blue_rose_spellstrike","savaru_affixes:blue_rose_wave","savaru_affixes:blue_rose_cleave","savaru_affixes:blue_rose_flurry"],
   [affixItem('nightsky_sword')]: ["savaru_affixes:nightsky_flurry","savaru_affixes:nightsky_cleave","savaru_affixes:nightsky_smash","savaru_affixes:nightsky_vaulting_slam"],
   [affixItem('soul_eater')]: ["savaru_affixes:soul_eater_skyward_strike","savaru_affixes:soul_eater_cleave","savaru_affixes:soul_eater_flurry","savaru_affixes:soul_eater_swipe"],
   [affixItem('white_dragon_scythe')]: ["savaru_affixes:white_dragon_scythe_whirlwind","savaru_affixes:white_dragon_scythe_swipe","savaru_affixes:white_dragon_scythe_cleave","savaru_affixes:white_dragon_scythe_ground_slam"],
@@ -228,10 +230,11 @@ const moves = {
   白龍骨爪鐮刀:[['旋風斬','持續旋轉，攻擊身邊的敵人。',2],['滑動','向前滑行，揮砍路徑上的敵人。',2],['切割','旋身斬擊周圍敵人。',0.5],['撼地重擊','跳起再砸向地面，傷害落點附近的敵人。',1]],
   黑金鋼石大劍:[['bg_triple_slash',4],['bg_charge_slash',5],['bg_skyward_strike',3],['bg_spinning_slash',3]],
   羅亞歐金斯的天空劍:[['sky_sword_feather',5],['sky_sword_vortex',5],['sky_sword_flight',0.3],['sky_sword_destiny',17]],
+  藍薔薇之劍:[['薔薇冰擊','被動：以主手的藍薔薇之劍命中時，在 2.5 格內引爆冰霜傷害。',1],['冰霜劍波','向前揮出一道寬大的冰霜劍波，傷害路徑上的敵人。',10.85],['薔薇橫掃','迴身橫掃，對周圍所有敵人造成冰霜傷害。',2],['薔薇連斬','引導期間連續斬擊並向前推進，每次命中附加冰霜傷害。',2]],
   夜空之劍:[['夜空連擊','向前連續揮出兩次斬擊。',2],['夜空橫掃','旋身攻擊周圍敵人。',2],['夜空上擊','重擊前方敵人並擊退，使其暫時無法使用護盾與物品。',2],['夜空躍擊','躍起後落地重擊，對範圍內的敵人造成近戰傷害並擊退。',2]]
 }
 function uniqueGuide(){
-  const intro = '六把武器各有一個被動、一個右鍵主動技能，以及技能列上的四式。招式表列出施放效果與冷卻秒數。展開下方數值可查看武器設定，攻擊參數尚未計入材質與角色加成。\n\n'+
+  const intro = '七把武器各有一個被動、一個右鍵主動技能，以及技能列上的四式。招式表列出施放效果與冷卻秒數。展開下方數值可查看武器設定，攻擊參數尚未計入材質與角色加成。\n\n'+
     '- **取得**　將主祭品放入[獻祭壇](../sacrifice/)中央，再放入肉類、寶石與材料。每個世界每種武器只能有一把。重複拾取的副本會消失，原件自然消失或掉入虛空後可重新獻祭。\n'+
     '- **強化與轉移**　可強化，內建詞綴與數值固定。轉入的詞綴數值乘以 10。\n'+
     '- **寶石**　八個插槽只接受褪色的寶石，鑲嵌後按污染品質的五倍效果計算。'
@@ -248,7 +251,7 @@ function uniqueGuide(){
         return '- '+a.zh+(binary?'':' '+value+(a.percent?'%':''))
       }).join('\n')
     const offering = find('獻祭主祭品').split('需要把')[1].split('放入')[0]
-    const skills = parts.filter(p=>/^(被動|主動|白龍的獵爪|食魂|無名的王者|天與罰|基家斯西達)/.test(p)).map(p=>
+    const skills = parts.filter(p=>/^(被動|主動|白龍的獵爪|食魂|無名的王者|天與罰|基家斯西達|冰晶|記憶解放術)/.test(p)).map(p=>
       p.trim().replace(/^(.+)\n/,'**$1**\n').replace('2.1.0 調整：','').replace(/^訣竅：.*|^冷卻中再次.*|^這是常駐效果.*/gm,'').trim())
     for(const i of [skills.findIndex(x=>x.startsWith('**被動')),skills.findIndex(x=>x.startsWith('**主動'))]){
       if(i>=0) skills[i]=skills[i].replace('**\n','**　圖示：無\n')

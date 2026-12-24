@@ -27,9 +27,9 @@ sidebar:
 
 ③ 左槽放入裝備，右槽放入強化石
 
-④ 確認右側輸出槽出現結果，支付等級費用後取出
+④ 確認右側輸出槽出現結果，直接取出
 
-強化費用隨等級提升而增加，請確保你有足夠的經驗等級。
+強化不消耗經驗等級。
 
 ### <img class="item-icon" src="/savaru-site/items/enhancement_stone.png" alt="" loading="lazy" />強化石
 
@@ -65,9 +65,9 @@ sidebar:
 
 ### 灰燼修復
 
-在鐵砧中放入任一有耐久損耗的裝備與灰燼，可回復該裝備10% 最大耐久。
+在鐵砧中放入任一有耐久損耗的裝備與灰燼，可回復該裝備5% 最大耐久。
 
-此操作固定消耗50 等級，適合用來延長高價值裝備的壽命。
+此操作固定消耗5 等級，適合用來延長高價值裝備的壽命。
 
 ### <img class="item-icon" src="/savaru-site/items/chaotic_energy_stone.png" alt="" loading="lazy" />渾沌的能量石
 

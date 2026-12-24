@@ -1886,6 +1886,22 @@
   "savaru_affixes:nightsky_vaulting_slam": [
    "Night Sky Vaulting Slam",
    "Leap and slam the ground, dealing melee damage and knocking back nearby enemies."
+  ],
+  "savaru_affixes:blue_rose_spellstrike": [
+   "Rose Spellstrike",
+   "Passive: main-hand hits with the Blue Rose Sword detonate frost damage in a 2.5 block burst."
+  ],
+  "savaru_affixes:blue_rose_wave": [
+   "Frost Wave",
+   "Drive a broad wave of frost straight ahead, damaging everything in its path."
+  ],
+  "savaru_affixes:blue_rose_cleave": [
+   "Rose Cleave",
+   "Spin and slash every enemy around you for frost damage."
+  ],
+  "savaru_affixes:blue_rose_flurry": [
+   "Rose Flurry",
+   "Channel a chain of slashes while pressing forward; each hit adds frost damage."
   ]
  }
 }

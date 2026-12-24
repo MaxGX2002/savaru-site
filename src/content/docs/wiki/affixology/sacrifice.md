@@ -120,7 +120,11 @@ sidebar:
 
 ### <img class="item-icon" src="/savaru-site/items/nightsky_shard.png" alt="" loading="lazy" />夜空之劍：夜空碎片
 
-夜空碎片是召喚夜空之劍的主祭品。擊敗星墜古道的首領「夜空守望者」時有 0.05% 機率取得。
+夜空碎片是召喚夜空之劍的主祭品。擊敗星墜古道（魔王或煉獄難度）的首領「夜空守望者」時有 0.05% 機率取得。
+
+### <img class="item-icon" src="/savaru-site/items/blue_rose.png" alt="" loading="lazy" />藍薔薇之劍：永凍藍薔薇
+
+永凍藍薔薇是召喚藍薔薇之劍的主祭品。在終結山脈（魔王或煉獄難度）同時擊倒兩位首領時，有 0.05% 機率取得。
 
 ## 隨機裝備主祭品
 
