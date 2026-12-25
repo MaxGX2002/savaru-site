@@ -10,7 +10,7 @@ sidebar:
 <div class="affixes">
 <div class="affix" data-affix="mana_flat"><strong>法力提升</strong><p>增加固定法力上限，每條詞綴最高 +50</p><small>神話上限 50　·　權重 42</small><details><summary>各稀有度上限</summary>普通 17.5<br>罕見 27.5<br>稀有 37.5<br>史詩 45<br>傳說 50<br>神話 50<br>超乎想像 50<br>無與倫比 50<br>奇異 50</details></div>
 <div class="affix" data-affix="mana_pct"><strong>法力提升</strong><p>增加百分比法力上限，每條詞綴最高 +30%</p><small>神話上限 30%　·　權重 36</small><details><summary>各稀有度上限</summary>普通 10.5%<br>罕見 16.5%<br>稀有 22.5%<br>史詩 27%<br>傳說 30%<br>神話 30%<br>超乎想像 30%<br>無與倫比 30%<br>奇異 30%</details></div>
-<div class="affix" data-affix="spell_cooldown_pct"><strong>法術冷卻</strong><p>減少施放所需時間</p><small>神話上限 5%　·　權重 38</small><details><summary>各稀有度上限</summary>普通 1.75%<br>罕見 2.75%<br>稀有 3.75%<br>史詩 4.5%<br>傳說 5%<br>神話 5%<br>超乎想像 5%<br>無與倫比 5%<br>奇異 7.5%</details></div>
+<div class="affix" data-affix="spell_cooldown_pct"><strong>法術冷卻</strong><p>縮短技能冷卻時間</p><small>神話上限 5%　·　權重 38</small><details><summary>各稀有度上限</summary>普通 1.75%<br>罕見 2.75%<br>稀有 3.75%<br>史詩 4.5%<br>傳說 5%<br>神話 5%<br>超乎想像 5%<br>無與倫比 5%<br>奇異 7.5%</details></div>
 <div class="affix" data-affix="mana_cost_pct"><strong>法力急速</strong><p>減少法力消耗</p><small>神話上限 10%　·　權重 32</small><details><summary>各稀有度上限</summary>普通 3.5%<br>罕見 5.5%<br>稀有 7.5%<br>史詩 9%<br>傳說 10%<br>神話 10%<br>超乎想像 10%<br>無與倫比 10%<br>奇異 15%</details></div>
 <div class="affix" data-affix="rune_scholar"><strong>魔法學士</strong><p>施放技能不消耗符文材料；改用法力施法時折算為固定消耗減免</p><small>固定效果　·　權重 14</small></div>
 <div class="affix" data-affix="rune_apprentice"><strong>魔法學徒</strong><p>施放技能有機率返還消耗；符文由 Runes 返還，法力則折算為等效的消耗減免</p><small>神話上限 30%　·　權重 22</small><details><summary>各稀有度上限</summary>普通 10.5%<br>罕見 16.5%<br>稀有 22.5%<br>史詩 27%<br>傳說 30%<br>神話 30%<br>超乎想像 30%<br>無與倫比 30%<br>奇異 45%</details></div>
