@@ -85,7 +85,9 @@ const cats = CATS.filter(c => keep.some(k => k.g.cat === c[0]))
 const mods = [...new Set(keep.map(k => k.g.mod))].sort((a, b) => a.localeCompare(b))
 for (const [file, lang] of Object.entries(LANGS)) {
   const name = id => names[lang][id] || id, col = { 'zh-tw': 1, 'zh-cn': 2, en: 3 }[file]
-  const clean = lines => lines.map(l => l.map(([t, c, f]) => [t.replace(/§./g, '').replace(/[\uE000-\uF8FF\u{F0000}-\u{10FFFF}]/gu, ''), c, f & 3]).filter(s => s[0]))
+  // the export's own character has a class: its "your class / not your class" line means nothing to a reader
+  const mine = /^(非?本職業裝備：|非?本职业装备：|Your class: |Not your class: )/
+  const clean = lines => lines.filter(l => !mine.test(l.map(s => s[0]).join(''))).map(l => l.map(([t, c, f]) => [t.replace(/§./g, '').replace(/[\uE000-\uF8FF\u{F0000}-\u{10FFFF}]/gu, ''), c, f & 3]).filter(s => s[0]))
   const list = keep.map(({ g }, x) => {
     const o = { i: g.id, n: name(g.id), c: cats.findIndex(c => c[0] === g.cat), m: mods.indexOf(g.mod), x, t: clean(g.tip[lang]) }
     if (craftOf[g.id]) o.r = craftOf[g.id].map(([k, l]) => [k, l.map(([id, n]) => [name(id), n])])

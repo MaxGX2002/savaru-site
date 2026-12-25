@@ -63,7 +63,7 @@ for (const page of english) {
   }
 }
 assert.deepEqual(skillIds,new Set(Object.keys(game.skills)))
-assert.equal(affixIds.size,200)
+assert.equal(affixIds.size,198)
 assert.ok(html('en/wiki/affixology/unique/').includes('the translation key is shown'))
 for (const {id,en} of roster) assert.ok(html('en/wiki/classes/'+id+'/').includes('>'+en+'</h1>'),id)
 assert.ok(html('en/wiki/classes/black_samurai/').includes('Adamantite Katana'))
@@ -83,12 +83,12 @@ for (const [key, name] of Object.entries(special.inscriptions))
   if (key.startsWith('inscription.')) assert.ok(inscriptions.includes('<td>'+name+'</td>'), name)
 assert.match(html('wiki/world/trial/'), /<h1[^>]*>境界突破<\/h1>/)
 const active = new Set()
-for (const [category,count] of Object.entries({weapon:47,ranged:24,staff:47,armor:95,accessory:28,shield:13})) {
+for (const [category,count] of Object.entries({weapon:47,ranged:24,staff:46,armor:94,accessory:28,shield:13})) {
   const cards = [...html('wiki/affixology/'+category+'/').matchAll(/data-affix="([^"]+)"/g)].map(m=>m[1])
   assert.equal(new Set(cards).size,count,category)
   for (const id of cards) active.add(id)
 }
-const retired = ['staff_res_pen_flat','staff_res_pen_pct','vulnerability_spell_crit_chance']
+const retired = ['armor_spell_haste','staff_haste','staff_res_pen_flat','staff_res_pen_pct','vulnerability_spell_crit_chance']
 assert.deepEqual(active,new Set(JSON.parse(read('_sources/affixes-full.json')).affixes.map(a=>a.id).filter(id=>!retired.includes(id))))
 assert.ok(classes.includes('編輯此頁'))
 assert.equal(html('forum/').match(/data-b="[a-z]+"/g)?.length,9)
