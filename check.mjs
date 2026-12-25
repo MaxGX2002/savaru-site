@@ -131,7 +131,7 @@ assert.doesNotMatch(scythe,/凋零|吞噬|易傷攻擊加成 700%/)
 const items = [...globSync('dist/wiki/affixology/**/*.html')].map(read).join('\n')
 for (const file of globSync('public/items/*')) assert.ok(items.includes('items/'+file.split(/[\\/]/).pop()),file)
 assert.equal(unique.match(/class="skill-icon"/g)?.length,28)
-assert.equal(unique.match(/圖示：無/g)?.length,14)
+assert.equal(unique.match(/圖示：無/g)?.length,16)
 const basic = html('wiki/affixology/gems/').split('特殊寶石與飾品效果</h2>')[0]
 for (const slot of ['近戰武器','遠程武器','法杖','頭盔','胸甲','護腿','靴子','盾牌','飾品'])
   assert.equal(basic.split('<td>'+slot+'</td>').length-1,6,slot)

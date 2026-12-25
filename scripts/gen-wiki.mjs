@@ -18,7 +18,7 @@ const guides = {
   inscriptions:'查閱銘刻之証的製作與鑲嵌方法，比較近戰、弓箭與法杖的異鄉和秘傳銘刻。',
   gems:'比較六種基礎寶石在九個裝備部位的效果，查詢品質倍率、寶石來源與鑲嵌方法。',
   overflow:'查詢爆擊率超出上限後的轉換效果，了解如何指定生效的飾品。',
-  unique:'比較嗜魂者、無名、白龍骨爪鐮刀、黑金鋼石大劍、羅亞歐金斯的天空劍、夜空之劍與藍薔薇之劍的主祭品、專屬四式及固定詞綴。',
+  unique:'比較嗜魂者、無名、白龍骨爪鐮刀、黑金鋼石大劍、羅亞歐金斯的天空劍、夜空之劍、藍薔薇之劍與破魔的主祭品、專屬四式及固定詞綴。',
   equipment:'依戰鬥方式挑選法杖、遠程武器、盔甲、飾品和盾牌詞綴。',
   sacrifice:'查閱獻祭壇的主祭品、材料、槽位、成功條件與失敗懲罰。',
   commands:'查閱自訂怪物掉落與武器池指令的用法和參數。'
@@ -194,12 +194,13 @@ function icon(name){
 }
 // 3.16.18 ModItems、weapon_attributes 與 UniqueItemHelper。排除讀取時移除的 bonus_damage。
 const weaponStats = {
-  [affixItem('soul_eater')]: [66,1.0,1.2,{true_damage:50, execute_pct:20, lifesteal:10, crit_chance:50, crit_damage:500, armor_pen_flat:10, armor_pen_pct:40, res_pen_flat:5, res_pen_pct:20}],
+  [affixItem('soul_eater')]: [66,1.0,1.2,{true_damage:70, execute_pct:35, lifesteal:25, crit_chance:65, crit_damage:760, armor_pen_flat:10, armor_pen_pct:40, res_pen_flat:5, res_pen_pct:20}],
   [affixItem('noname')]: [35,1.2,0.5,{arcblade:1, max_hp_pct:5, armor_steal:50, crit_chance:25, crit_damage:1250, armor_pen_flat:10, armor_pen_pct:15, greedlife:1, berserk:1}],
   [affixItem('white_dragon_scythe')]: [95,0.7,1.5,{weapon_mrpg_bleeding_chance:80, vulnerability:100, vulnerability_armor:40, vulnerability_damage:3450, greedlife:1, armor_pen_flat:10, armor_pen_pct:100, res_pen_flat:10, res_pen_pct:100, crit_chance:100, crit_damage:1240}],
   [affixItem('black_gold_greatsword')]: [85,0.5,2.5,{armor_pen_flat:20, armor_pen_pct:100, res_pen_flat:10, res_pen_pct:100, greedlife:1, berserk:1, execute_pct:15, true_damage:80}],
   [affixItem('sky_sword')]: [55,1.4,0.5,{greedlife:1, arcblade:1, mana_blade:250, mana_burst:125, staff_spell_damage_pct:800, staff_crit_damage:450, staff_crit_chance:45, armor_trailblazer:1, res_pen_pct:100}],
   [affixItem('blue_rose_sword')]: [40,1.1,1,{arcblade:1, max_hp_pct:5, armor_steal:50, crit_chance:25, crit_damage:1250, armor_pen_flat:10, armor_pen_pct:15, greedlife:1, berserk:1}],
+  [affixItem('pomo_bow')]: ['遠端傷害 35　·　上弦時間 1.7 秒',0,0,{crit_damage:1250, crit_chance:50, piercing_path:100, lifeshot:5, finisher_shot:450, vulnerability:35, vulnerability_damage:560}],
   [affixItem('nightsky_sword')]: [67,3.1,1,{arcblade:1, max_hp_pct:5, armor_steal:50, crit_chance:25, crit_damage:1250, armor_pen_flat:10, armor_pen_pct:15, greedlife:1, berserk:1}],
 }
 const slots = {MELEE_WEAPON:'近戰武器',RANGED_WEAPON:'遠程武器',STAFF:'法杖',SHIELD:'盾牌',HELMET:'頭盔',CHESTPLATE:'胸甲',LEGGINGS:'護腿',BOOTS:'靴子',ACCESSORY:'飾品'}
@@ -234,7 +235,7 @@ const moves = {
   夜空之劍:[['夜空連擊','向前連續揮出兩次斬擊。',2],['夜空橫掃','旋身攻擊周圍敵人。',2],['夜空上擊','重擊前方敵人並擊退，使其暫時無法使用護盾與物品。',2],['夜空躍擊','躍起後落地重擊，對範圍內的敵人造成近戰傷害並擊退。',2]]
 }
 function uniqueGuide(){
-  const intro = '七把武器各有一個被動、一個右鍵主動技能，以及技能列上的四式。招式表列出施放效果與冷卻秒數。展開下方數值可查看武器設定，攻擊參數尚未計入材質與角色加成。\n\n'+
+  const intro = '八把武器各有一個被動與一個主動技能，七把近戰武器另有技能列上的四式。招式表列出施放效果與冷卻秒數。展開下方數值可查看武器設定，攻擊參數尚未計入材質與角色加成。\n\n'+
     '- **取得**　將主祭品放入[獻祭壇](../sacrifice/)中央，再放入肉類、寶石與材料。每個世界每種武器只能有一把。重複拾取的副本會消失，原件自然消失或掉入虛空後可重新獻祭。\n'+
     '- **強化與轉移**　可強化，內建詞綴與數值固定。轉入的詞綴數值乘以 10。\n'+
     '- **寶石**　八個插槽只接受褪色的寶石，鑲嵌後按污染品質的五倍效果計算。'
@@ -244,26 +245,26 @@ function uniqueGuide(){
     const name = heading.split('\n')[0].trim()
     const find = prefix => parts.find(p=>p.startsWith(prefix)).split('\n').slice(1).join('\n').trim()
     const [attack,speed,reach,values] = weaponStats[name]
-    const stats = '攻擊參數 '+attack+'　·　攻速 '+speed+'　·　攻擊距離加成 +'+reach+' 格\n\n'+
+    const stats = (typeof attack==='string' ? attack : '攻擊參數 '+attack+'　·　攻速 '+speed+'　·　攻擊距離加成 +'+reach+' 格')+'\n\n'+
       Object.entries(values).map(([id,value])=>{
         const a = affixes.find(x=>x.id===id)
         const binary = !a.percent && a.min===1 && a.max===1
         return '- '+a.zh+(binary?'':' '+value+(a.percent?'%':''))
       }).join('\n')
     const offering = find('獻祭主祭品').split('需要把')[1].split('放入')[0]
-    const skills = parts.filter(p=>/^(被動|主動|白龍的獵爪|食魂|無名的王者|天與罰|基家斯西達|冰晶|記憶解放術)/.test(p)).map(p=>
+    const skills = parts.filter(p=>/^(被動|主動|白龍的獵爪|食魂|無名的王者|天與罰|基家斯西達|冰晶|記憶解放術|破魔矢)/.test(p)).map(p=>
       p.trim().replace(/^(.+)\n/,'**$1**\n').replace('2.1.0 調整：','').replace(/^訣竅：.*|^冷卻中再次.*|^這是常駐效果.*/gm,'').trim())
     for(const i of [skills.findIndex(x=>x.startsWith('**被動')),skills.findIndex(x=>x.startsWith('**主動'))]){
       if(i>=0) skills[i]=skills[i].replace('**\n','**　圖示：無\n')
     }
     if(name===affixItem('white_dragon_scythe')) skills.splice(1,0,pack['tooltip.savaru_affixes.white_dragon_scythe.passive_l4'])
-    const rows = moves[name].map(([id,desc,cd],i)=>{
+    const rows = moves[name]?.map(([id,desc,cd],i)=>{
       const image = skillIcon(weaponSpells[name][i])
       const key = 'spell.savaru_affixes.'+id
       return cd==null ? [image,pack[key+'.name'],pack[key+'.description'],desc] : [image,id,desc,cd]
     })
     return '\n\n## '+name+'\n\n**主祭品**　'+icon(offering)+offering+
-      '\n\n'+skills.join('\n\n')+'\n\n**專屬四式**\n\n'+table(['圖示','招式','效果','冷卻（秒）'],rows)+
+      '\n\n'+skills.join('\n\n')+'\n\n'+(rows ? '**專屬四式**\n\n'+table(['圖示','招式','效果','冷卻（秒）'],rows) : '')+
       '<details><summary>查看基礎數值與固定詞綴</summary>\n\n'+stats+'\n\n</details>'
   }).join('')
 }
