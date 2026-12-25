@@ -574,7 +574,7 @@
   ],
   "reserve": [
    "Reserve",
-   "Chance to not consume an arrow"
+   "Chance for a skill to not consume an arrow"
   ],
   "ricochet": [
    "Ricochet",

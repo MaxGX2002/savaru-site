@@ -38,24 +38,24 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/stormcaller/lightning_bolt.png" alt="" loading="lazy" /> | 閃電 | **主動**　投擲一道非常快速的閃電，跳躍到2附近的其他目標，每次擊中都會造成閃電法術強度 ×0.76閃電法術傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>消耗條件 閃電符文<br>學派 閃電法術強度<br>範圍 64</details> |
-| <img class="skill-icon" src="/savaru-site/skills/stormcaller/chain_lightning.png" alt="" loading="lazy" /> | 連鎖閃電 | **主動**　釋放一道閃電，連鎖最多4附近的其他目標，每次擊中都會造成閃電法術強度 ×0.665閃電法術傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 8 秒<br>消耗條件 閃電符文、疲勞 0.2<br>學派 閃電法術強度<br>範圍 32</details> |
+| <img class="skill-icon" src="/savaru-site/skills/stormcaller/lightning_bolt.png" alt="" loading="lazy" /> | 閃電 | **主動**　投擲一道非常快速的閃電，跳躍到2附近的其他目標，每次擊中都會造成閃電法術強度 ×3.511閃電法術傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 0 秒<br>消耗條件 法力<br>學派 閃電法術強度<br>範圍 64</details> |
+| <img class="skill-icon" src="/savaru-site/skills/stormcaller/chain_lightning.png" alt="" loading="lazy" /> | 連鎖閃電 | **主動**　釋放一道閃電，連鎖最多4附近的其他目標，每次擊中都會造成閃電法術強度 ×10.164閃電法術傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 5.6 秒<br>消耗條件 法力、疲勞 0.2<br>學派 閃電法術強度<br>範圍 32</details> |
 
 ### 階級 2
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/stormcaller/lightning_nova.png" alt="" loading="lazy" /> | 閃電新星 | **主動**　向四周釋放閃電，擊退並暈眩敵人。首領只會減速。<br>傷害 閃電法術強度 ×0.475<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>部分數值未確認<br>冷卻 10 秒<br>消耗條件 閃電符文、疲勞 0.2<br>學派 閃電法術強度<br>範圍 6</details> |
-| <img class="skill-icon" src="/savaru-site/skills/stormcaller/static_shield.png" alt="" loading="lazy" /> | 靜電屏蔽 | **主動**　在 8 秒內減少受到的傷害。遭到近戰攻擊時，以閃電反擊攻擊者。<br>傷害 閃電法術強度 ×0.38<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>部分數值未確認<br>冷卻 30 秒<br>消耗條件 閃電符文、疲勞 0.3<br>學派 閃電法術強度</details> |
+| <img class="skill-icon" src="/savaru-site/skills/stormcaller/lightning_nova.png" alt="" loading="lazy" /> | 閃電新星 | **主動**　向四周釋放閃電，擊退並暈眩敵人。首領只會減速。<br>傷害 閃電法術強度 ×11.088<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>部分數值未確認<br>冷卻 7 秒<br>消耗條件 法力、疲勞 0.2<br>學派 閃電法術強度<br>範圍 6</details> |
+| <img class="skill-icon" src="/savaru-site/skills/stormcaller/static_shield.png" alt="" loading="lazy" /> | 靜電屏蔽 | **主動**　在 8 秒內減少受到的傷害。遭到近戰攻擊時，以閃電反擊攻擊者。<br>傷害 閃電法術強度 ×4.158<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>部分數值未確認<br>冷卻 21 秒<br>消耗條件 法力、疲勞 0.3<br>學派 閃電法術強度</details> |
 
 ### 階級 3
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/stormcaller/storm_elemental.png" alt="" loading="lazy" /> | 風暴元素 | **主動**　召喚風暴元素，持續30秒。它會跟隨你並向你的敵人投擲閃電箭，並受到你的閃電法術能量的增強。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 30 秒<br>消耗條件 閃電符文<br>學派 閃電法術強度<br>召喚風暴元素<br>範圍 16</details> |
+| <img class="skill-icon" src="/savaru-site/skills/stormcaller/storm_elemental.png" alt="" loading="lazy" /> | 風暴元素 | **主動**　召喚風暴元素，持續30秒。它會跟隨你並向你的敵人投擲閃電箭，並受到你的閃電法術能量的增強。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 21 秒<br>消耗條件 法力<br>學派 閃電法術強度<br>召喚風暴元素<br>範圍 16</details> |
 
 ### 階級 4
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/stormcaller/thunderstorm.png" alt="" loading="lazy" /> | 雷雨 | **主動**　在目標上方召喚持續 6 秒的雷雨雲，每秒以閃電攻擊下方 4 格範圍內的敵人。<br>傷害 閃電法術強度 ×0.28<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 24 秒<br>消耗條件 閃電符文、疲勞 0.4<br>學派 閃電法術強度<br>範圍 32</details> |
+| <img class="skill-icon" src="/savaru-site/skills/stormcaller/thunderstorm.png" alt="" loading="lazy" /> | 雷雨 | **主動**　在目標上方召喚持續 6 秒的雷雨雲，每秒以閃電攻擊下方 4 格範圍內的敵人。<br>傷害 閃電法術強度 ×16.91<details><summary>等級與數值</summary>最高等級 1<br>學習點數 25<br>每級威力 +10%<br>部分數值未確認<br>冷卻 16.8 秒<br>消耗條件 法力、疲勞 0.4<br>學派 閃電法術強度<br>範圍 32</details> |
