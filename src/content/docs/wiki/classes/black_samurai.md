@@ -84,6 +84,10 @@ sidebar:
 - 大刀 `fantasy_weapons:weapon_great_katana`
 - 浪人打刀 `fantasy_weapons:weapon_ronin_katana`
 
+## 特殊公式
+
+- 黑武士「一閃」「天狐」「滿月咆哮」：傷害再 × max(1, 0.5 × 弱點傷害倍率)。弱點傷害 500% 即 2.5 倍。
+
 ## 技能
 
 從[天賦](../../growth/)學習職業技能。跨職學習會成為散人，無法學習大招。展開「等級與數值」查看學習成本與冷卻。係數依技能設定分項列出，實際傷害還會受到天賦、爆擊與目標減傷影響。
@@ -92,24 +96,24 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/samurai_rpg/issen.png" alt="" loading="lazy" /> | 一閃 | **主動**　蓄力後向前衝刺並造成傷害。蓄力越久，衝刺距離越遠。<br>傷害 物理近戰 ×1.5<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 8 秒<br>消耗條件 法力 ×1、疲勞 0.1<br>學派 物理近戰</details> |
+| <img class="skill-icon" src="/savaru-site/skills/samurai_rpg/issen.png" alt="" loading="lazy" /> | 一閃 | **主動**　蓄力後向前衝刺並造成傷害。蓄力越久，衝刺距離越遠。<br>傷害 物理近戰 ×4<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 8 秒<br>消耗條件 法力 ×1、疲勞 0.1<br>學派 物理近戰</details> |
 | <img class="skill-icon" src="/savaru-site/skills/samurai_rpg/noto.png" alt="" loading="lazy" /> | 納刀 | **主動**　強化下一次普通近戰攻擊或武士攻擊技能。招架時，只有反擊命中才會消耗效果。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 10 秒<br>消耗條件 法力 ×1、疲勞 0.1<br>學派 物理近戰<br>納刀 4 秒</details> |
 
 ### 階級 2
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/samurai_rpg/tenko.png" alt="" loading="lazy" /> | 天狐 | **主動**　蓄力後向目標方向突刺，攻擊距離依近戰範圍而定。<br>傷害 物理近戰 ×2<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 15 秒<br>消耗條件 法力 ×1、疲勞 0.1<br>學派 物理近戰</details> |
+| <img class="skill-icon" src="/savaru-site/skills/samurai_rpg/tenko.png" alt="" loading="lazy" /> | 天狐 | **主動**　蓄力後向目標方向突刺，攻擊距離依近戰範圍而定。<br>傷害 物理近戰 ×6<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 15 秒<br>消耗條件 法力 ×1、疲勞 0.1<br>學派 物理近戰</details> |
 | <img class="skill-icon" src="/savaru-site/skills/samurai_rpg/shinto_mekkyaku.png" alt="" loading="lazy" /> | 心頭滅卻 | **主動**　每次攻擊命中時，按最大生命的比例回復生命。一次擊中多個目標也只回復一次。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 15 秒<br>消耗條件 法力 ×1、疲勞 0.1<br>學派 物理近戰<br>心頭滅卻 3 秒</details> |
 
 ### 階級 3
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/samurai_rpg/bushido.png" alt="" loading="lazy" /> | 武士道 | **主動**　暫時提高攻擊力、攻擊速度、移動速度、爆擊率與爆擊傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 25 秒<br>消耗條件 法力 ×1、疲勞 0.1<br>學派 物理近戰<br>武士道 4 秒</details> |
+| <img class="skill-icon" src="/savaru-site/skills/samurai_rpg/bushido.png" alt="" loading="lazy" /> | 武士道 | **主動**　暫時提高攻擊力、攻擊速度、移動速度、爆擊率與爆擊傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 25 秒<br>消耗條件 法力 ×1、疲勞 0.1<br>學派 物理近戰<br>武士道 8 秒</details> |
 
 ### 階級 4
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/samurai_rpg/full_moon.png" alt="" loading="lazy" /> | 滿月咆哮 | **主動**　蓄力後向前方扇形範圍斬擊。<br>傷害 物理近戰 ×3.5<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 25 秒<br>消耗條件 法力 ×1、疲勞 0.1<br>學派 物理近戰</details> |
+| <img class="skill-icon" src="/savaru-site/skills/samurai_rpg/full_moon.png" alt="" loading="lazy" /> | 滿月咆哮 | **主動**　蓄力後向前方扇形範圍斬擊。<br>傷害 物理近戰 ×12<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 25 秒<br>消耗條件 法力 ×1、疲勞 0.1<br>學派 物理近戰</details> |

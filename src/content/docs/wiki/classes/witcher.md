@@ -33,8 +33,8 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/aard.png" alt="" loading="lazy" /> | 阿爾德法印 | **主動**　釋放意念衝擊波擊退目標，並對施法者周圍造成阿爾德法印 ×0.75 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 8 秒<br>消耗條件 疲勞 0.4<br>學派 阿爾德法印<br>範圍 7.5</details> |
-| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/igni.png" alt="" loading="lazy" /> | 伊格尼法印 | **主動**　釋放火花束引燃敵人，並造成伊格尼法印 ×0.8 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 8 秒<br>消耗條件 疲勞 0.4<br>學派 伊格尼法印<br>範圍 5</details> |
+| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/aard.png" alt="" loading="lazy" /> | 阿爾德法印 | **主動**　釋放意念衝擊波擊退目標，並對施法者周圍造成阿爾德法印 ×3 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 8 秒<br>消耗條件 疲勞 0.4<br>學派 阿爾德法印<br>範圍 7.5</details> |
+| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/igni.png" alt="" loading="lazy" /> | 伊格尼法印 | **主動**　釋放火花束引燃敵人，並造成伊格尼法印 ×2.4 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 8 秒<br>消耗條件 疲勞 0.4<br>學派 伊格尼法印<br>範圍 5</details> |
 
 ### 階級 2
 
@@ -52,8 +52,8 @@ sidebar:
 | --- | --- | --- |
 | <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/witcher_senses.png" alt="" loading="lazy" /> | 獵魔士感官 | **主動**　揭露範圍內的所有敵人，使其發光並暴露弱點 6 秒。對被揭露的敵人造成的暴擊傷害更高，也更容易暴擊。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 25 秒<br>消耗條件 疲勞 0.6<br>學派 獵魔巫師近戰<br>被揭露 6 秒<br>範圍 16</details> |
 | <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/battle_trance.png" alt="" loading="lazy" /> | 戰鬥狂瀾 | **主動**　在 5 秒內增加移動速度，且每層腎上腺素加成可提升 10% 近戰傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 30 秒<br>消耗條件 疲勞 0.8<br>學派 獵魔巫師近戰<br>戰鬥狂瀾 5 秒</details> |
-| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/aard_sweep.png" alt="" loading="lazy" /> | 阿爾德掃擊 | **主動**　發射意念衝擊波擊退目標，並造成阿爾德法印 ×0.6 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 15 秒<br>消耗條件 疲勞 0.5<br>學派 阿爾德法印<br>範圍 4</details> |
-| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/igni_firestream.png" alt="" loading="lazy" /> | 伊格尼火焰噴流 | **主動**　噴射持續的火焰流，造成伊格尼法印 ×0.9 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 疲勞 0.5<br>學派 伊格尼法印<br>範圍 6</details> |
+| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/aard_sweep.png" alt="" loading="lazy" /> | 阿爾德掃擊 | **主動**　發射意念衝擊波擊退目標，並造成阿爾德法印 ×2.4 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 15 秒<br>消耗條件 疲勞 0.5<br>學派 阿爾德法印<br>範圍 4</details> |
+| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/igni_firestream.png" alt="" loading="lazy" /> | 伊格尼火焰噴流 | **主動**　噴射持續的火焰流，造成伊格尼法印 ×1.8 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 疲勞 0.5<br>學派 伊格尼法印<br>範圍 6</details> |
 
 ### 階級 4
 
