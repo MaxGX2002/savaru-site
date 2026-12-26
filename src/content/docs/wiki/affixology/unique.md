@@ -89,7 +89,7 @@ sidebar:
 | <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/noname_flurry.png" alt="" loading="lazy" /> | 連擊 | 向前連續揮出兩次斬擊。 | 1 |
 | <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/noname_cleave.png" alt="" loading="lazy" /> | 切割 | 旋身攻擊周圍敵人。 | 4 |
 | <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/noname_smash.png" alt="" loading="lazy" /> | 猛擊 | 重擊前方敵人並擊退，使其暫時無法使用護盾與物品。 | 2 |
-| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/noname_vaulting_slam.png" alt="" loading="lazy" /> | 第四式（譯名未確認） | 躍起後落地重擊，對範圍內的敵人造成近戰傷害並擊退。 | 3 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/noname_vaulting_slam.png" alt="" loading="lazy" /> | 躍空重擊 | 躍起後落地重擊，對範圍內的敵人造成近戰傷害並擊退。 | 3 |
 
 <details><summary>查看基礎數值與固定詞綴</summary>
 
