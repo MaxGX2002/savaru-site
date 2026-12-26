@@ -1773,5 +1773,14 @@
  "裝備以外的所有物品入庫。": "Everything except gear is stored.",
  "所有獎勵入庫。": "All rewards are stored.",
  "地城裡撿到的掉落物也依照同一設定存進儲物箱。玩家丟出的物品不算。": "Items picked up inside a dungeon follow the same setting. Items thrown by players do not count.",
- "已設定的自動販賣會先執行。儲物箱設有分流規則時，物品會依規則存放。": "Auto-sell still runs first. If the vault has routing rules, items are stored by those rules."
+ "已設定的自動販賣會先執行。儲物箱設有分流規則時，物品會依規則存放。": "Auto-sell still runs first. If the vault has routing rules, items are stored by those rules.",
+ "夜叉是血月下的流程型地城，每天開放，專屬地城券也能指定這張地圖。路線從西向東，依序通過三個區域，景觀有竹林、墓地、神社與夜橋。每個區域完成目標後，前方的鳥居才會打開。": "The Yaksha is a staged dungeon under a blood moon. It is open every day, and an exclusive dungeon ticket can also point to it. The path runs from west to east through three areas: bamboo groves, graveyards, shrines and night bridges. The torii ahead opens once the goal of each area is done.",
+ "通過第三道鳥居後，討伐首領「夜叉」。在魔王或煉獄難度，全隊受到傷害合計不超過 100 下並擊倒牠，有 0.05% 機率取得破魔符。被盾牌擋下的攻擊不計入。破魔符可在": "Past the third torii waits the boss, the Yaksha. Defeat it on Demon King or Inferno with no more than 100 hits taken by the whole party for a 0.05% chance at the Hama Talisman. Hits stopped by a shield do not count. At the ",
+ "夜叉": "Yaksha",
+ "技能點數道具只會由超級精英怪掉落，機率 2%。不能交易、販售或許願。": "Skill point items drop only from super elite monsters, with a 2% chance. They cannot be traded, sold or wished for.",
+ "多餘的技能點數可以在成長學技能頁兌換許願券，每 500 點換 1 張。會先使用身上的技能點數道具，不足的部分再扣未使用的點數。兌換後的點數不會因重製而返還。": "Spare skill points can be traded for Wish Tickets on the Growthology skill page, 500 points each. Skill point items you carry go first, then unspent points. Traded points do not come back with a reset.",
+ "通過後從 301 等繼續，最高 750 等。滿等後的溢出經驗最多保留 50,000。": "to progress from level 301 to 750. At maximum level, up to 50,000 excess XP is kept.",
+ "每次成功強化，武器增加 +1 攻擊力、法杖增加 1% 法術強度、護甲增加 +1 護甲值，並使所有既有負面詞綴減輕原始幅度的 5%，最多減輕 40%。": "Each successful level adds +1 Attack Damage to weapons, 1% spell power to staves or +1 Armor to armor, and reduces every existing curse by 5% of its original magnitude, up to 40% relief.",
+ "盞魂燈": "soul lanterns",
+ "破魔符是召喚破魔的主祭品。在夜叉副本（魔王或煉獄難度），全隊受到傷害合計不超過 100 下並擊倒夜叉時，有 0.05% 機率取得。": "The Hama Talisman is the main offering that summons Hama. The Yaksha (Demon King or Inferno) drops it with a 0.05% chance, as long as the whole party has taken no more than 100 hits."
 }
