@@ -173,7 +173,7 @@ const overview = classes.map((c,index)=>{
   if(c.convert.length) body+='## 屬性轉換\n\n'+table('來源 目標 比例 計算方式',c.convert.map(x=>[x.fromZh,x.toZh,pct(x.ratio),stack[x.operation]+(x.keep?'，保留來源':'')+(x.always?'，常駐':'')]))
   body+='## 職業裝備\n\n依裝備標籤（#）、模組（@）或物品識別碼判定，星號可匹配多個名稱。\n\n'+c.gear.map(id=>'- '+gearName(id,c.zh)+' '+'`'+id+'`').join('\n')+'\n\n'
   const notes = formulas.filter(line=>line.startsWith('- ')&&line.split(/[：「]/)[0].includes(c.zh))
-  if(notes.length) body+='## 特殊公式\n\n'+notes.join('\n').replace('「箭雨」','「劍雨」（公式稱「箭雨」）').replace('卡利多風暴','卡利多的暴風').replace('烏祖因的毀滅','烏爾祖因的毀滅')+'\n\n'
+  if(notes.length) body+='## 特殊公式\n\n'+notes.join('\n').replace('卡利多風暴','卡利多的暴風').replace('烏祖因的毀滅','烏爾祖因的毀滅')+'\n\n'
   body+='## 技能\n\n從[天賦](../../growth/)學習職業技能。跨職學習會成為散人，無法學習大招。展開「等級與數值」查看學習成本與冷卻。係數依技能設定分項列出，實際傷害還會受到天賦、爆擊與目標減傷影響。\n\n'
   for(const [tier,nodes] of Object.entries(Object.groupBy(c.nodes,x=>x.tier))) body+='### 階級 '+tier+'\n\n'+table('圖示 技能名 效果與數值',nodes.map(x=>skill(x,c.id)))
   page('classes/'+c.id,c.zh,index+1,body)

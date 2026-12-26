@@ -1395,7 +1395,7 @@
  "進入世界後": "After joining",
  "進度": "Progress",
  "遊俠": "Ranger",
- "遊俠「劍雨」（公式稱「箭雨」）：額外箭數 = 20 + 每 100 點遠程傷害多 1 支，最多 60 支。": "Rain of Arrows adds 20 arrows plus 1 per 100 ranged damage, up to 60 extra arrows.",
+ "遊俠「箭雨」：額外箭數 = 20 + 每 100 點遠程傷害多 1 支，最多 60 支。": "Rain of Arrows adds 20 arrows plus 1 per 100 ranged damage, up to 60 extra arrows.",
  "遊俠「靈魂狼群」：狼的數量 = 2 + 每 100 點遠程傷害多 1 隻，最多 10 隻。": "Spirit Wolf Pack summons 2 wolves plus 1 per 100 ranged damage, up to 10 wolves.",
  "遊俠專屬分類": "Ranger category",
  "遊俠屬於遠程職業，以箭矢標記敵人，也能召喚靈狼作戰。主要加成包括遠端傷害+2、箭矢速度+75%、實體互動距離+2。": "Ranger. Mark enemies with arrows and summon spirit wolves. Main bonuses include Ranged Damage+2, Arrow Velocity+75%, Entity Interaction Distance+2.",
@@ -1779,8 +1779,8 @@
  "夜叉": "Yaksha",
  "技能點數道具只會由超級精英怪掉落，機率 2%。不能交易、販售或許願。": "Skill point items drop only from super elite monsters, with a 2% chance. They cannot be traded, sold or wished for.",
  "多餘的技能點數可以在成長學技能頁兌換許願券，每 500 點換 1 張。會先使用身上的技能點數道具，不足的部分再扣未使用的點數。兌換後的點數不會因重製而返還。": "Spare skill points can be traded for Wish Tickets on the Growthology skill page, 500 points each. Skill point items you carry go first, then unspent points. Traded points do not come back with a reset.",
- "通過後從 301 等繼續，最高 750 等。滿等後的溢出經驗最多保留 50,000。": "to progress from level 301 to 750. At maximum level, up to 50,000 excess XP is kept.",
- "每次成功強化，武器增加 +1 攻擊力、法杖增加 1% 法術強度、護甲增加 +1 護甲值，並使所有既有負面詞綴減輕原始幅度的 5%，最多減輕 40%。": "Each successful level adds +1 Attack Damage to weapons, 1% spell power to staves or +1 Armor to armor, and reduces every existing curse by 5% of its original magnitude, up to 40% relief.",
+ "通過後從 301 等繼續，最高 750 等。滿等後每累積 50,000 溢出經驗，自動換成 50 金幣。": "to progress from level 301 to 750. At maximum level, every 50,000 excess XP automatically becomes 50 gold coins.",
+ "每次成功強化，武器增加 +0.25 攻擊力、法杖增加 1.5% 法術強度、護甲增加 +1 護甲值，並使所有既有負面詞綴減輕原始幅度的 5%，最多減輕 40%。": "Each successful level adds +0.25 Attack Damage to weapons, 1.5% spell power to staves or +1 Armor to armor, and reduces every existing curse by 5% of its original magnitude, up to 40% relief.",
  "盞魂燈": "soul lanterns",
  "破魔符是召喚破魔的主祭品。在夜叉副本（魔王或煉獄難度），全隊受到傷害合計不超過 100 下並擊倒夜叉時，有 0.05% 機率取得。": "The Hama Talisman is the main offering that summons Hama. The Yaksha (Demon King or Inferno) drops it with a 0.05% chance, as long as the whole party has taken no more than 100 hits."
 }

@@ -39,7 +39,7 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/archers_expansion/arctic_volley.png" alt="" loading="lazy" /> | 極寒齊射 | **主動**　射出8支極寒箭，造成冰霜遠程 ×0.15傷害並使目標凍結。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 10 秒<br>消耗條件 箭矢、疲勞 0.3<br>學派 冰霜遠程<br>凍結 5 秒<br>範圍 32</details> |
+| <img class="skill-icon" src="/savaru-site/skills/archers_expansion/arctic_volley.png" alt="" loading="lazy" /> | 極寒齊射 | **主動**　射出8支極寒箭，造成冰霜遠程 ×1.2傷害並使目標凍結。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 10 秒<br>消耗條件 箭矢、疲勞 0.3<br>學派 冰霜遠程<br>凍結 5 秒<br>範圍 32</details> |
 | <img class="skill-icon" src="/savaru-site/skills/archers_expansion/frozen_fusillade.png" alt="" loading="lazy" /> | 冰凍彈幕 | **主動**　在你周圍召喚一波冰彈，使附近敵人減速，並使你的隊友加速，持續3秒。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 7 秒<br>消耗條件 疲勞 0.3<br>學派 冰霜遠程<br>遲緩冰凍彈幕 3 秒<br>急迫冰凍彈幕 3 秒</details> |
 
 ### 階級 4

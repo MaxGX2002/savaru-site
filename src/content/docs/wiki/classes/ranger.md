@@ -27,7 +27,7 @@ sidebar:
 ## 特殊公式
 
 - 遊俠「靈魂狼群」：狼的數量 = 2 + 每 100 點遠程傷害多 1 隻，最多 10 隻。
-- 遊俠「劍雨」（公式稱「箭雨」）：額外箭數 = 20 + 每 100 點遠程傷害多 1 支，最多 60 支。
+- 遊俠「箭雨」：額外箭數 = 20 + 每 100 點遠程傷害多 1 支，最多 60 支。
 
 ## 技能
 
@@ -51,7 +51,7 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/archers/rain_of_arrows.png" alt="" loading="lazy" /> | 劍雨 | **主動**　在目標區域傾瀉劍雨，持續5秒，每支箭對1.5方塊範圍內造成物理遠程 ×0.92傷害。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 8 秒<br>學派 物理遠程<br>範圍 32</details> |
+| <img class="skill-icon" src="/savaru-site/skills/archers/rain_of_arrows.png" alt="" loading="lazy" /> | 箭雨 | **主動**　在目標區域傾瀉箭雨，持續5秒，每支箭對1.5方塊範圍內造成物理遠程 ×0.92傷害。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 8 秒<br>學派 物理遠程<br>範圍 32</details> |
 | <img class="skill-icon" src="/savaru-site/skills/archers/magic_arrow.png" alt="" loading="lazy" /> | 魔法箭 | **主動**　射出一支魔法箭，穿透路徑上的所有敵人，對每個目標造成物理遠程 ×1.8傷害。施法越久，造成的傷害更高，魔法箭飛行得更遠。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 8 秒<br>消耗條件 箭矢<br>學派 物理遠程<br>範圍 16</details> |
 
 ### 階級 5
