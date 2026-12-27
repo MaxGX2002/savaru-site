@@ -5,7 +5,7 @@ sidebar:
   order: 33
 ---
 
-列出此類裝備可抽取的詞綴。上限已計入裝備類別與弓的限制，實際數值依[潛力比例](../)抽取。法力上限詞綴先抽取再套用單條限制。權重越高，在同一批候選詞綴中越容易抽到。獨一無二裝備使用固定詞綴。
+列出此類裝備可抽取的詞綴。上限已計入裝備類別，實際數值依[潛力比例](../)抽取。法力上限詞綴先抽取再套用單條限制。權重越高，在同一批候選詞綴中越容易抽到。獨一無二裝備使用固定詞綴。
 
 <div class="affixes">
 <div class="affix" data-affix="armor_protection_flat"><strong>保護力提升（數值）</strong><p>增加護甲值</p><small>神話上限 5　·　權重 50</small><details><summary>各稀有度上限</summary>普通 1.75<br>罕見 2.75<br>稀有 3.75<br>史詩 4.5<br>傳說 5<br>神話 5<br>超乎想像 5<br>無與倫比 5<br>奇異 7.5</details></div>
@@ -99,6 +99,7 @@ sidebar:
 <div class="affix" data-affix="mana_regen_pct"><strong>法術充能</strong><p>提升百分比法力回復速度</p><small>神話上限 200%　·　權重 8</small><details><summary>各稀有度上限</summary>普通 70%<br>罕見 110%<br>稀有 150%<br>史詩 180%<br>傳說 200%<br>神話 200%<br>超乎想像 200%<br>無與倫比 200%<br>奇異 300%</details></div>
 <div class="affix" data-affix="vulnerability"><strong>易傷機率</strong><p>機率使敵人陷入易傷，期間受到所有來源的傷害提高</p><small>神話上限 15%　·　權重 24</small><details><summary>各稀有度上限</summary>普通 5.25%<br>罕見 8.25%<br>稀有 11.25%<br>史詩 13.5%<br>傳說 15%<br>神話 15%<br>超乎想像 15%<br>無與倫比 15%<br>奇異 22.5%</details></div>
 <div class="affix" data-affix="vulnerability_armor"><strong>護甲易傷機率</strong><p>對易傷中的敵人，有機率無視其護甲</p><small>神話上限 52.5%　·　權重 22</small><details><summary>各稀有度上限</summary>普通 18.375%<br>罕見 28.875%<br>稀有 39.375%<br>史詩 47.25%<br>傳說 52.5%<br>神話 52.5%<br>超乎想像 52.5%<br>無與倫比 52.5%<br>奇異 78.75%</details></div>
+<div class="affix" data-affix="vulnerability_spell_chance"><strong>法術易傷機率</strong><p>法術傷害有機率使敵人陷入易傷，與易傷機率分開判定</p><small>神話上限 37.5%　·　權重 22</small><details><summary>各稀有度上限</summary>普通 13.125%<br>罕見 20.625%<br>稀有 28.125%<br>史詩 33.75%<br>傳說 37.5%<br>神話 37.5%<br>超乎想像 37.5%<br>無與倫比 37.5%<br>奇異 56.25%</details></div>
 <div class="affix" data-affix="magic_blood"><strong>魔法血液</strong><p>頭盔專屬。生命低於 40% 時受擊觸發，每 0.5 秒以法力換取生命回復，持續 10 秒。冷卻 120 秒</p><small>神話上限 50　·　權重 18</small><details><summary>各稀有度上限</summary>普通 17.5<br>罕見 27.5<br>稀有 37.5<br>史詩 45<br>傳說 50<br>神話 50<br>超乎想像 50<br>無與倫比 50<br>奇異 75</details></div>
 <div class="affix" data-affix="magic_explosion"><strong>魔法爆炸</strong><p>胸甲專屬。生命低於 50% 時受擊觸發，消耗 75% 法力自爆，對 10 格內敵人造成真實傷害。冷卻 300 秒</p><small>神話上限 350%　·　權重 12</small><details><summary>各稀有度上限</summary>普通 122.5%<br>罕見 192.5%<br>稀有 262.5%<br>史詩 315%<br>傳說 350%<br>神話 350%<br>超乎想像 350%<br>無與倫比 350%<br>奇異 525%</details></div>
 <div class="affix" data-affix="magic_skates"><strong>魔法溜冰鞋</strong><p>鞋子專屬。獲得最大法力 0.5% 的移動速度加成</p><small>神話上限 0.5%　·　權重 16</small><details><summary>各稀有度上限</summary>普通 0.175%<br>罕見 0.275%<br>稀有 0.375%<br>史詩 0.45%<br>傳說 0.5%<br>神話 0.5%<br>超乎想像 0.5%<br>無與倫比 0.5%<br>奇異 0.75%</details></div>

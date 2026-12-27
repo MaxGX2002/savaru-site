@@ -5,7 +5,7 @@ sidebar:
   order: 34
 ---
 
-列出此類裝備可抽取的詞綴。上限已計入裝備類別與弓的限制，實際數值依[潛力比例](../)抽取。法力上限詞綴先抽取再套用單條限制。權重越高，在同一批候選詞綴中越容易抽到。獨一無二裝備使用固定詞綴。
+列出此類裝備可抽取的詞綴。上限已計入裝備類別，實際數值依[潛力比例](../)抽取。法力上限詞綴先抽取再套用單條限制。權重越高，在同一批候選詞綴中越容易抽到。獨一無二裝備使用固定詞綴。
 
 <div class="affixes">
 <div class="affix" data-affix="mana_flat"><strong>法力提升</strong><p>增加固定法力上限，每條詞綴最高 +50</p><small>神話上限 50　·　權重 14</small><details><summary>各稀有度上限</summary>普通 17.5<br>罕見 27.5<br>稀有 37.5<br>史詩 45<br>傳說 50<br>神話 50<br>超乎想像 50<br>無與倫比 50<br>奇異 50</details></div>
@@ -18,6 +18,7 @@ sidebar:
 <div class="affix" data-affix="mana_regen_pct"><strong>法術充能</strong><p>提升百分比法力回復速度</p><small>神話上限 200%　·　權重 8</small><details><summary>各稀有度上限</summary>普通 70%<br>罕見 110%<br>稀有 150%<br>史詩 180%<br>傳說 200%<br>神話 200%<br>超乎想像 200%<br>無與倫比 200%<br>奇異 300%</details></div>
 <div class="affix" data-affix="vulnerability"><strong>易傷機率</strong><p>機率使敵人陷入易傷，期間受到所有來源的傷害提高</p><small>神話上限 5%　·　權重 24</small><details><summary>各稀有度上限</summary>普通 1.75%<br>罕見 2.75%<br>稀有 3.75%<br>史詩 4.5%<br>傳說 5%<br>神話 5%<br>超乎想像 5%<br>無與倫比 5%<br>奇異 7.5%</details></div>
 <div class="affix" data-affix="vulnerability_armor"><strong>護甲易傷機率</strong><p>對易傷中的敵人，有機率無視其護甲</p><small>神話上限 17.5%　·　權重 22</small><details><summary>各稀有度上限</summary>普通 6.125%<br>罕見 9.625%<br>稀有 13.125%<br>史詩 15.75%<br>傳說 17.5%<br>神話 17.5%<br>超乎想像 17.5%<br>無與倫比 17.5%<br>奇異 26.25%</details></div>
+<div class="affix" data-affix="vulnerability_spell_chance"><strong>法術易傷機率</strong><p>法術傷害有機率使敵人陷入易傷，與易傷機率分開判定</p><small>神話上限 12.5%　·　權重 22</small><details><summary>各稀有度上限</summary>普通 4.375%<br>罕見 6.875%<br>稀有 9.375%<br>史詩 11.25%<br>傳說 12.5%<br>神話 12.5%<br>超乎想像 12.5%<br>無與倫比 12.5%<br>奇異 18.75%</details></div>
 <div class="affix" data-affix="accessory_protection_flat"><strong>保護力提升（數值）</strong><p>裝備後按固定點數提高保護力。</p><small>神話上限 2.5　·　權重 35</small><details><summary>各稀有度上限</summary>普通 0.875<br>罕見 1.375<br>稀有 1.875<br>史詩 2.25<br>傳說 2.5<br>神話 2.5<br>超乎想像 2.5<br>無與倫比 2.5<br>奇異 3.75</details></div>
 <div class="affix" data-affix="accessory_protection_pct"><strong>保護力提升（%）</strong><p>裝備後按比例提高保護力。</p><small>神話上限 12.5%　·　權重 32</small><details><summary>各稀有度上限</summary>普通 4.375%<br>罕見 6.875%<br>稀有 9.375%<br>史詩 11.25%<br>傳說 12.5%<br>神話 12.5%<br>超乎想像 12.5%<br>無與倫比 12.5%<br>奇異 18.75%</details></div>
 <div class="affix" data-affix="accessory_toughness_flat"><strong>抗性提升（數值）</strong><p>裝備後按固定點數提高抗性。</p><small>神話上限 5　·　權重 32</small><details><summary>各稀有度上限</summary>普通 1.75<br>罕見 2.75<br>稀有 3.75<br>史詩 4.5<br>傳說 5<br>神話 5<br>超乎想像 5<br>無與倫比 5<br>奇異 7.5</details></div>

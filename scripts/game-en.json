@@ -811,6 +811,10 @@
   "wither": [
    "Wither Target",
    "Hits have a chance to inflict Wither, causing health loss over time."
+  ],
+  "vulnerability_spell_chance": [
+   "Spell Vulnerability Chance",
+   "Spell damage has a chance to make the target vulnerable, rolled separately from Vulnerability Chance"
   ]
  },
  "skills": {
@@ -1902,6 +1906,26 @@
   "savaru_affixes:blue_rose_flurry": [
    "Rose Flurry",
    "Channel a chain of slashes while pressing forward; each hit adds frost damage."
+  ],
+  "savaru_affixes:cold_thunder_lance": [
+   "Cold Thunder Lance",
+   "Throw a lance of ice that pierces enemies for frost and lightning damage."
+  ],
+  "savaru_affixes:cold_thunder_bloom": [
+   "Frost Bloom",
+   "Frost damage and slowness around you."
+  ],
+  "savaru_affixes:cold_thunder_prison": [
+   "Lightning Prison",
+   "Lightning that jumps between enemies up to 8 times and slows them."
+  ],
+  "savaru_affixes:cold_thunder_storm": [
+   "Crystal Storm",
+   "12 ice crystals fall on the target area for frost and lightning damage."
+  ],
+  "savaru_affixes:cold_thunder_judgement": [
+   "Funeral Thunder",
+   "Lightning and frost damage to enemies within 8 blocks, who can hardly move."
   ]
  }
 }

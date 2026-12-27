@@ -1,14 +1,14 @@
 ---
 title: 獨一無二裝備
-description: "Savaru IV 獨一無二裝備。比較嗜魂者、無名、白龍骨爪鐮刀、黑金鋼石大劍、羅亞歐金斯的天空劍、夜空之劍、藍薔薇之劍與破魔的主祭品、專屬四式及固定詞綴。"
+description: "Savaru IV 獨一無二裝備。比較嗜魂者、無名、白龍骨爪鐮刀、黑金鋼石大劍、羅亞歐金斯的天空劍、夜空之劍、藍薔薇之劍、破魔與冷雷送葬的主祭品、專屬四式及固定詞綴。"
 sidebar:
   order: 9
 ---
 
-八把武器各有一個被動與一個主動技能，七把近戰武器另有技能列上的四式。招式表列出施放效果與冷卻秒數。展開下方數值可查看武器設定，攻擊參數尚未計入材質與角色加成。
+九把武器各有一個被動與一個主動技能，七把近戰武器另有技能列上的四式，冷雷送葬則有五個專屬法術。招式表列出施放效果與冷卻秒數。展開下方數值可查看武器設定，攻擊參數尚未計入材質與角色加成。
 
 - **取得**　將主祭品放入[獻祭壇](../sacrifice/)中央，再放入肉類、寶石與材料。每個世界每種武器只能有一把。重複拾取的副本會消失，原件自然消失或掉入虛空後可重新獻祭。
-- **強化與轉移**　可強化，內建詞綴與數值固定。轉入的詞綴數值乘以 10。
+- **強化與轉移**　潛力固定為 SS，可強化至 +50，內建詞綴與數值固定。轉入的詞綴數值乘以 10。
 - **寶石**　八個插槽只接受褪色的寶石，鑲嵌後按污染品質的五倍效果計算。
 
 ## <img class="item-icon" src="/savaru-site/items/soul_eater.png" alt="" loading="lazy" />嗜魂者
@@ -386,5 +386,54 @@ sidebar:
 - 追擊 450%
 - 易傷機率 35%
 - 易傷傷害 560%
+
+</details>
+
+## <img class="item-icon" src="/savaru-site/items/cold_thunder_staff.png" alt="" loading="lazy" />冷雷送葬
+
+**主祭品**　<img class="item-icon" src="/savaru-site/items/thundersnow_bloom.png" alt="" loading="lazy" />雷雪之花
+
+**被動 — 王法**　圖示：無
+
+手持時把數值轉化為法術強度：每 1 攻擊傷害 +0.01%、每 1% 弱點傷害 +0.5%、每 1% 物理爆擊傷害 +1%、每 1 幸運值 +5%。原本的數值不會減少。
+
+**王法 — 護盾**
+
+命中目標後獲得（50% 造成傷害 + 30% 法術強度）的護盾。第一次命中的 10 秒後護盾爆裂，對半徑 30 格內的敵人造成 100% 緩速（3 秒）與 130% 護盾數值的真實雷擊傷害。
+
+護盾被打掉的部分不會參與爆裂。雷擊後冷卻 23 秒。
+
+**主動 — 冰雷**　圖示：無
+
+使用鍵：30 秒內法術命中會輪流留下藍色與黃色標記，標記目標受到你的傷害分別轉為冰霜與雷電。
+
+標記腳下有半徑 10 格的圓圈；藍圈碰到黃圈時兩者互相吸引並彈飛，1 秒後爆炸，造成（120% 法術強度 × 5% 已損失生命值 × 210% 冰霜或雷電法術強度）的真實傷害。
+
+**冰雷 — 餘波**
+
+30 秒結束後，自身全法術強度 +300%、最大生命 -99%，持續 20 秒。
+
+冷卻 120 秒（從啟動時計算）。
+
+**專屬法術**
+
+| 圖示 | 招式 | 效果 | 冷卻（秒） |
+| --- | --- | --- | --- |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/cold_thunder_lance.png" alt="" loading="lazy" /> | 冷雷槍 | 投出貫穿敵人的冰槍，造成冰霜與雷電傷害。 | 9 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/cold_thunder_bloom.png" alt="" loading="lazy" /> | 霜華綻放 | 以自身為中心造成冰霜傷害並緩速。 | 24 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/cold_thunder_prison.png" alt="" loading="lazy" /> | 連鎖雷獄 | 放出雷電，在敵人之間最多跳躍 8 次並緩速。 | 3 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/cold_thunder_storm.png" alt="" loading="lazy" /> | 冰晶雷暴 | 在目標上空降下 12 枚冰晶，造成冰霜與雷電傷害。 | 7 |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_affixes/cold_thunder_judgement.png" alt="" loading="lazy" /> | 送葬天雷 | 對 8 格內的敵人造成雷電與冰霜傷害，使其幾乎無法移動。 | 16 |
+
+<details><summary>查看基礎數值與固定詞綴</summary>
+
+攻擊參數 1　·　攻速 0.3　·　攻擊距離 7.85 格　·　雷電與冰霜法術強度各 +30
+
+- 法術傷害追加 70%
+- 法術爆擊傷害 1275%
+- 魔法吸血 30%
+- 爆裂 350
+- 連鎖閃電機率 100%
+- 連鎖閃電次數 15
 
 </details>

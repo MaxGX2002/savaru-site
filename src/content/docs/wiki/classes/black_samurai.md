@@ -21,6 +21,7 @@ sidebar:
 依裝備標籤（#）、模組（@）或物品識別碼判定，星號可匹配多個名稱。
 
 - 太刀 `#samurai_rpg:katanas`
+- 黑武士專屬分類 `#samurai_rpg:loot_affiliation/samurai`
 - 精金大太刀 `simplymore:adamantite_great_katana`
 - 激水大太刀 `simplymore:aquarium_great_katana`
 - 聚爆石大太刀 `simplymore:banglum_great_katana`
