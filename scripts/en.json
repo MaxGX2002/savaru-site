@@ -1805,7 +1805,7 @@
  "霜林": "Frost Forest",
  "擊倒現身的伏兵。": "Defeat the ambush.",
  "冰墓": "Ice Graveyard",
- "守住法陣，直到計時結束。": "Hold the circle until the timer runs out.",
+ "打開 3 座冰墓，擊倒所有甦醒的亡者。靠近冰墓就會打開，可以一次全部打開。": "Open the 3 ice tombs and defeat all that rise from them. A tomb opens when you come near, and you can open all of them at once.",
  "雷殿": "Storm Hall",
  "擊倒雷殿守衛。": "Defeat the Guardian of the Storm Hall.",
  "通過最後一道冰門後，討伐首領「送葬祭司」。在魔王或煉獄難度擊敗牠，有 0.05% 機率取得雷雪之花，可在": "Past the last ice gate waits the boss, the Funeral Priest. On Demon King or Inferno it drops the Thundersnow Bloom with a 0.05% chance. At the ",
@@ -1831,5 +1831,10 @@
  "專屬法術": "Its own spells",
  "攻擊參數 1　·　攻速 0.3　·　攻擊距離 7.85 格　·　雷電與冰霜法術強度各 +30": "Attack 1　·　Attack speed 0.3　·　Reach 7.85 blocks　·　+30 lightning and +30 frost spell power",
  "冷雷送葬：雷雪之花": "Cold Thunder, the Funeral: Thundersnow Bloom",
- "雷雪之花是召喚冷雷送葬的主祭品。在雷雪副本（魔王或煉獄難度）擊倒首領時，有 0.05% 機率取得。": "The Thundersnow Bloom is the main offering that summons Cold Thunder, the Funeral. The boss of Thundersnow (Demon King or Inferno) drops it with a 0.05% chance."
+ "雷雪之花是召喚冷雷送葬的主祭品。在雷雪副本（魔王或煉獄難度）擊倒首領時，有 0.05% 機率取得。": "The Thundersnow Bloom is the main offering that summons Cold Thunder, the Funeral. The boss of Thundersnow (Demon King or Inferno) drops it with a 0.05% chance.",
+ "新手教學": "Beginner tutorial",
+ "第一次進入世界會先帶你認識按鍵，再到出生營地找新人嚮導。之後的教學會一個接一個出現在任務追蹤，實際做到才算完成；教學用的材料和練習用鐵劍會送給你，可以在出生營地的鐵砧和灌注台練習強化、解構、鑲嵌、灌注等步驟。": "The first time you enter the world you are shown the controls, then sent to the guide in the spawn camp. After that the lessons appear one by one in the quest tracker, and each counts only once you have actually done it. You are given the materials and a practice iron sword, so you can practice enhancing, deconstructing, socketing, infusing and more at the anvil and Infusion Station in the spawn camp.",
+ "鎖定裝備": "Locking gear",
+ "不想賣掉的裝備可以鎖定：在背包把滑鼠移到裝備上按": "You can lock gear you do not want to sell: in your inventory, move the mouse over it and press",
+ "（逗號鍵），說明欄出現 🔒 就是鎖定了。快速賣出、一鍵賣出和自動販賣都不會賣掉鎖定的物品，再按一次就能解鎖。": "(comma). It is locked when 🔒 appears in the tooltip. Quick sell, sell all and auto sell never sell a locked item. Press the key again to unlock it."
 }
