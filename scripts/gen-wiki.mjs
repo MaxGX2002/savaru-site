@@ -380,7 +380,7 @@ for(const [idx,[id,label]] of Object.entries(categories).entries()){
       id==='accessory' && a.id==='spell_cooldown_pct' ? 0.5 : 1
     const cap = a.max*scale
     const fixed = r.fixedOnNormalRarities.includes(a.id)
-    const display = v => num(Math.min(v,a.id==='mana_flat'?50:a.id==='mana_pct'?30:Infinity))+(a.id==='draw_speed'?' 秒':a.percent?'%':'')
+    const display = v => num(Math.min(v,a.id==='mana_flat'?50:a.id==='mana_pct'?30:a.id==='draw_speed'?1:Infinity))+(a.id==='draw_speed'?' 秒':a.percent?'%':'')
     const bands = rarities.filter(([k])=>k!=='唯一'&&(!a.mythicOnly||['神話','超越','無與倫比','奇異'].includes(k))).map(([k,v])=>
       rarityName(k)+' '+display(cap*(fixed&&k!=='奇異'?1:v)))
     const title = a.zh.replace(/（(?:提升攻速|2秒|傷害轉為|半血|HP≥|每條附魔).*$/,'')

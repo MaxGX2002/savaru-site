@@ -12,7 +12,7 @@ sidebar:
 <div class="affix" data-affix="crit_damage"><strong>弱點傷害</strong><p>命中弱點時提高傷害。</p><small>神話上限 25%　·　權重 80</small><details><summary>各稀有度上限</summary>普通 8.75%<br>罕見 13.75%<br>稀有 18.75%<br>史詩 22.5%<br>傳說 25%<br>神話 25%<br>超乎想像 25%<br>無與倫比 25%<br>奇異 37.5%</details></div>
 <div class="affix" data-affix="magic_arrow"><strong>魔箭</strong><p>箭矢轉為魔法傷害</p><small>固定效果　·　權重 18</small></div>
 <div class="affix" data-affix="piercing_path"><strong>穿雲</strong><p>穿透目標，後續傷害衰減</p><small>神話上限 30%　·　權重 14</small><details><summary>各稀有度上限</summary>普通 10.5%<br>罕見 16.5%<br>稀有 22.5%<br>史詩 27%<br>傳說 30%<br>神話 30%<br>超乎想像 30%<br>無與倫比 30%<br>奇異 45%</details></div>
-<div class="affix" data-affix="draw_speed"><strong>蓄力加速</strong><p>縮短蓄力時間</p><small>神話上限 2 秒　·　權重 16</small><details><summary>各稀有度上限</summary>普通 0.7 秒<br>罕見 1.1 秒<br>稀有 1.5 秒<br>史詩 1.8 秒<br>傳說 2 秒<br>神話 2 秒<br>超乎想像 2 秒<br>無與倫比 2 秒<br>奇異 3 秒</details></div>
+<div class="affix" data-affix="draw_speed"><strong>蓄力加速</strong><p>縮短蓄力時間</p><small>神話上限 1 秒　·　權重 16</small><details><summary>各稀有度上限</summary>普通 0.35 秒<br>罕見 0.55 秒<br>稀有 0.75 秒<br>史詩 0.9 秒<br>傳說 1 秒<br>神話 1 秒<br>超乎想像 1 秒<br>無與倫比 1 秒<br>奇異 1 秒</details></div>
 <div class="affix" data-affix="lifeshot"><strong>回復</strong><p>命中回復生命</p><small>神話上限 5%　·　權重 16</small><details><summary>各稀有度上限</summary>普通 1.75%<br>罕見 2.75%<br>稀有 3.75%<br>史詩 4.5%<br>傳說 5%<br>神話 5%<br>超乎想像 5%<br>無與倫比 5%<br>奇異 7.5%</details></div>
 <div class="affix" data-affix="hunter_mark"><strong>獵人感知</strong><p>命中標記並大幅增傷</p><small>固定效果　·　權重 12</small></div>
 <div class="affix" data-affix="luminous_arrow"><strong>光箭</strong><p>飛行路徑照亮</p><small>固定效果　·　權重 10</small></div>
