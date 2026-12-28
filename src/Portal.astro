@@ -68,6 +68,7 @@ const {base, feedUrl, statusUrl, giscus} = cfg
   </script>
 </> : <p>論壇即將開放</p>)}
 {cfg.discordUrl && <a href={cfg.discordUrl}>加入 Discord</a>}
+<span aria-hidden="true"> · </span><a href={cfg.qqUrl}>Savaru IV 官方交流群 · QQ 1141520818</a>
 {page!=='forum' && page!=='download' && <script define:vars={{feedUrl,statusUrl,home}}>
   const lang = document.documentElement?.lang
   const en = lang==='en'

@@ -7,6 +7,7 @@ const site = {
   statusUrl: 'https://api.mcsrvstat.us/3/',
   curseforgeUrl: 'https://www.curseforge.com/projects/1502016',
   discordUrl: 'https://discord.gg/frQnpEaeuv',
+  qqUrl: 'https://qm.qq.com/q/PLnI97jr4y',
   commentsUrl: 'https://giscus.app/client.js',
   giscus: { repo: 'MaxGX2002/savaru-site', repoId: 'R_kgDOWadN3g', category: 'General', categoryId: 'DIC_kwDOWadN3s4DN6Mr' },
   boards: [
