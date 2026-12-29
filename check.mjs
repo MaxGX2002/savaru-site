@@ -63,7 +63,7 @@ for (const page of english) {
   }
 }
 assert.deepEqual(skillIds,new Set(Object.keys(game.skills)))
-assert.equal(affixIds.size,198)
+assert.equal(affixIds.size,196)
 assert.ok(html('en/wiki/affixology/unique/').includes('the translation key is shown'))
 for (const {id,en} of roster) assert.ok(html('en/wiki/classes/'+id+'/').includes('>'+en+'</h1>'),id)
 assert.ok(html('en/wiki/classes/black_samurai/').includes('Adamantite Katana'))
@@ -83,7 +83,7 @@ for (const [key, name] of Object.entries(special.inscriptions))
   if (key.startsWith('inscription.')) assert.ok(inscriptions.includes('<td>'+name+'</td>'), name)
 assert.match(html('wiki/world/trial/'), /<h1[^>]*>境界突破<\/h1>/)
 const active = new Set()
-for (const [category,count] of Object.entries({weapon:47,ranged:24,staff:46,armor:94,accessory:28,shield:13})) {
+for (const [category,count] of Object.entries({weapon:47,ranged:25,staff:45,armor:95,accessory:29,shield:13})) {
   const cards = [...html('wiki/affixology/'+category+'/').matchAll(/data-affix="([^"]+)"/g)].map(m=>m[1])
   assert.equal(new Set(cards).size,count,category)
   for (const id of cards) active.add(id)
@@ -130,14 +130,14 @@ for (const line of ['攻擊參數 95　·　攻速 0.7　·　攻擊距離加成
 assert.doesNotMatch(scythe,/凋零|吞噬|易傷攻擊加成 700%/)
 const items = [...globSync('dist/wiki/affixology/**/*.html')].map(read).join('\n')
 for (const file of globSync('public/items/*')) assert.ok(items.includes('items/'+file.split(/[\\/]/).pop()),file)
-assert.equal(unique.match(/class="skill-icon"/g)?.length,28)
-assert.equal(unique.match(/圖示：無/g)?.length,16)
+assert.equal(unique.match(/class="skill-icon"/g)?.length,33)
+assert.equal(unique.match(/圖示：無/g)?.length,18)
 const basic = html('wiki/affixology/gems/').split('特殊寶石與飾品效果</h2>')[0]
 for (const slot of ['近戰武器','遠程武器','法杖','頭盔','胸甲','護腿','靴子','盾牌','飾品'])
   assert.equal(basic.split('<td>'+slot+'</td>').length-1,6,slot)
-assert.ok(basic.includes('法術爆擊 +17.5%'))
+assert.ok(basic.includes('法術爆擊 +2.5%'))
 assert.doesNotMatch(unique,/獨一無二詞綴|鑑定券|未鑑定|已鑑定|配方見下一頁|⨝/)
-assert.deepEqual([...unique.matchAll(/<tbody>(.*?)<\/tbody>/gs)].map(m=>m[1].split('<tr>').length-1),[4,4,4,4,4,4,4])
+assert.deepEqual([...unique.matchAll(/<tbody>(.*?)<\/tbody>/gs)].map(m=>m[1].split('<tr>').length-1),[4,4,4,4,4,4,4,5])
 for (const asset of ['ruins.jpg','dusk.webp','trail.webp','showcase.mp4','preview.jpg'])
   assert.ok(existsSync('dist/brand/'+asset),asset)
 assert.match(html('showcase/'), /<video [^>]*preload="none"[^>]*showcase\.mp4/)

@@ -56,7 +56,7 @@ sidebar:
 
 ### <img class="item-icon" src="/savaru-site/items/supreme_enhancement_stone.png" alt="" loading="lazy" />超越的強化石
 
-超越的強化石也能參與添翼，適合投入高價值複製品。若只是一般強化，它則提供 100% 成功率。
+超越的強化石也能參與添翼，適合投入高價值複製品。若只是一般強化，它會把當前強化等級的成功率再加 60 個百分點，最高 100%。
 
 ### 添翼效果方向
 

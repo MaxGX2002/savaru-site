@@ -14,14 +14,14 @@ sidebar:
 | 裝備部位 | 鑲嵌效果 |
 | --- | --- |
 | 近戰武器 | 基礎傷害 +0.5 |
-| 遠程武器 | 擊中額外傷害 +2 |
-| 法杖 | 全法術強度 +10% |
+| 遠程武器 | 擊中額外傷害 +2% 遠程傷害 |
+| 法杖 | 全法術強度 +5% |
 | 頭盔 | 減少受到傷害 +4% |
 | 胸甲 | 盔甲強度 +2 |
 | 護腿 | 抗性提升 +3% |
 | 靴子 | 攻擊速度 +4% |
-| 盾牌 | CS 爆擊傷害 +1% |
-| 飾品 | CS 爆擊傷害 +1% |
+| 盾牌 | 物理爆擊傷害 +1% |
+| 飾品 | 物理爆擊傷害 +1% |
 
 ### <img class="item-icon" src="/savaru-site/items/welt_wrath.png" alt="" loading="lazy" />韋爾特之怒寶石
 
@@ -29,7 +29,7 @@ sidebar:
 | --- | --- |
 | 近戰武器 | 弱點傷害 +5% |
 | 遠程武器 | 對殭屍傷害 +15% |
-| 法杖 | 法術爆擊 +17.5% |
+| 法杖 | 法術爆擊 +2.5% |
 | 頭盔 | 弱點命中率 +1% |
 | 胸甲 | 抗擊退 +8% |
 | 護腿 | 閃避率 +4% |
@@ -74,7 +74,7 @@ sidebar:
 | 法杖 | 奧秘、治療、靈魂法術傷害 +10% |
 | 頭盔 | 附魔效果 +8% |
 | 胸甲 | 生命值 +4 |
-| 護腿 | CS 爆擊率 +1.5% |
+| 護腿 | 物理爆擊率 +1.5% |
 | 靴子 | 詞綴效果 +2.5% |
 | 盾牌 | 護甲 +1 |
 | 飾品 | 護甲 +1 |
@@ -85,7 +85,7 @@ sidebar:
 | --- | --- |
 | 近戰武器 | 抗性穿透 +8% |
 | 遠程武器 | 對節肢傷害 +15% |
-| 法杖 | 法術冷卻縮減 +10% |
+| 法杖 | 法術冷卻縮減 +2.5% |
 | 頭盔 | 經驗值 +25% |
 | 胸甲 | 額外戰利品機率 +5% |
 | 護腿 | 額外生命值 +2.5 |
@@ -99,19 +99,19 @@ sidebar:
 
 | 寶石 | 部位 | 效果 |
 | --- | --- | --- |
-| <img class="item-icon" src="/savaru-site/items/barbadis_crystal.png" alt="" loading="lazy" />巴巴迪斯結晶 | 飾品 | CS 爆擊率低於 20% 時大幅提高爆傷 |
+| <img class="item-icon" src="/savaru-site/items/barbadis_crystal.png" alt="" loading="lazy" />巴巴迪斯結晶 | 飾品 | 物理爆擊率低於 20% 時大幅提高爆傷 |
 | <img class="item-icon" src="/savaru-site/items/barbadis_crystal.png" alt="" loading="lazy" />巴巴迪斯結晶 | 盔甲 | 兩秒內再受擊反彈 100%，否則回復前次受傷 50% |
 | <img class="item-icon" src="/savaru-site/items/barbadis_crystal.png" alt="" loading="lazy" />巴巴迪斯結晶 | 近戰武器 | 若基礎攻擊力 ≥ 10，大幅提升弱點傷害 |
 | <img class="item-icon" src="/savaru-site/items/barbadis_crystal.png" alt="" loading="lazy" />巴巴迪斯結晶 | 遠程 | 遠距離命中時大幅提升所受傷害 |
 | <img class="item-icon" src="/savaru-site/items/barbadis_crystal.png" alt="" loading="lazy" />巴巴迪斯結晶 | 法杖 | 釋放技能有25%機率回復最大生命10%，觸發後下次技能命中附帶50%爆炸傷害 |
 | <img class="item-icon" src="/savaru-site/items/elven_soulstone.png" alt="" loading="lazy" />艾爾文魂石 | 盔甲 | 血量低於 25% 時觸發高風險回血與反撲 |
 | <img class="item-icon" src="/savaru-site/items/elven_soulstone.png" alt="" loading="lazy" />艾爾文魂石 | 武器 | 每擊殺 5 個目標，下一擊展開黑環詛咒領域 |
-| <img class="item-icon" src="/savaru-site/items/eternity.png" alt="" loading="lazy" />永恆 | 通用 | 耐久不耗損、詞綴 +50%、基礎數值 +100%，但最大生命 -50%（最後結算，每顆疊乘） |
+| <img class="item-icon" src="/savaru-site/items/eternity.png" alt="" loading="lazy" />永恆 | 通用 | 耐久不耗損、詞綴效果 +20%、基礎數值 +50%，但最大生命 -70%（穿戴多顆時只生效一顆） |
 | <img class="item-icon" src="/savaru-site/items/meri_blade_shard.png" alt="" loading="lazy" />梅里斷刃碎片 | 飾品 | 每 120 秒獲得一次不死圖騰效果 |
-| <img class="item-icon" src="/savaru-site/items/meri_blade_shard.png" alt="" loading="lazy" />梅里斷刃碎片 | 盔甲 | 護甲值 ≥ 7 時，CS 爆擊率 +10% |
+| <img class="item-icon" src="/savaru-site/items/meri_blade_shard.png" alt="" loading="lazy" />梅里斷刃碎片 | 盔甲 | 護甲值 ≥ 7 時，物理爆擊率 +10% |
 | <img class="item-icon" src="/savaru-site/items/meri_blade_shard.png" alt="" loading="lazy" />梅里斷刃碎片 | 近戰武器 | 附魔數超過 3 時，基礎傷害大幅提升 |
 | <img class="item-icon" src="/savaru-site/items/meri_blade_shard.png" alt="" loading="lazy" />梅里斷刃碎片 | 遠程 | 連續命中同目標時遞增傷害並附帶魔法傷害 |
-| <img class="item-icon" src="/savaru-site/items/meri_blade_shard.png" alt="" loading="lazy" />梅里斷刃碎片 | 法杖 | 技能命中獲得加速II與+4額外生命值，技能附帶一定比例的當前生命值傷害 |
+| <img class="item-icon" src="/savaru-site/items/meri_blade_shard.png" alt="" loading="lazy" />梅里斷刃碎片 | 法杖 | 技能命中獲得加速II與+4額外生命值，技能附帶2%當前生命值傷害 |
 
 ## 寶石來源
 
@@ -260,6 +260,6 @@ sidebar:
 
 巴巴迪斯結晶：25% 機率回復最大生命 10%，觸發後下次技能附帶 50% 爆炸傷害
 
-梅里斷刃碎片：命中獲得加速 II + 4 額外生命值，技能附帶 10% 當前生命值傷害
+梅里斷刃碎片：命中獲得加速 II + 4 額外生命值，技能附帶 2% 當前生命值傷害
 
 艾爾文魂石：每擊殺 5 個目標，下次技能展開黑環詛咒領域

@@ -574,7 +574,7 @@
   ],
   "reserve": [
    "Reserve",
-   "Chance for a skill to not consume an arrow"
+   "Chance for a skill to spend no mana"
   ],
   "ricochet": [
    "Ricochet",
@@ -1245,8 +1245,8 @@
   ],
   "extraspellattributes:sneak_attack": [
    "Sneak Attack",
-   "Strike an enemy with a precise melee attack for 1.5x damage. If you are under the effect of a concealment effect (Invisibility, Vanish..), consume the concealment to guarantee a critical strike. If the attack also critically strikes naturally, it ignores armor.",
-   "Damage (Physical Melee) ×1.5"
+   "Strike an enemy with a precise melee attack for 4.6x damage. If you are under the effect of a concealment effect (Invisibility, Vanish..), consume the concealment to guarantee a critical strike. If the attack also critically strikes naturally, it ignores armor.",
+   "Damage (Physical Melee) ×4.6"
   ],
   "forcemaster_rpg:asal": [
    "Asalraalaikum",
@@ -1292,7 +1292,7 @@
   "lne_rogues:dancing_dagger": [
    "Dancing Dagger",
    "Throw a dagger that ricochets between enemies, dealing damage and applying grievous wounds for 5 seconds.",
-   "Damage (Physical Melee) ×1.2"
+   "Damage (Physical Melee) ×3.7"
   ],
   "lne_rogues:second_wind": [
    "Second Wind",
@@ -1416,7 +1416,7 @@
   ],
   "rogues:mutilate": [
    "Mutilate",
-   "Tear into everything in front of you with both weapons. Strikes with the damage of both held weapons."
+   "Tear into everything in front of you with both weapons for 13.5x weapon damage. Strikes with the damage of both held weapons."
   ],
   "rogues:shadow_step": [
    "Shadowstep",
@@ -1433,7 +1433,7 @@
   ],
   "rogues:slice_and_dice": [
    "Slice & Dice",
-   "Enter a trance that grants power on each attack, up to 9 stacks."
+   "Enter a trance that grants 15% extra damage on each attack, up to 9 stacks."
   ],
   "rogues:throw": [
    "Shattering Throw",

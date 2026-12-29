@@ -55,6 +55,7 @@ function skill(node, cls) {
   const costs = []
   if (material) costs.push(item(material.id) + (material.consume===false?'（不消耗）':material.amount!=null?' ×'+material.amount:''))
   if (cost.exhaust!=null) costs.push('疲勞 '+cost.exhaust)
+  if (cost.mana!=null) costs.push('魔力 '+cost.mana)
   const coefficients = [], effects = [], statuses = []
   const perks = deliver?.projectile?.projectile?.perks
   const values = {stash_duration:deliver?.stash_effect?.duration,impact_range:s.area_impact?.radius,ricochet:perks?.ricochet ?? arrow?.ricochet,pierce:perks?.pierce ?? arrow?.pierce,trigger_chance_1:(s.passive ?? deliver?.stash_effect)?.triggers?.[0]?.chance!=null?pct((s.passive ?? deliver.stash_effect).triggers[0].chance):null}
@@ -285,18 +286,18 @@ const inscriptionList = Object.entries(inscriptionGroups).map(([group,ids])=>
       .sort(([a],[b])=>a.localeCompare(b,'en',{numeric:true})).map(([,v])=>v.replace(/^[->]\s*/, '')).join('\n')
   ]))).join('')
 const gemEntries = Object.entries(gems).filter(([k])=>k.startsWith('tooltip.savaru_affixes.gem.'))
-  .map(([k,v])=>[k.split('.').slice(3),v.replaceAll('%s%%','一定比例的').replace(' +%s','')])
+  .map(([k,v])=>[k.split('.').slice(3),v.replaceAll('%s%%','2%').replace(' +%s','')])
 const categories = {weapon:'武器',ranged:'遠程',staff:'法杖',armor:'盔甲',accessory:'飾品',shield:'盾牌'}
 const specialItems = {barbadis:'barbadis_crystal',meri:'meri_blade_shard',elven:'elven_soulstone',eternity:'eternity'}
 // GemEffects.describe，依 GemSlotType 排列。數值為精雕細琢的寶石，未套用共鳴與束縛。
 const gemSlots = ['近戰武器','遠程武器','法杖','頭盔','胸甲','護腿','靴子','盾牌','飾品']
 const basicGems = {
-  hex_radiance: ["base_damage:0.5","on_hit_damage:2","all_spell_power:10%","damage_taken_reduction:4%","armor_power:2","resistance_up:3%","attack_speed:4%","cs_crit_damage:1%","cs_crit_damage:1%"],
-  welt_wrath: ["weakpoint_damage:5%","damage_to_zombies:15%","spell_crit:17.5%","weakpoint_hit:1%","knockback_resistance:8%","evasion:4%","move_speed:5%","max_health:5%","max_health:5%"],
+  hex_radiance: ["base_damage:0.5","on_hit_damage:2%","all_spell_power:5%","damage_taken_reduction:4%","armor_power:2","resistance_up:3%","attack_speed:4%","cs_crit_damage:1%","cs_crit_damage:1%"],
+  welt_wrath: ["weakpoint_damage:5%","damage_to_zombies:15%","spell_crit:2.5%","weakpoint_hit:1%","knockback_resistance:8%","evasion:4%","move_speed:5%","max_health:5%","max_health:5%"],
   ragnarok: ["damage_vs_no_resist:10%","pin_arrow_damage:15%","lightning_fire_spell_damage:20%","rage_power:8%","healing_received:8%","luck:1","jump_height:8%","magic_crit_chance:5%","magic_crit_chance:5%"],
   earth_breath: ["knockback:0.4","arrow_potion_effect:15%","nature_frost_earth_air_spell_damage:20%","special_ore_rate:3%","natural_regen:8%","armor:2","step_height:0.5","all_spell_power:6%","all_spell_power:6%"],
   bol_crystal: ["weakpoint_hit:0.75%","bounce_count:1","arcane_heal_soul_spell_damage:10%","enchantment_effect:8%","health:4","cs_crit_chance:1.5%","affix_effect:2.5%","armor:1","armor:1"],
-  azka_remnant: ["res_pen:8%","damage_to_arthropods:15%","spell_haste:10%","exp:25%","extra_loot:5%","extra_health:2.5","frost_walker_range:1","attack_damage:2.5%","attack_damage:2.5%"],
+  azka_remnant: ["res_pen:8%","damage_to_arthropods:15%","spell_haste:2.5%","exp:25%","extra_loot:5%","extra_health:2.5","frost_walker_range:1","attack_damage:2.5%","attack_damage:2.5%"],
 }
 const gemGrades = {"lifeless":0.0,"faded":0.5,"common":0.75,"crafted":1.0,"vibrant":1.05,"rare":1.1,"clear":1.15,"ancient":1.2,"renowned":1.25,"flawless":1.3,"unprecedented":1.5,"corrupted":2.0}
 const basicList = '## 基礎寶石與裝備部位\n\n下表依遊戲內寶石提示列出「精雕細琢的」品質（×1）的單顆效果，尚未計入共鳴、束縛或特殊插槽。其他品質請將數值乘以[品質倍率](#品質與共鳴)。彈射次數與冰霜行者範圍在提示中四捨五入，最低顯示 1。\n\n'+
@@ -414,7 +415,7 @@ const topics = [
  ['transfer','轉移',[],['在鐵砧上用[解構石](../identification/)登記來源裝備的隨機詞綴，再刻入對應部位的同類裝備。操作前先檢查目標裝備的束縛與剩餘欄位。\n',changes[1],changes[3],'- 鑲嵌束縛：'+pack['binding.savaru_affixes.socketing.desc'],'- 轉移束縛：'+pack['binding.savaru_affixes.transfer.desc'],changes[4]].join('\n')],
  ['wing','奇異與添翼',[],'在灌注台依序放入灌注模具、複製品與強化石。超越的強化石也能用於添翼。一般強化的成功率不代表添翼成功率。\n\n'+wingRules+'\n\n[添翼效果列表](../wing-effects/)'],
  ['inscriptions','銘刻',[],guide('inscriptions')+'\n\n'+inscriptionList],['gems','寶石',['gems'],gemList],
- ['overflow','溢流',[],changes[2]+'\n\n以爆擊溢流・攻擊為例，爆擊率 110% 時，超出的 10 個百分點可換成 5 點攻擊傷害。下表已計入法術爆擊的倍率。\n\n'+overflowTable],
+ ['overflow','溢流',[],changes[2]+'\n\n以爆擊溢流・攻擊為例，物理爆擊率 110% 時，超出的 10 個百分點可換成 10 點攻擊傷害。下表已計入法術爆擊的倍率。\n\n'+overflowTable],
  ['unique','獨一無二裝備',[],uniqueGuide()],
  ['equipment','法杖、遠程、盔甲與飾品',[],changes.slice(6,9).join('\n')+'\n\n## 依裝備查詢\n\n'+table('裝備 選擇方式',[
    ['[法杖](../staff/)','施放法術時觸發專用詞綴。依使用的元素選擇傷害加成，治療技能則查看治療效果。'],
