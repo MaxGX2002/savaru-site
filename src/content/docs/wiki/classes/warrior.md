@@ -28,6 +28,8 @@ sidebar:
 ## 特殊公式
 
 - 戰士「挫志怒吼」：傷害再 × max(1, 0.3 × 弱點傷害倍率)；「致死打擊」：武器傷害 3.7 倍，再 × max(1, 1.2 × 弱點傷害倍率)。弱點傷害 1240% 即倍率 12.4。沒有弱點傷害時不會變低。
+- 戰士、聖光騎士、野蠻人、忍者、拳王、功夫宗師、黑武士、獵魔巫師、吟遊詩人：每次近戰攻擊會對周圍 3.5 格內沒打到的敵人造成 50% 傷害，最多 8 隻。一次打中多個目標時，傷害不會降低。
+- 戰士「劍氣」：每次攻擊命中都會放出劍氣，貫穿前方 10 格內的敵人。
 
 ## 技能
 
@@ -39,6 +41,8 @@ sidebar:
 | --- | --- | --- |
 | <img class="skill-icon" src="/savaru-site/skills/rogues/throw.png" alt="" loading="lazy" /> | 碎裂投擲 | **主動**　投擲武器攻擊目標，造成物理近戰 ×1.4點傷害，並降低其盔甲，持續8秒。施法越久，投擲傷害越高，範圍更遠。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 8 秒<br>消耗條件 魔力 40<br>學派 物理近戰<br>碎甲 8 秒<br>範圍 12</details> |
 | <img class="skill-icon" src="/savaru-site/skills/rogues/throw_net.png" alt="" loading="lazy" /> | 撒網 | **主動**　投擲一張加重的網，造成物理近戰 ×0.1點傷害，並將目標固定在原地3秒。施法時間越長，網落地的力度越大，飛得越遠。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 魔力 20<br>學派 物理近戰<br>被捕獲 3 秒<br>範圍 10</details> |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_growthology/warrior_cleave.png" alt="" loading="lazy" /> | 切割 | **主動**　旋身橫掃，對周圍的敵人造成物理近戰 ×12 點傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 5 秒<br>消耗條件 魔力 40<br>學派 物理近戰</details> |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_growthology/warrior_ground_slam.png" alt="" loading="lazy" /> | 撼地重擊 | **主動**　重擊地面，對範圍內的敵人造成物理近戰 ×14 點傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 8 秒<br>消耗條件 魔力 60<br>學派 物理近戰</details> |
 
 ### 階級 3
 
@@ -46,6 +50,7 @@ sidebar:
 | --- | --- | --- |
 | <img class="skill-icon" src="/savaru-site/skills/rogues/charge.png" alt="" loading="lazy" /> | 衝鋒 | **主動**　提升移速和擊退抗性，持續2秒<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 魔力 20<br>學派 物理近戰<br>衝鋒 2 秒</details> |
 | <img class="skill-icon" src="/savaru-site/skills/rogues/shout.png" alt="" loading="lazy" /> | 挫志怒吼 | **主動**　向附近敵人發出怒吼，降低其攻擊傷害，持續8秒，並造成少量傷害。<br>傷害 物理近戰 ×0.2<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 12 秒<br>消耗條件 魔力 20<br>學派 物理近戰<br>挫志 8 秒（增幅 1）<br>範圍 12</details> |
+| <img class="skill-icon" src="/savaru-site/skills/savaru_growthology/warrior_whirlwind.png" alt="" loading="lazy" /> | 旋風斬 | **主動**　按住持續旋轉，每秒對周圍的敵人造成物理近戰 ×9 點傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 15 秒<br>消耗條件 魔力 48<br>學派 物理近戰</details> |
 
 ### 階級 4
 

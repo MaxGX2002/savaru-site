@@ -33,13 +33,13 @@ sidebar:
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
 | <img class="skill-icon" src="/savaru-site/skills/paladins/levitate.png" alt="" loading="lazy" /> | 懸浮 | **主動**　在聖光的照耀下騰空而起。效果結束時，你會保持漂浮狀態，並緩緩飄落下來。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 24 秒<br>消耗條件 魔力 20<br>學派 治療強度<br>懸浮 5 秒</details> |
-| <img class="skill-icon" src="/savaru-site/skills/paladins/holy_beam.png" alt="" loading="lazy" /> | 聖光術 | **主動**　引導聖光，每秒治療友方治療強度 ×1點生命值，並對敵人造成治療強度 ×0.8點傷害。<br>治療 治療強度 ×1、傷害 治療強度 ×0.8<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 10 秒<br>消耗條件 魔力 24<br>學派 治療強度<br>範圍 32</details> |
+| <img class="skill-icon" src="/savaru-site/skills/paladins/holy_beam.png" alt="" loading="lazy" /> | 聖光術 | **主動**　引導聖光，每秒治療友方治療強度 ×1點生命值，並對敵人造成治療強度 ×12點傷害。<br>治療 治療強度 ×1、傷害 治療強度 ×12<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 10 秒<br>消耗條件 魔力 24<br>學派 治療強度<br>範圍 32</details> |
 
 ### 階級 3
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/paladins/penance.png" alt="" loading="lazy" /> | 懺悔 | **主動**　向敵人發射聖光彈幕。3道彈幕中的每一道都會造成治療強度 ×0.55點傷害，並使目標周圍8格內的隊友獲得生命吸收的生命值；你的進攻保護了他們。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 魔力 22<br>學派 治療強度<br>吸收傷害 6 秒（增幅 1）<br>範圍 20</details> |
+| <img class="skill-icon" src="/savaru-site/skills/paladins/penance.png" alt="" loading="lazy" /> | 懺悔 | **主動**　向敵人發射聖光彈幕。3道彈幕中的每一道都會造成治療強度 ×15點傷害，並使目標周圍8格內的隊友獲得生命吸收的生命值；你的進攻保護了他們。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 12 秒<br>消耗條件 魔力 22<br>學派 治療強度<br>吸收傷害 6 秒（增幅 1）<br>範圍 20</details> |
 | <img class="skill-icon" src="/savaru-site/skills/paladins/circle_of_healing.png" alt="" loading="lazy" /> | 治療之環 | **主動**　治療自身及周圍友方治療強度 ×1.2點生命值。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 10 秒<br>消耗條件 魔力 20<br>學派 治療強度<br>範圍 8</details> |
 
 ### 階級 4

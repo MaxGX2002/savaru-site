@@ -28,6 +28,7 @@ sidebar:
 ## 特殊公式
 
 - 獵魔巫師法印傷害：威力 =（1.5 × 法印強度）×（1.2 × 全法術強度）。法印強度包含「所有法印」與該法印自己的強度；全法術強度 200% 即 2 倍。護盾層數等效果不受影響。
+- 戰士、聖光騎士、野蠻人、忍者、拳王、功夫宗師、黑武士、獵魔巫師、吟遊詩人：每次近戰攻擊會對周圍 3.5 格內沒打到的敵人造成 50% 傷害，最多 8 隻。一次打中多個目標時，傷害不會降低。
 
 ## 技能
 
@@ -37,8 +38,8 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/aard.png" alt="" loading="lazy" /> | 阿爾德法印 | **主動**　釋放意念衝擊波擊退目標，並對施法者周圍造成阿爾德法印 ×3 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 8 秒<br>消耗條件 魔力 30<br>學派 阿爾德法印<br>範圍 7.5</details> |
-| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/igni.png" alt="" loading="lazy" /> | 伊格尼法印 | **主動**　釋放火花束引燃敵人，並造成伊格尼法印 ×2.4 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 8 秒<br>消耗條件 魔力 32<br>學派 伊格尼法印<br>範圍 5</details> |
+| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/aard.png" alt="" loading="lazy" /> | 阿爾德法印 | **主動**　釋放意念衝擊波擊退目標，並對施法者周圍造成阿爾德法印 ×6 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 4 秒<br>消耗條件 魔力 30<br>學派 阿爾德法印<br>範圍 7.5</details> |
+| <img class="skill-icon" src="/savaru-site/skills/witcher_rpg/igni.png" alt="" loading="lazy" /> | 伊格尼法印 | **主動**　釋放火花束引燃敵人，並造成伊格尼法印 ×4.8 點法印傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 4 秒<br>消耗條件 魔力 32<br>學派 伊格尼法印<br>範圍 5</details> |
 
 ### 階級 2
 

@@ -853,7 +853,7 @@
   "archers_expansion:arctic_volley": [
    "Arctic Volley",
    "Fire 8 arctic arrows that damage and chill targets.",
-   "Damage (Frost Ranged) ×0.15"
+   "Damage (Frost Ranged) ×1.2"
   ],
   "archers_expansion:bearward": [
    "Polar Bearward",
@@ -862,17 +862,17 @@
   "archers_expansion:bouncing_arrow": [
    "Bouncing Arrow",
    "Fire an arrow that ricochets between enemies.",
-   "Damage (Physical Ranged) ×0.85"
+   "Damage (Physical Ranged) ×4.25"
   ],
   "archers_expansion:choking_gas": [
    "Choking Gas",
    "Create a damaging poison cloud on impact.",
-   "Damage (Physical Ranged) ×0.95"
+   "Damage (Physical Ranged) ×4.75"
   ],
   "archers_expansion:disabling_shot": [
    "Disabling Shot",
    "Shoot a target and jump back. The shot deals damage and slows the target for 2 seconds.",
-   "Damage (Physical Ranged) ×1.2"
+   "Damage (Physical Ranged) ×6"
   ],
   "archers_expansion:dual_shot": [
    "Dual Shot",
@@ -928,7 +928,7 @@
   "archers_expansion:venom_cask": [
    "Venom Cask",
    "Throw a venom cask that shatters on impact, damaging enemies and leaving a poisonous cloud.",
-   "Damage (Physical Ranged) ×0.85"
+   "Damage (Physical Ranged) ×4.25"
   ],
   "artificers:1_placemine": [
    "Place Mine",
@@ -937,7 +937,7 @@
   "artificers:arcane_force": [
    "Arcane Launch",
    "The explosive deals negligible arcane damage, and launches the triggering enemies into the sky upon detonation.",
-   "Damage (Physical Ranged) ×0.4"
+   "Damage (Physical Ranged) ×0.6"
   ],
   "artificers:detonate_mines": [
    "Detonate Mines",
@@ -950,7 +950,7 @@
   "artificers:explosion": [
    "Flameblast",
    "The explosive combusts upon activation, dealing fire ranged damage in a 3.5 block radius with multiple explosions.",
-   "Damage (Physical Ranged) ×0.4"
+   "Damage (Physical Ranged) ×0.6"
   ],
   "artificers:focus_shot": [
    "Martial Cadence",
@@ -959,7 +959,7 @@
   "artificers:icenova": [
    "Ice Nova",
    "The explosive performs an ice nova upon activation, dealing frost ranged damage in a 6 block radius",
-   "Damage (Physical Ranged) ×1"
+   "Damage (Physical Ranged) ×1.5"
   ],
   "artificers:laytrap": [
    "Lay Trap",
@@ -976,7 +976,7 @@
   "artificers:pocket_mortar": [
    "Pocket Rocket",
    "25% chance on hit with a Rifle or Arrow to send a flame projectile in an arc towards the hit enemy, dealing ranged damage.",
-   "Damage (Physical Ranged) ×0.8"
+   "Damage (Physical Ranged) ×1.2"
   ],
   "artificers:reengage": [
    "Coup de Grace",
@@ -985,7 +985,7 @@
   "artificers:siege_cascade": [
    "Siege Cascade",
    "Mark enemies in a cone in front of you to be bombarded by fire projectiles.",
-   "Damage (Physical Ranged) ×0.6"
+   "Damage (Physical Ranged) ×0.9"
   ],
   "artificers:throwbomb": [
    "Throw Bomb",
@@ -998,22 +998,22 @@
   "bards_rpg:crescendo": [
    "Crescendo",
    "Play a chord that damages and stuns enemies in its path. Each stack increases damage taken.",
-   "Damage (Arcane Spell Power) ×0.8"
+   "Damage (Arcane Spell Power) ×20"
   ],
   "bards_rpg:encore": [
    "Encore",
    "Deals damage to nearby targets and motivates allies by slightly reducing active spells cooldowns. The range increases, the longer you charge.",
-   "Damage (Arcane Spell Power) ×0.6"
+   "Damage (Arcane Spell Power) ×14"
   ],
   "bards_rpg:magical_ballad": [
    "Magical Ballad",
    "Fire a piercing magical ballad that damages enemies and empowers nearby allies.",
-   "Damage (Arcane Spell Power) ×0.75"
+   "Damage (Arcane Spell Power) ×7"
   ],
   "bards_rpg:vicious_mockery": [
    "Vicious Mockery",
    "Taunt and damage a target. Each stack reduces its offensive power and increases damage taken, up to 5 stacks.",
-   "Damage (Arcane Spell Power) ×0.75"
+   "Damage (Arcane Spell Power) ×5.6"
   ],
   "bards_rpg:wardens_paean": [
    "Warden's Paean",
@@ -1022,7 +1022,7 @@
   "berserker_rpg:apprehend": [
    "Apprehend",
    "Sweep the area ahead, pulling enemies toward you and reducing their armor.",
-   "Damage (Rage Melee) ×0.5"
+   "Damage (Rage Melee) ×15"
   ],
   "berserker_rpg:blood_reckoning": [
    "Blood Reckoning",
@@ -1048,79 +1048,79 @@
   "brimstone-battlemages:aether_ray": [
    "Albrecht's Aether Ray",
    "Disintegrate enemies in front of you, dealing Arcane damage per second.",
-   "Damage (Arcane Spell Power) ×4.8"
+   "Damage (Arcane Spell Power) ×12"
   ],
   "brimstone-battlemages:arcanopulse": [
    "Allagast's Arcanopulse",
    "Blast all enemies in a cone in front of you, dealing Arcane damage as well as heavy knockback.",
-   "Damage (Arcane Spell Power) ×2.8"
+   "Damage (Arcane Spell Power) ×4.2"
   ],
   "brimstone-battlemages:devastation": [
    "Ulzuin's Devastation",
    "Drop four shards from the sky, each dealing Fire and Arcane damage.",
-   "Damage (Fire Spell Power) ×2.65",
-   "Damage (Arcane Spell Power) ×2.65"
+   "Damage (Fire Spell Power) ×5.857",
+   "Damage (Arcane Spell Power) ×5.857"
   ],
   "brimstone-battlemages:drain_essence": [
    "Dreeg's Essence Drain",
    "Shoot a projectile that deals arcane damage, giving you Regeneration 3 for 1 second.",
-   "Damage (Arcane Spell Power) ×1.85"
+   "Damage (Arcane Spell Power) ×2.775"
   ],
   "brimstone-battlemages:fire_burst": [
    "Ignaffar's Combustion",
    "Make the target area combust, dealing fire damage in a localized area.",
-   "Damage (Fire Spell Power) ×2.1"
+   "Damage (Fire Spell Power) ×3.15"
   ],
   "brimstone-battlemages:flame_torrent": [
    "Kalastor's Flame Torrent",
    "Channel while moving unimpaired, dealing fire damage to enemies in a narrow cone in front of you.",
-   "Damage (Fire Spell Power) ×4.25"
+   "Damage (Fire Spell Power) ×9.124"
   ],
   "brimstone-battlemages:frost_barrage": [
    "Iskandra's Icicle Barrage",
    "Fire a sequence of 6 icicles, each dealing frost damage.",
-   "Damage (Frost Spell Power) ×1.65"
+   "Damage (Frost Spell Power) ×2.475"
   ],
   "brimstone-battlemages:frost_fan": [
    "Haggarad's Frost Fan",
    "Shoot five frostbolts in a fan in front of you, each dealing frost damage.",
-   "Damage (Frost Spell Power) ×1.95"
+   "Damage (Frost Spell Power) ×2.925"
   ],
   "brimstone-battlemages:frost_glyph": [
    "Iskandra's Frost Glyph",
    "Place a short-lived frost glyph on the ground which activates after a short delay, deaing frost damage in an area.",
-   "Damage (Frost Spell Power) ×3.2"
+   "Damage (Frost Spell Power) ×4.8"
   ],
   "brimstone-battlemages:ignition": [
    "Solael's Gaze",
    "Unleash a burst of flame in a cone, dealing fire damage",
-   "Damage (Fire Spell Power) ×3.65"
+   "Damage (Fire Spell Power) ×5.475"
   ],
   "brimstone-battlemages:lightning_tendrils": [
    "Ulzuin's Grasp",
    "Electrify a single enemy, dealing Lightning damage per second, based on your Arcane power.",
-   "Damage (Arcane Spell Power) ×2.3"
+   "Damage (Arcane Spell Power) ×3.45"
   ],
   "brimstone-battlemages:replicating_missile": [
    "Panetti's Replicating Missile",
    "Shoot a replicating missile at an enemy, which chain reacts and ricochets on hit, dealing Arcane damage.",
-   "Damage (Arcane Spell Power) ×1.2"
+   "Damage (Arcane Spell Power) ×1.8"
   ],
   "brimstone-battlemages:sigil_of_consumption": [
    "Bysmiel's Sigil",
    "Mark the ground under you to erupt after a delay, dealing arcane damage in an area, and giving you 1 stack of Regeneration per enemy for 1 second.",
-   "Damage (Arcane Spell Power) ×2.5"
+   "Damage (Arcane Spell Power) ×13.15"
   ],
   "brimstone-battlemages:sky_shard": [
    "Trozan's Sky Shards",
    "Channel to drop shards from the sky, dealing Frost damage per second.",
-   "Damage (Frost Spell Power) ×1.2"
+   "Damage (Frost Spell Power) ×3.6"
   ],
   "brimstone-battlemages:tempest": [
    "Callidor's Tempest",
    "Release a nova that deals both fire and arcane damage.",
-   "Damage (Fire Spell Power) ×2.8",
-   "Damage (Arcane Spell Power) ×2.8"
+   "Damage (Fire Spell Power) ×4.2",
+   "Damage (Arcane Spell Power) ×4.2"
   ],
   "druids:barkskin": [
    "Barkskin",
@@ -1129,32 +1129,33 @@
   "druids:bramble_shot": [
    "Bramble Shot",
    "Launches a wood projectile, dealing nature spell damage and applying Fatal Poison",
-   "Damage (Nature Spell Power) ×0.5"
+   "Damage (Nature Spell Power) ×48"
   ],
   "druids:bramble_volley": [
    "Bramble Volley",
    "Fire 3 wooden projectiles that deal nature damage.",
-   "Damage (Nature Spell Power) ×0.5"
+   "Damage (Nature Spell Power) ×36"
   ],
   "druids:dart_shot": [
    "Dart Shot",
    "Shoots a dart that deals damage.",
-   "Damage (Nature Spell Power) ×0.7"
+   "Damage (Nature Spell Power) ×3.4"
   ],
   "druids:mass_entanglement": [
    "Mass Entanglement",
    "Roots, damages and poisons all enemies in range.",
-   "Damage (Nature Spell Power) ×0.15"
+   "Damage (Nature Spell Power) ×12.5"
   ],
   "druids:vine_whip": [
    "Vine Whip",
-   "Send forth vines that pull and poison an enemy."
+   "Send forth vines that pull and poison an enemy.",
+   "Damage (Nature Spell Power) ×9.6"
   ],
   "elemental_wizards_rpg:aqua_bubble_beam": [
    "Bubble Beam",
    "Channel a cone of bubbles that damages enemies and heals allies.",
-   "Healing (Water Spell Power) ×0.3",
-   "Damage (Water Spell Power) ×0.85"
+   "Healing (Water Spell Power) ×0.545",
+   "Damage (Water Spell Power) ×8.727"
   ],
   "elemental_wizards_rpg:aqua_healing_rain": [
    "Healing Rain Cloud",
@@ -1165,13 +1166,13 @@
   "elemental_wizards_rpg:aqua_hydro_beam": [
    "Hydro Beam",
    "Channel a powerful beam of pressurized water that deals damage and soaks enemies in its path.",
-   "Damage (Water Spell Power) ×0.8"
+   "Damage (Water Spell Power) ×9.035"
   ],
   "elemental_wizards_rpg:aqua_springwater": [
    "Springwater",
    "Release a burst of cleansing water that heals allies and damages enemies around you.",
-   "Healing (Water Spell Power) ×0.2",
-   "Damage (Water Spell Power) ×0.7"
+   "Healing (Water Spell Power) ×0.3",
+   "Damage (Water Spell Power) ×5.929"
   ],
   "elemental_wizards_rpg:aqua_tidal_wave": [
    "Tidal Wave",
@@ -1181,8 +1182,8 @@
   "elemental_wizards_rpg:aqua_waterball": [
    "Waterballs",
    "Shoots multiple water balls that deal damage.",
-   "Damage (Water Spell Power) ×2.1",
-   "Healing (Water Spell Power) ×0.1"
+   "Damage (Water Spell Power) ×5.25",
+   "Healing (Water Spell Power) ×0.15"
   ],
   "elemental_wizards_rpg:terra_drip_circle": [
    "Terra Circle",
@@ -1207,7 +1208,7 @@
   "elemental_wizards_rpg:terra_shattering_stone": [
    "Shattering Stone",
    "Launch a stone that shatters on impact, sending fragments in all directions that cause damage and bleeding wounds.",
-   "Damage (Earth Spell Power) ×0.7"
+   "Damage (Earth Spell Power) ×14"
   ],
   "elemental_wizards_rpg:terra_stone_flesh": [
    "Stone Flesh",
@@ -1216,17 +1217,17 @@
   "elemental_wizards_rpg:wind_aeroblast": [
    "Aeroblast",
    "Unleash a powerful blast of concentrated air that launches enemies skyward and deals damage.",
-   "Damage (Air Spell Power) ×0.8"
+   "Damage (Air Spell Power) ×16"
   ],
   "elemental_wizards_rpg:wind_stormdraft": [
    "Storm Draft",
    "Channel bursts of high pressure air that deal damage and shortly stun enemies.",
-   "Damage (Air Spell Power) ×1.1"
+   "Damage (Air Spell Power) ×39.996"
   ],
   "elemental_wizards_rpg:wind_tornado": [
    "Tornado",
    "Summons a devastating tornado, pulling and lifting enemies while dealing damage to them.",
-   "Damage (Air Spell Power) ×0.2"
+   "Damage (Air Spell Power) ×5.766"
   ],
   "elemental_wizards_rpg:wind_twister": [
    "Twister",
@@ -1236,12 +1237,12 @@
   "elemental_wizards_rpg:wind_updraft": [
    "Updraft",
    "Create a powerful updraft that lifts enemies into the air, leaving them vulnerable while suspended and dealing damage.",
-   "Damage (Air Spell Power) ×0.75"
+   "Damage (Air Spell Power) ×20"
   ],
   "elemental_wizards_rpg:wind_windfield": [
    "Windfield",
    "Create a wind field that damages enemies and slows them for 5 seconds.",
-   "Damage (Air Spell Power) ×0.8"
+   "Damage (Air Spell Power) ×16"
   ],
   "extraspellattributes:sneak_attack": [
    "Sneak Attack",
@@ -1301,7 +1302,7 @@
   "lne_wizards:arcane_starfall": [
    "Falling Star",
    "Calls a falling astral star, causing arcane spell damage. Consumes all Arcane Charges.",
-   "Damage (Arcane Spell Power) ×4.78"
+   "Damage (Arcane Spell Power) ×40.009"
   ],
   "lne_wizards:fire_flamerush": [
    "Flamerush",
@@ -1310,12 +1311,12 @@
   "lne_wizards:frost_ray": [
    "Ray of Frost",
    "Casts a cold beam, causing damage and slowly freezes the target.",
-   "Damage (Frost Spell Power) ×1"
+   "Damage (Frost Spell Power) ×29.28"
   ],
   "oathswornpaladins:consecrate": [
    "Consecrate",
    "Consecrate the ground underneath you, dealing damage to enemies while healing allies over time.",
-   "Damage (Life Spell Power) ×0.3",
+   "Damage (Life Spell Power) ×8",
    "Healing (Life Spell Power) ×0.2"
   ],
   "oathswornpaladins:oath_of_determination": [
@@ -1354,7 +1355,7 @@
   "paladins:circle_of_healing": [
    "Circle of Healing",
    "Heals you and friendly targets around you.",
-   "Healing (Healing Power) ×0.4"
+   "Healing (Healing Power) ×1.2"
   ],
   "paladins:divine_protection": [
    "Divine Protection",
@@ -1368,19 +1369,19 @@
   "paladins:holy_beam": [
    "Holy Light",
    "Channels a beam of light, healing friends, and dealing spell damage to enemies every second.",
-   "Healing (Healing Power) ×0.4",
-   "Damage (Healing Power) ×0.8"
+   "Healing (Healing Power) ×1",
+   "Damage (Healing Power) ×12"
   ],
   "paladins:immolation": [
    "Immolation",
    "Erupts in holy fire, dealing damage to nearby enemies and setting them ablaze, while healing you and nearby allies.",
-   "Damage (Life Spell Power) ×1.2",
+   "Damage (Life Spell Power) ×30",
    "Healing (Life Spell Power) ×0.5"
   ],
   "paladins:judgement": [
    "Judgement",
    "Strikes your target and enemies around it, within 6 blocks, causing damage and stunning them for 3 seconds.",
-   "Damage (Life Spell Power) ×0.9"
+   "Damage (Life Spell Power) ×25"
   ],
   "paladins:levitate": [
    "Levitate",
@@ -1393,7 +1394,7 @@
   "paladins:penance": [
    "Penance",
    "Channel a volley of holy bolts at an enemy. Each of the three bolts deals damage and radiates an absorption shield to allies within 8 blocks of your target — your offense is their protection.",
-   "Damage (Healing Power) ×0.55"
+   "Damage (Healing Power) ×15"
   ],
   "rogues:bear_trap": [
    "Bear Trap",
@@ -1456,12 +1457,12 @@
   "samurai_rpg:full_moon": [
    "Roar of the Full Moon",
    "Charge and slash in a cone ahead of you.",
-   "Damage (Physical Melee) ×3.5"
+   "Damage (Physical Melee) ×12"
   ],
   "samurai_rpg:issen": [
    "Issen",
    "Charge and dash forward to deal damage. Charging longer increases dash distance.",
-   "Damage (Physical Melee) ×1.5"
+   "Damage (Physical Melee) ×4"
   ],
   "samurai_rpg:noto": [
    "Noto",
@@ -1474,7 +1475,7 @@
   "samurai_rpg:tenko": [
    "Tenko",
    "Focus and throughst in your aim direction. Distance scales with melee reach.",
-   "Damage (Physical Melee) ×2"
+   "Damage (Physical Melee) ×6"
   ],
   "savaru_affixes:bg_charge_slash": [
    "Charge Slash",
@@ -1583,78 +1584,78 @@
   "spellblades:arcane_burst": [
    "Arcane Burst",
    "Fire arcane tendrils on melee hit, dealing arcane damage each.",
-   "Damage (Arcane Spell Power) ×2.1"
+   "Damage (Arcane Spell Power) ×1.2"
   ],
   "spellblades:cinder_burst": [
    "Cinder Burst",
    "Bring your blade down and detonate the ground, dealing damage to everything within 5 blocks, hurling enemies back and setting them ablaze for 9 seconds. Scales with both your attack damage and Fire Spell Power.",
-   "Damage (Fire Spell Power) ×1"
+   "Damage (Fire Spell Power) ×40"
   ],
   "spellblades:cleave": [
    "Frost Cleave",
    "Cleave enemies around you, dealing melee damage plus an additional frost damage.",
-   "Damage (Physical Melee) ×1",
-   "Damage (Frost Spell Power) ×1.2"
+   "Damage (Physical Melee) ×3.1",
+   "Damage (Frost Spell Power) ×3.72"
   ],
   "spellblades:ember_whirl": [
    "Ember Whirl",
    "Lunge forward and spin the blade in a full circle, dealing fire damage to everything around you and setting it alight for 5 seconds.",
-   "Damage (Fire Spell Power) ×0.9",
+   "Damage (Fire Spell Power) ×9.333",
    "Weapon damage ×1.3"
   ],
   "spellblades:flame_burst": [
    "Flame Burst",
    "Deal fire damage in an area on melee hit.",
-   "Damage (Fire Spell Power) ×2.1"
+   "Damage (Fire Spell Power) ×1.2"
   ],
   "spellblades:flurry": [
    "Dragon's Flurry",
    "Perform a series of strikes, dealing melee damage with each strike, plus an additional fire damage.",
-   "Damage (Fire Spell Power) ×3.2"
+   "Damage (Fire Spell Power) ×9.6"
   ],
   "spellblades:frost_burst": [
    "Frost Burst",
    "Fire frost projectiles on melee hit, dealing frost damage each.",
-   "Damage (Frost Spell Power) ×2.1"
+   "Damage (Frost Spell Power) ×1.2"
   ],
   "spellblades:gale_step": [
    "Gale Step",
    "Dash forward with a slashing cut, dealing arcane damage and marking whatever it touches with a glow for 3 seconds.",
-   "Damage (Arcane Spell Power) ×0.7",
+   "Damage (Arcane Spell Power) ×7.259",
    "Weapon damage ×1.2"
   ],
   "spellblades:glacial_plunge": [
    "Glacial Plunge",
    "Lunge in with a plunging cut for frost damage, shattering into an icy burst that slows everything within 3 blocks for 4 seconds.",
-   "Damage (Frost Spell Power) ×1.4",
+   "Damage (Frost Spell Power) ×39.998",
    "Weapon damage ×1.3"
   ],
   "spellblades:hoarfrost_wave": [
    "Hoarfrost Wave",
    "Sweep a wave of rime through a cone in front of you, dealing damage, heavily slowing everything it touches for 6 seconds and sapping the strength of their blows. Scales with both your attack damage and Frost Spell Power; the Weakness deepens with Spell Power.",
-   "Damage (Frost Spell Power) ×1"
+   "Damage (Frost Spell Power) ×10.37"
   ],
   "spellblades:piercing_lance": [
    "Piercing Lance",
    "Plant your feet and drive the blade straight out, dealing arcane damage to everything in its path and opening a 6 second bleed. The bleed deepens with your Spell Power.",
-   "Damage (Arcane Spell Power) ×1.5",
+   "Damage (Arcane Spell Power) ×15.555",
    "Weapon damage ×1.4"
   ],
   "spellblades:radiant_descent": [
    "Radiant Descent",
    "Raise your blade and call down pillars of light, dealing damage to everything within 7 blocks, briefly stunning them and disrupting shields and item use for 3 seconds. Scales with both your attack damage and Arcane Spell Power.",
-   "Damage (Arcane Spell Power) ×1"
+   "Damage (Arcane Spell Power) ×40"
   ],
   "spellblades:rising_flame": [
    "Rising Flame",
    "A rising cut that deals fire damage, lofts the target into the air, and sets it ablaze for 4 seconds.",
-   "Damage (Fire Spell Power) ×1.3",
+   "Damage (Fire Spell Power) ×13.481",
    "Weapon damage ×1.4"
   ],
   "spellblades:smash": [
    "Force Smash",
    "Smash an enemy in front of you, dealing melee damage plus an additional arcane damage. Deals heavy knockback.",
-   "Damage (Arcane Spell Power) ×1.4"
+   "Damage (Arcane Spell Power) ×5.082"
   ],
   "spellblades:warding_sweep": [
    "Warding Sweep",
@@ -1663,22 +1664,22 @@
   "stormcaller:chain_lightning": [
    "Chain Lightning",
    "Chain lightning between nearby targets.",
-   "Damage (Lightning Spell Power) ×0.665"
+   "Damage (Lightning Spell Power) ×10.164"
   ],
   "stormcaller:lightning_bolt": [
    "Lightning Bolt",
    "Fire a fast lightning bolt that jumps to nearby targets.",
-   "Damage (Lightning Spell Power) ×0.76"
+   "Damage (Lightning Spell Power) ×3.511"
   ],
   "stormcaller:lightning_nova": [
    "Lightning Nova",
    "Release lightning around you to damage, repel and stun enemies. Bosses are slowed instead of stunned.",
-   "Damage (Lightning Spell Power) ×0.475"
+   "Damage (Lightning Spell Power) ×11.088"
   ],
   "stormcaller:static_shield": [
    "Static Shield",
    "Reduce incoming damage for 8 seconds and strike melee attackers with lightning.",
-   "Damage (Lightning Spell Power) ×0.38"
+   "Damage (Lightning Spell Power) ×4.158"
   ],
   "stormcaller:storm_elemental": [
    "Storm Elemental",
@@ -1687,7 +1688,7 @@
   "stormcaller:thunderstorm": [
    "Thunderstorm",
    "Summon a thundercloud for 6 seconds. Every second it strikes enemies within 4 blocks below it.",
-   "Damage (Lightning Spell Power) ×0.28"
+   "Damage (Lightning Spell Power) ×16.91"
   ],
   "tavern_brawl:charge_punch": [
    "Charge Punch",
@@ -1722,12 +1723,12 @@
   "witcher_rpg:aard": [
    "Aard",
    "Telekinetic throughst that knocks targets back and deals sign-damage around the caster.",
-   "Damage (Aard) ×0.75"
+   "Damage (Aard) ×6"
   ],
   "witcher_rpg:aard_sweep": [
    "Aard Sweep",
    "A 360 degree telekinetic blast dealing damage and knocking back all nearby enemies.",
-   "Damage (Aard) ×0.6"
+   "Damage (Aard) ×2.4"
   ],
   "witcher_rpg:axii": [
    "Axii",
@@ -1748,12 +1749,12 @@
   "witcher_rpg:igni": [
    "Igni",
    "Unleashes a stream of fire dealing damage and setting enemies ablaze.",
-   "Damage (Igni) ×0.8"
+   "Damage (Igni) ×4.8"
   ],
   "witcher_rpg:igni_firestream": [
    "Igni Firestream",
    "Unleashes a concentrated stream of fire dealing damage and setting enemies ablaze.",
-   "Damage (Igni) ×0.9"
+   "Damage (Igni) ×1.8"
   ],
   "witcher_rpg:quen": [
    "Quen",
@@ -1798,7 +1799,7 @@
   "wizards:arcane_beam": [
    "Arcane Beam",
    "Channels a beam of energy, dealing arcane damage every second. Consumes all Arcane Charges.",
-   "Damage (Arcane Spell Power) ×1"
+   "Damage (Arcane Spell Power) ×4.84"
   ],
   "wizards:arcane_blink": [
    "Blink",
@@ -1811,17 +1812,17 @@
   "wizards:arcane_explosion": [
    "Arcane Explosion",
    "Creates a magical explosion around you, causing arcane spell damage to nearby enemies.",
-   "Damage (Arcane Spell Power) ×3.2"
+   "Damage (Arcane Spell Power) ×11.616"
   ],
   "wizards:arcane_missile": [
    "Arcane Missiles",
    "Channel piercing arcane bolts that deal damage every second.",
-   "Damage (Arcane Spell Power) ×1.2"
+   "Damage (Arcane Spell Power) ×8.712"
   ],
   "wizards:fire_breath": [
    "Fire Breath",
    "Incinerates targets in front, dealing fire spell damage every second.",
-   "Damage (Fire Spell Power) ×2.6"
+   "Damage (Fire Spell Power) ×5.2"
   ],
   "wizards:fire_hydra": [
    "Fire Hydra",
@@ -1830,27 +1831,27 @@
   "wizards:fire_meteor": [
    "Meteor",
    "Call down meteors that deal fire damage on impact.",
-   "Damage (Fire Spell Power) ×3.65"
+   "Damage (Fire Spell Power) ×5.475"
   ],
   "wizards:fire_slash": [
    "Flame Slash",
    "Launches a wide wave of flame, dealing fire spell damage to enemies in its path. The longer the cast is held, the harder it hits and the larger it grows.",
-   "Damage (Fire Spell Power) ×2.2"
+   "Damage (Fire Spell Power) ×3.3"
   ],
   "wizards:fire_storm": [
    "Firestorm",
    "Incinerates targets around you, dealing fire spell damage every second.",
-   "Damage (Fire Spell Power) ×1.3"
+   "Damage (Fire Spell Power) ×3.9"
   ],
   "wizards:fire_wall": [
    "Wall of Flames",
    "Creates a wall of fire, lasting 8 seconds, dealing fire spell damage continuously to enemies passing through.",
-   "Damage (Fire Spell Power) ×0.8"
+   "Damage (Fire Spell Power) ×8.424"
   ],
   "wizards:frost_blizzard": [
    "Blizzard",
    "Channels a rain of frost shards down onto your target and nearby enemies, dealing frost spell damage slowing the target, in 3 blocks radius.",
-   "Damage (Frost Spell Power) ×0.7"
+   "Damage (Frost Spell Power) ×10.45"
   ],
   "wizards:frost_elemental": [
    "Frost Elemental",
@@ -1859,12 +1860,12 @@
   "wizards:frost_lance": [
    "Ice Lance",
    "Launches a lance of ice, piercing all enemies along its path, dealing frost spell damage and slowing targets for 5 seconds. The longer the cast is held, the harder it hits, the larger and faster the lance, and the further it flies.",
-   "Damage (Frost Spell Power) ×1"
+   "Damage (Frost Spell Power) ×18.6"
   ],
   "wizards:frost_nova": [
    "Frost Nova",
    "Freezes targets around you for 6 seconds, causing frost spell damage and blocking their movement. Frozen targets are vulnerable to frost magic.",
-   "Damage (Frost Spell Power) ×0.2"
+   "Damage (Frost Spell Power) ×9.92"
   ],
   "wizards:frost_shield": [
    "Frost Shield",
@@ -1873,7 +1874,7 @@
   "wizards:frost_spikes": [
    "Frost Spikes",
    "Raises a line of frost spikes from the ground, dealing frost spell damage and freezing enemies caught in their path for 6 seconds. Frozen targets are vulnerable to frost magic.",
-   "Damage (Frost Spell Power) ×0.5"
+   "Damage (Frost Spell Power) ×11.16"
   ],
   "savaru_affixes:nightsky_flurry": [
    "Night Sky Flurry",
@@ -1926,6 +1927,21 @@
   "savaru_affixes:cold_thunder_judgement": [
    "Funeral Thunder",
    "Lightning and frost damage to enemies within 8 blocks, who can hardly move."
+  ],
+  "savaru_growthology:warrior_cleave": [
+   "Spinning Cleave",
+   "Spins around once, damaging nearby enemies.",
+   "Damage (Physical Melee) ×12"
+  ],
+  "savaru_growthology:warrior_ground_slam": [
+   "Ground Slam",
+   "Slams the ground, damaging enemies in the area.",
+   "Damage (Physical Melee) ×14"
+  ],
+  "savaru_growthology:warrior_whirlwind": [
+   "Whirlwind",
+   "Hold to spin, damaging nearby enemies every second.",
+   "Damage (Physical Melee) ×9 per second"
   ]
  }
 }
