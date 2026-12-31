@@ -309,7 +309,7 @@ const basicList = '## 基礎寶石與裝備部位\n\n下表依遊戲內寶石提
       return [gemSlots[i],label.replace('%s',value)]
     }))
   }).join('')+
-  '近戰武器上的阿茲卡遺骸除了提示列出的抗性穿透，程式還會加 1 點攻擊傷害。諸神黃昏寶石的提示寫「對無抗性目標增傷」，裝備屬性則直接加成攻擊傷害。兩者的實際傷害尚未在遊戲內測量。\n\n'
+  '近戰武器上的阿茲卡遺骸除了提示列出的抗性穿透，程式還會加 1 點攻擊傷害。諸神黃昏寶石的提示寫「對無抗性目標增傷」，裝備屬性則直接加成攻擊傷害，裝多顆時加成相加。兩者的實際傷害尚未在遊戲內測量。\n\n'
 const gemList = basicList+'## 特殊寶石與飾品效果\n\n'+table('寶石 部位 效果',gemEntries.flatMap(([[type,id,slot],v])=>{
   if(type==='special') return [[icon(affixItem(specialItems[id]))+affixItem(specialItems[id]),categories[slot] || (slot==='melee'?'近戰武器':'通用'),v]]
   return []
