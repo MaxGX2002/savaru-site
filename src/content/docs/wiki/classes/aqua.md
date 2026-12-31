@@ -31,15 +31,15 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/elemental_wizards_rpg/aqua_waterball.png" alt="" loading="lazy" /> | 水球 | **主動**　射出多顆水球，造成水流法術強度 ×5.25 點傷害。<br>傷害 水流法術強度 ×5.25、治療 水流法術強度 ×0.15<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 7 秒<br>消耗條件 魔力 50<br>學派 水流法術強度<br>範圍 32</details> |
-| <img class="skill-icon" src="/savaru-site/skills/elemental_wizards_rpg/aqua_bubble_beam.png" alt="" loading="lazy" /> | 泡泡光線 | **主動**　召喚小型泡泡，對敵人造成水流法術強度 ×8.727點水系傷害，同時為盟友提供護盾並治療水流法術強度 ×0.545點生命值<br>治療 水流法術強度 ×0.545、傷害 水流法術強度 ×8.727<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 10.5 秒<br>消耗條件 魔力 23<br>學派 水流法術強度<br>泡沫護盾 4 秒<br>範圍 7</details> |
+| <img class="skill-icon" src="/savaru-site/skills/elemental_wizards_rpg/aqua_waterball.png" alt="" loading="lazy" /> | 水球 | **主動**　射出多顆水球，造成水流法術強度 ×3.255 點傷害。<br>傷害 水流法術強度 ×3.255、治療 水流法術強度 ×0.093<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 7 秒<br>消耗條件 魔力 50<br>學派 水流法術強度<br>範圍 32</details> |
+| <img class="skill-icon" src="/savaru-site/skills/elemental_wizards_rpg/aqua_bubble_beam.png" alt="" loading="lazy" /> | 泡泡光線 | **主動**　召喚小型泡泡，對敵人造成水流法術強度 ×5.411點水系傷害，同時為盟友提供護盾並治療水流法術強度 ×0.338點生命值<br>治療 水流法術強度 ×0.338、傷害 水流法術強度 ×5.411<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 10.5 秒<br>消耗條件 魔力 23<br>學派 水流法術強度<br>泡沫護盾 4 秒<br>範圍 7</details> |
 
 ### 階級 3
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/elemental_wizards_rpg/aqua_hydro_beam.png" alt="" loading="lazy" /> | 高壓水炮 | **主動**　持續引導高壓水流，每秒造成水流法術強度 ×9.035點水系傷害並使目標浸溼<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 15.4 秒<br>消耗條件 魔力 32<br>學派 水流法術強度<br>浸泡<br>範圍 32</details> |
-| <img class="skill-icon" src="/savaru-site/skills/elemental_wizards_rpg/aqua_springwater.png" alt="" loading="lazy" /> | 湧泉術 | **主動**　召喚治癒泉水，為友方恢復水流法術強度 ×0.3點生命值並淨化負面狀態，對敵人造成水流法術強度 ×5.929點水系傷害<br>治療 水流法術強度 ×0.3、傷害 水流法術強度 ×5.929<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 14 秒<br>消耗條件 魔力 20<br>學派 水流法術強度<br>浸泡 6 秒<br>淨化之水 3 秒<br>範圍 6</details> |
+| <img class="skill-icon" src="/savaru-site/skills/elemental_wizards_rpg/aqua_hydro_beam.png" alt="" loading="lazy" /> | 高壓水炮 | **主動**　持續引導高壓水流，每秒造成水流法術強度 ×5.602點水系傷害並使目標浸溼<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 15.4 秒<br>消耗條件 魔力 32<br>學派 水流法術強度<br>浸泡<br>範圍 32</details> |
+| <img class="skill-icon" src="/savaru-site/skills/elemental_wizards_rpg/aqua_springwater.png" alt="" loading="lazy" /> | 湧泉術 | **主動**　召喚治癒泉水，為友方恢復水流法術強度 ×0.186點生命值並淨化負面狀態，對敵人造成水流法術強度 ×3.676點水系傷害<br>治療 水流法術強度 ×0.186、傷害 水流法術強度 ×3.676<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 14 秒<br>消耗條件 魔力 20<br>學派 水流法術強度<br>浸泡 6 秒<br>淨化之水 3 秒<br>範圍 6</details> |
 
 ### 階級 4
 

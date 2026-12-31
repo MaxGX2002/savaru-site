@@ -61,10 +61,10 @@ function skill(node, cls) {
   const values = {stash_duration:deliver?.stash_effect?.duration,impact_range:s.area_impact?.radius,ricochet:perks?.ricochet ?? arrow?.ricochet,pierce:perks?.pierce ?? arrow?.pierce,trigger_chance_1:(s.passive ?? deliver?.stash_effect)?.triggers?.[0]?.chance!=null?pct((s.passive ?? deliver.stash_effect).triggers[0].chance):null}
   // Growthology 0.5.19 EarthSpellDamage 與正式版 helper spells
   const special = {
-    'elemental_wizards_rpg:terra_impale':'傷害 7.5 × (1.2 × 通用法術強度加成 + 2 × 大地法術強度)',
-    'elemental_wizards_rpg:terra_drip_circle':'每次命中 1.8 × 大地法術強度 × 3.7 × 自身護甲值',
-    'elemental_wizards_rpg:terra_earthquake':'每次命中 4.5 × 大地法術強度 × 5.8 × 自身護甲值',
-    'elemental_wizards_rpg:terra_earth_golem':'近戰、重擊與尖刺的傷害 ×12',
+    'elemental_wizards_rpg:terra_impale':'傷害 4.65 × (1.2 × 通用法術強度加成 + 2 × 大地法術強度)',
+    'elemental_wizards_rpg:terra_drip_circle':'每次命中 8.06 × 大地法術強度 ×（1 + 自身護甲值%）',
+    'elemental_wizards_rpg:terra_earthquake':'每次命中 24.8 × 大地法術強度 ×（1 + 自身護甲值%）',
+    'elemental_wizards_rpg:terra_earth_golem':'近戰、重擊與尖刺的傷害 ×7.44',
     'elemental_wizards_rpg:aqua_healing_rain':'治療 水流法術強度 ×0.75，傷害 水流法術強度 ×16.87',
     'elemental_wizards_rpg:aqua_tidal_wave':'傷害 水流法術強度 ×45',
     'elemental_wizards_rpg:wind_twister':'傷害 空氣法術強度 ×14'
@@ -275,9 +275,9 @@ function uniqueGuide(){
 
 const inscriptionGroups = {
   武器異鄉:'blossom blackflash senlingpoison blade_song jingtin_fist heaven_inverted_spear',
-  武器秘傳:'truefocus soulbind bafengshen charge sunmoon_corridor starflow',
+  武器秘傳:'truefocus soulbind bafengshen charge sunmoon_corridor starflow azure_wave energy_relay',
   弓箭異鄉:'thunderfire_cannon kagushimei chidori', 弓箭秘傳:'spring_rain hundred_blossoms detonation mimic_arrow distant_thunder',
-  法杖異鄉:'chibaku_tensei kirin', 法杖秘傳:'raiun wanci'
+  法杖異鄉:'chibaku_tensei kirin', 法杖秘傳:'raiun wanci final_echo'
 }
 const inscriptionList = Object.entries(inscriptionGroups).map(([group,ids])=>
   '## '+group+'銘刻\n\n'+table('銘刻 效果',ids.split(' ').map(id=>[

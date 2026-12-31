@@ -204,7 +204,7 @@ sidebar:
 
 ### <img class="item-icon" src="/savaru-site/items/ash.png" alt="" loading="lazy" />灰燼
 
-灰燼可用於取消鑲嵌、修復耐久，也能放入獻祭壇右下材料槽。作為獻祭材料時提供 +5% 成功率。
+灰燼可用於取消鑲嵌、修復耐久、合成超越的強化石，也能放入獻祭壇右下材料槽。作為獻祭材料時提供 +5% 成功率。
 
 ### <img class="item-icon" src="/savaru-site/items/unstable_soul_energy.png" alt="" loading="lazy" />有靈魂的不穩定能量體
 
