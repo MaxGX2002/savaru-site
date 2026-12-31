@@ -1994,6 +1994,7 @@
   "73柱魔王（新年活動）": "73rd Pillar Demon King (New Year event)",
   "以多人流程副本為基礎的限時活動地城，開放到 2027 年 2 月 28 日，需要 6 至 10 人組隊，只開放魔王與煉獄難度，不使用專屬地城券。": "A limited-time event dungeon built on the multiplayer dungeons, open until February 28, 2027. It takes a party of 6 to 10, is open on Boss and Inferno only, and uses no dungeon passes.",
   "路線共有 12 個區域，怪物的數量與強度和春之花相同。": "The route has 12 areas, with monsters as many and as strong as in Spring Blossom.",
+  "首領戰的傷害以生命百分比計算，護盾與護甲只有部分效果。每次命中會扣除魔王 0.5% 至 2% 生命，魔王每秒最多失去 5% 生命且無法回復；魔王每次命中會扣除玩家 10% 至 35% 生命，玩家每秒最多回復 5% 生命。": "Damage in the boss fight is a percentage of health; shields and armour only help in part. Every hit takes 0.5% to 2% from the Demon King, which loses at most 5% health a second and cannot heal. Its hits take 10% to 35% from players, who heal at most 5% health a second.",
   "全隊走進首領房後，魔王才會現身。首領戰的時限為 10 分鐘。": "The Demon King shows itself once the whole party is in the boss room. The boss fight has a 10-minute limit.",
   "首領戰中被擊倒的玩家 15 秒後復活，不會有死亡懲罰；全員同時倒下就會落敗。": "Players who fall in the boss fight come back after 15 seconds without a death penalty; if everyone is down at once, the fight is lost.",
   "通關獎勵與春之花相同。連勝 10 場額外獲得強化成功券 ×10，連勝 20 場額外獲得超越的強化石 ×10，之後重新計算；落敗或中途離開會中斷連勝。": "Rewards are the same as in Spring Blossom. 10 wins in a row also give 10 Enhancement Success Tickets and 20 give 10 Transcendent Enhancement Stones, then the count starts over; losing or leaving ends the streak.",
