@@ -142,6 +142,16 @@ sidebar:
 
 雷雪之花是召喚冷雷送葬的主祭品。在雷雪副本（魔王或煉獄難度）擊倒首領時，有 0.05% 機率取得。
 
+### <img class="item-icon" src="/savaru-site/items/wuji_core.png" alt="" loading="lazy" />無機：無機原胚
+
+無機原胚是召喚無機的主祭品，由無機之鋒、無機之樞、無機之晶與無機之弦合成。
+
+四件素材分別在鏽海鑄場、千鋸機關城、晶骸礦脈與懸絲工坊（魔王或煉獄難度）通關時，有 0.05% 機率取得。
+
+### <img class="item-icon" src="/savaru-site/items/lakeheart_dew.png" alt="" loading="lazy" />湖心銀誓：湖心銀露
+
+湖心銀露是召喚湖心銀誓的主祭品。在月沉鏡湖副本（魔王或煉獄難度）擊倒首領時，有 0.05% 機率取得。
+
 ## 隨機裝備主祭品
 
 ### 新主祭品

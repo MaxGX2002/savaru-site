@@ -43,7 +43,7 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/berserker_rpg/apprehend.png" alt="" loading="lazy" /> | 擒拿 | **主動**　橫掃前方大範圍，將命中的敵人拉向你，並使其盔甲值降低。<br>傷害 怒氣近戰 ×15<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 16 秒<br>消耗條件 魔力 20<br>學派 怒氣近戰<br>擒拿 6 秒（增幅 0）<br>範圍 0.5</details> |
+| <img class="skill-icon" src="/savaru-site/skills/berserker_rpg/apprehend.png" alt="" loading="lazy" /> | 擒拿 | **主動**　橫掃前方大範圍，將命中的敵人拉向你，並使其盔甲值降低 50%。<br>傷害 怒氣近戰 ×15<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>冷卻 16 秒<br>消耗條件 魔力 20<br>學派 怒氣近戰<br>擒拿 6 秒（增幅 0）<br>範圍 0.5</details> |
 | <img class="skill-icon" src="/savaru-site/skills/berserker_rpg/wild_rage.png" alt="" loading="lazy" /> | 野性怒火 | **主動**　進入野性怒火狀態，提升 攻擊速度與 怒火值，最高可堆疊 9 次。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +10%<br>部分數值未確認<br>冷卻 15 秒<br>消耗條件 魔力 20<br>學派 怒氣近戰<br>怒火（增幅 1）</details> |
 
 ### 階級 3

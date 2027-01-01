@@ -14,7 +14,7 @@ sidebar:
 | 法力 | +200 | 固定加算 |
 | 法力回復 | +5% | 按基礎值加算 |
 | 法術暴擊傷害 | +20% | 按基礎值加算 |
-| 自然法術強度 | +25% | 按基礎值加算 |
+| 自然法術強度 | +50% | 按基礎值加算 |
 | 法術暴擊機率 | +5% | 按基礎值加算 |
 
 ## 職業裝備
@@ -33,7 +33,7 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/druids/bramble_shot.png" alt="" loading="lazy" /> | 荊棘射擊 | **主動**　發射木質彈，造成最多自然法術強度 ×48自然法術傷害並施加致命毒藥<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 2 秒<br>消耗條件 魔力 20<br>學派 自然法術強度<br>劇毒 5 秒（增幅 1）<br>範圍 28</details> |
+| <img class="skill-icon" src="/savaru-site/skills/druids/bramble_shot.png" alt="" loading="lazy" /> | 荊棘射擊 | **主動**　發射木質彈，造成最多自然法術強度 ×9.6自然法術傷害並施加致命毒藥<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 2.2 秒<br>消耗條件 魔力 20<br>學派 自然法術強度<br>劇毒 5 秒（增幅 1）<br>範圍 28</details> |
 | <img class="skill-icon" src="/savaru-site/skills/druids/dart_shot.png" alt="" loading="lazy" /> | 飛鏢射擊 | **主動**　射出飛鏢，造成自然法術強度 ×3.4傷害。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 0.5 秒<br>消耗條件 魔力 28<br>學派 自然法術強度<br>劇毒 5 秒（增幅 1）<br>範圍 64</details> |
 
 ### 階級 2
@@ -47,7 +47,7 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/druids/bramble_volley.png" alt="" loading="lazy" /> | 荊棘凌空 | **主動**　發射 3 枚木質彈，造成高達自然法術強度 ×36的自然法術傷害，造成致命毒藥和重傷。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 3 秒<br>消耗條件 魔力 20<br>學派 自然法術強度<br>重傷 5 秒（增幅 1）<br>劇毒 5 秒（增幅 1）<br>範圍 64</details> |
+| <img class="skill-icon" src="/savaru-site/skills/druids/bramble_volley.png" alt="" loading="lazy" /> | 荊棘凌空 | **主動**　發射 3 枚木質彈，造成高達自然法術強度 ×3.6的自然法術傷害，造成致命毒藥和重傷。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 3.3 秒<br>消耗條件 魔力 20<br>學派 自然法術強度<br>重傷 5 秒（增幅 1）<br>劇毒 5 秒（增幅 1）<br>範圍 64</details> |
 
 ### 階級 4
 

@@ -73,4 +73,4 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/lne_paladins/paladin_sky_splitter.png" alt="" loading="lazy" /> | 聖殿騎士裂天擊 | **主動**　在你周圍召喚一圈落下的聖殿騎士之劍，造成生命法術強度 ×1.2 點傷害。施法者的攻擊傷害提升。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>部分數值未確認<br>冷卻 30 秒<br>消耗條件 魔力 48<br>學派 生命法術強度<br>聖殿騎士的報應 8 秒</details> |
+| <img class="skill-icon" src="/savaru-site/skills/lne_paladins/paladin_sky_splitter.png" alt="" loading="lazy" /> | 聖殿騎士裂天擊 | **主動**　在你周圍召喚一圈落下的聖殿騎士之劍，造成生命法術強度 ×1.2 點傷害。施法者的攻擊傷害提升 20%。<details><summary>等級與數值</summary>最高等級 1<br>學習點數 50<br>每級威力 +10%<br>冷卻 30 秒<br>消耗條件 魔力 48<br>學派 生命法術強度<br>聖殿騎士的報應 8 秒</details> |

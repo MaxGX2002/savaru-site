@@ -18,7 +18,7 @@ const guides = {
   inscriptions:'查閱銘刻之証的製作與鑲嵌方法，比較近戰、弓箭與法杖的異鄉和秘傳銘刻。',
   gems:'比較六種基礎寶石在九個裝備部位的效果，查詢品質倍率、寶石來源與鑲嵌方法。',
   overflow:'查詢爆擊率超出上限後的轉換效果，了解如何指定生效的飾品。',
-  unique:'比較嗜魂者、無名、白龍骨爪鐮刀、黑金鋼石大劍、羅亞歐金斯的天空劍、夜空之劍、藍薔薇之劍、破魔與冷雷送葬的主祭品、專屬四式及固定詞綴。',
+  unique:'比較嗜魂者、無名、白龍骨爪鐮刀、黑金鋼石大劍、羅亞歐金斯的天空劍、夜空之劍、藍薔薇之劍、破魔、冷雷送葬、無機與湖心銀誓的主祭品、專屬四式及固定詞綴。',
   equipment:'依戰鬥方式挑選法杖、遠程武器、盔甲、飾品和盾牌詞綴。',
   sacrifice:'查閱獻祭壇的主祭品、材料、槽位、成功條件與失敗懲罰。',
   commands:'查閱自訂怪物掉落與武器池指令的用法和參數。'
@@ -133,6 +133,13 @@ function skill(node, cls) {
     烈焰疾衝:'向前衝刺，在路徑上留下傷害敵人的火焰雲，並提高移動速度與火焰法術強度，持續 4 秒。',
     喚起:'每層提高法術爆擊率與法術急速，也會增加自己受到的傷害，最多疊加 9 層。'
   }
+  Object.assign(values, {
+    'effect|bards_rpg:crescendo':'5%','effect|bards_rpg:ballad|0|minecraft:generic.attack_damage':'35%',
+    'effect|bards_rpg:vicious_mockery|0|minecraft:generic.attack_damage|abs':'（攻擊力 -5%、受到傷害 +8%）',
+    'effect|berserker_rpg:apprehend|0||abs':'50%','effect|lne_paladins:templars_retribution|0||abs':'20%',
+    'effect|elemental_wizards_rpg:stone_flesh|0|minecraft:generic.armor':'5','effect|elemental_wizards_rpg:stone_flesh|0|minecraft:generic.armor_toughness':'25%',
+    'effect|elemental_wizards_rpg:windfield':'70%','effect|witcher_rpg:axii_puppet':'10%'
+  })
   let unknown = false
   const desc = plain[s.name] ?? s.description.replaceAll('%%','%').replace('只，為你作戰','隻，為你作戰')
     .replace(/\{([^}]+)\}([點秒%]?)/g,(_,k,unit)=>{
@@ -203,6 +210,8 @@ const weaponStats = {
   [affixItem('blue_rose_sword')]: [40,1.1,1,{arcblade:1, max_hp_pct:5, armor_steal:50, crit_chance:25, crit_damage:1250, armor_pen_flat:10, armor_pen_pct:15, greedlife:1, berserk:1}],
   [affixItem('pomo_bow')]: ['遠端傷害 35　·　上弦時間 1.7 秒',0,0,{crit_damage:1250, crit_chance:50, piercing_path:100, lifeshot:5, finisher_shot:450, vulnerability:35, vulnerability_damage:560}],
   [affixItem('cold_thunder_staff')]: ['攻擊參數 1　·　攻速 0.3　·　攻擊距離 7.85 格　·　雷電與冰霜法術強度各 +30',0,0,{staff_spell_damage_pct:70, staff_crit_damage:1275, staff_spell_leech:30, staff_burst:350, weapon_chain_lightning_chance:100, weapon_chain_lightning_count:15}],
+  [affixItem('wuji')]: ['攻擊傷害 72　·　攻速 1.4　·　弓形態遠程傷害 23.5、上弦 1.2 秒　·　全法術強度 +235%　·　各系法術強度 +10',0,0,{}],
+  [affixItem('lakeheart_oath')]: ['攻擊傷害 48　·　攻速 1.6　·　攻擊距離 3.5 格　·　傷害加成 15　·　法印強度 +20%　·　腎上腺素獲取 +10%',0,0,{crit_chance:20}],
   [affixItem('nightsky_sword')]: [67,3.1,1,{arcblade:1, max_hp_pct:5, armor_steal:50, crit_chance:25, crit_damage:1250, armor_pen_flat:10, armor_pen_pct:15, greedlife:1, berserk:1}],
 }
 const slots = {MELEE_WEAPON:'近戰武器',RANGED_WEAPON:'遠程武器',STAFF:'法杖',SHIELD:'盾牌',HELMET:'頭盔',CHESTPLATE:'胸甲',LEGGINGS:'護腿',BOOTS:'靴子',ACCESSORY:'飾品'}
@@ -239,9 +248,9 @@ const moves = {
   夜空之劍:[['夜空連擊','向前連續揮出兩次斬擊。',2],['夜空橫掃','旋身攻擊周圍敵人。',2],['夜空上擊','重擊前方敵人並擊退，使其暫時無法使用護盾與物品。',2],['夜空躍擊','躍起後落地重擊，對範圍內的敵人造成近戰傷害並擊退。',2]]
 }
 function uniqueGuide(){
-  const intro = '九把武器各有一個被動與一個主動技能，七把近戰武器另有技能列上的四式，冷雷送葬則有五個專屬法術。招式表列出施放效果與冷卻秒數。展開下方數值可查看武器設定，攻擊參數尚未計入材質與角色加成。\n\n'+
+  const intro = '十一把武器各有一個被動與一個主動技能，七把近戰武器另有技能列上的四式，冷雷送葬則有五個專屬法術。招式表列出施放效果與冷卻秒數。展開下方數值可查看武器設定，攻擊參數尚未計入材質與角色加成。\n\n'+
     '- **取得**　將主祭品放入[獻祭壇](../sacrifice/)中央，再放入肉類、寶石與材料。每個世界每種武器只能有一把。重複拾取的副本會消失，原件自然消失或掉入虛空後可重新獻祭。\n'+
-    '- **強化與轉移**　潛力固定為 SS，可強化至 +50，內建詞綴與數值固定。轉入的詞綴數值乘以 10。\n'+
+    '- **強化與轉移**　潛力固定為 SS，可以無限強化，內建詞綴與數值固定。轉入的詞綴數值乘以 10。\n'+
     '- **寶石**　八個插槽只接受褪色的寶石，鑲嵌後按污染品質的五倍效果計算。'
   const weapons = guide('unique').trim().split(/^## /m).slice(1)
   return intro + weapons.map(section=>{
@@ -256,7 +265,7 @@ function uniqueGuide(){
         return '- '+a.zh+(binary?'':' '+value+(a.percent?'%':''))
       }).join('\n')
     const offering = find('獻祭主祭品').split('需要把')[1].split('放入')[0]
-    const skills = parts.filter(p=>/^(被動|主動|白龍的獵爪|食魂|無名的王者|天與罰|基家斯西達|冰晶|記憶解放術|破魔矢|王法|冰雷)/.test(p)).map(p=>
+    const skills = parts.filter(p=>/^(被動|主動|白龍的獵爪|食魂|無名的王者|天與罰|基家斯西達|冰晶|記憶解放術|破魔矢|王法|冰雷|七十二變|劍痕效果|餘痕效果)/.test(p)).map(p=>
       p.trim().replace(/^(.+)\n/,'**$1**\n').replace('2.1.0 調整：','').replace(/^訣竅：.*|^冷卻中再次.*|^這是常駐效果.*/gm,'').trim())
     for(const i of [skills.findIndex(x=>x.startsWith('**被動')),skills.findIndex(x=>x.startsWith('**主動'))]){
       if(i>=0) skills[i]=skills[i].replace('**\n','**　圖示：無\n')
@@ -365,7 +374,7 @@ const pools = [
   ['ranged', 'magic_arrow piercing_path draw_speed lifeshot hunter_mark luminous_arrow finisher_shot ricochet pin_arrow reserve'],
   ['armor', 'armor_protection_flat armor_protection_pct armor_toughness_flat armor_toughness_pct armor_hardened armor_bulletproof armor_fire_resist armor_adapt_dmg armor_adapt_dur armor_adapt_lvl armor_heavy armor_warrior armor_berserker_crit_chance armor_berserker_crit_dmg armor_cs_crit_chance_pct armor_cs_crit_chance_flat armor_cs_crit_dmg armor_saint_flat armor_saint_pct armor_grace armor_regen_flat armor_regen_pct armor_limiter_flat armor_limiter_pct armor_chest_thorns armor_chest_flame_steel armor_chest_charged_burst armor_chest_shield armor_spell_power armor_spell_crit_chance armor_spell_crit_damage armor_spell_resistance armor_spell_nature armor_spell_arcane armor_spell_fire armor_spell_frost armor_spell_lightning armor_spell_soul armor_spell_earth armor_spell_air armor_ranged_damage armor_roll_count armor_roll_recharge armor_evasion armor_mrpg_rage armor_mrpg_air_fuse armor_mrpg_arcane_fuse armor_mrpg_earth_fuse armor_mrpg_fire_fuse armor_mrpg_frost_fuse armor_mrpg_healing_fuse armor_mrpg_dmg_reflect armor_mrpg_lifesteal armor_mrpg_spell_vampire armor_wtrpg_aard armor_wtrpg_axii armor_wtrpg_igni armor_wtrpg_sign armor_wtrpg_quen armor_wtrpg_yrden armor_wtrpg_adrenaline armor_spell_blood armor_spell_holy armor_spell_shadow armor_spell_unholy armor_spell_water armor_roll_distance armor_mana_damage_reduction armor_mind_over_matter armor_mindbarrier armor_esa_physique armor_esa_finesse armor_esa_attunement armor_esa_defiance armor_esa_glancing_blow armor_esa_spell_suppression armor_esa_serenity armor_esa_reabsorption armor_esa_recoup armor_esa_recoup_absorb armor_esa_reabsorb_cap magic_blood magic_explosion magic_skates'],
   ['weapon ranged staff shield armor accessory', 'mana_flat mana_pct spell_cooldown_pct mana_cost_pct rune_scholar rune_apprentice non_equivalent mana_regen_pct'],
-  ['staff', 'staff_spell_damage_pct staff_armor_pen_flat staff_armor_pen_pct staff_crit_chance staff_crit_damage staff_nature_damage staff_arcane_damage staff_fire_damage staff_frost_damage staff_lightning_damage staff_soul_damage staff_earth_damage staff_air_damage staff_healing_bonus staff_magic_overflow staff_spell_leech staff_burst staff_demon_whisper append_strike weapon_pierce_chance weapon_chain_lightning_chance weapon_chain_lightning_count weapon_frost_nova_chance weapon_fire_tornado_chance weapon_arcane_rupture_chance weapon_arcane_rupture_damage weapon_soul_link_chance weapon_soul_link_damage weapon_mrpg_bleeding_chance weapon_mrpg_burning_chance weapon_mrpg_freeze_chance weapon_mrpg_poison_chance weapon_mrpg_stagger_chance weapon_mrpg_stun_chance'],
+  ['staff', 'staff_spell_damage_pct staff_armor_pen_flat staff_armor_pen_pct staff_crit_chance staff_crit_damage staff_nature_damage staff_arcane_damage staff_fire_damage staff_frost_damage staff_lightning_damage staff_soul_damage staff_earth_damage staff_air_damage staff_holy_damage staff_water_damage staff_healing_bonus staff_magic_overflow staff_spell_leech staff_burst staff_demon_whisper append_strike weapon_pierce_chance weapon_chain_lightning_chance weapon_chain_lightning_count weapon_frost_nova_chance weapon_fire_tornado_chance weapon_arcane_rupture_chance weapon_arcane_rupture_damage weapon_soul_link_chance weapon_soul_link_damage weapon_mrpg_bleeding_chance weapon_mrpg_burning_chance weapon_mrpg_freeze_chance weapon_mrpg_poison_chance weapon_mrpg_stagger_chance weapon_mrpg_stun_chance'],
   ['weapon ranged staff armor accessory', 'vulnerability vulnerability_armor vulnerability_spell_chance'],
   ['weapon ranged staff', 'vulnerability_spell_crit_damage vulnerability_damage'],
   ['accessory', 'accessory_protection_flat accessory_protection_pct accessory_toughness_flat accessory_toughness_pct accessory_warrior accessory_berserker_crit_chance accessory_berserker_crit_dmg accessory_hardened accessory_bulletproof accessory_fire_resist accessory_heavy accessory_wtrpg_aard accessory_wtrpg_axii accessory_wtrpg_igni accessory_wtrpg_sign accessory_wtrpg_quen accessory_wtrpg_yrden accessory_wtrpg_adrenaline'],

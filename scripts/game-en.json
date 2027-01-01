@@ -815,6 +815,14 @@
   "vulnerability_spell_chance": [
    "Spell Vulnerability Chance",
    "Spell damage has a chance to make the target vulnerable, rolled separately from Vulnerability Chance"
+  ],
+  "staff_holy_damage": [
+   "Holy Spell Damage",
+   "Increases holy spell damage; counts as healing spell power"
+  ],
+  "staff_water_damage": [
+   "Water Spell Damage",
+   "Water spell damage increase"
   ]
  },
  "skills": {

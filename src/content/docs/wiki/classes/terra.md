@@ -5,13 +5,13 @@ sidebar:
   order: 13
 ---
 
-大地法師屬於魔法職業，用石化肌膚防護自身，以地震和大地魔像作戰。主要加成包括大地法術強度+25%、法力+200、法力回復+5%。
+大地法師屬於魔法職業，用石化肌膚防護自身，以地震和大地魔像作戰。主要加成包括大地法術強度+50%、法力+200、法力回復+5%。
 
 ## 職業加成
 
 | 屬性 | 數值 | 疊加方式 |
 | --- | --- | --- |
-| 大地法術強度 | +25% | 按基礎值加算 |
+| 大地法術強度 | +50% | 按基礎值加算 |
 | 法力 | +200 | 固定加算 |
 | 法力回復 | +5% | 按基礎值加算 |
 | 法術暴擊傷害 | +20% | 按基礎值加算 |
@@ -31,7 +31,7 @@ sidebar:
 
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
-| <img class="skill-icon" src="/savaru-site/skills/elemental_wizards_rpg/terra_stone_flesh.png" alt="" loading="lazy" /> | 石化肌膚 | **主動**　讓你與附近盟友包覆在防護石甲中；生命值全滿時，下一次受到的傷害減少 50%。每層還會提升盔甲值 與盔甲韌性。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>部分數值未確認<br>冷卻 15.4 秒<br>消耗條件 魔力 20<br>學派 大地法術強度<br>石化肌膚<br>範圍 5</details> |
+| <img class="skill-icon" src="/savaru-site/skills/elemental_wizards_rpg/terra_stone_flesh.png" alt="" loading="lazy" /> | 石化肌膚 | **主動**　讓你與附近盟友包覆在防護石甲中；生命值全滿時，下一次受到的傷害減少 50%。每層還會提升盔甲值 5 與盔甲韌性 25%。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 15.4 秒<br>消耗條件 魔力 20<br>學派 大地法術強度<br>石化肌膚<br>範圍 5</details> |
 | <img class="skill-icon" src="/savaru-site/skills/elemental_wizards_rpg/terra_impale.png" alt="" loading="lazy" /> | 穿刺 | **主動**　以尖銳石塊刺穿目標，限制其移動。通用法術強度為目前數值減去基礎值。<br>傷害 4.65 × (1.2 × 通用法術強度加成 + 2 × 大地法術強度)<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 10.5 秒<br>消耗條件 魔力 28<br>學派 大地法術強度<br>穿刺 3 秒<br>範圍 16</details> |
 
 ### 階級 3

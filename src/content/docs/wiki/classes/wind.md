@@ -5,13 +5,13 @@ sidebar:
   order: 14
 ---
 
-風暴法師屬於魔法職業，用氣流推動目標，召喚龍捲。主要加成包括空氣法術強度+25%、法力+200、法力回復+5%。
+風暴法師屬於魔法職業，用氣流推動目標，召喚龍捲。主要加成包括空氣法術強度+50%、法力+200、法力回復+5%。
 
 ## 職業加成
 
 | 屬性 | 數值 | 疊加方式 |
 | --- | --- | --- |
-| 空氣法術強度 | +25% | 按基礎值加算 |
+| 空氣法術強度 | +50% | 按基礎值加算 |
 | 法力 | +200 | 固定加算 |
 | 法力回復 | +5% | 按基礎值加算 |
 | 法術暴擊傷害 | +20% | 按基礎值加算 |
@@ -39,7 +39,7 @@ sidebar:
 | 圖示 | 技能名 | 效果與數值 |
 | --- | --- | --- |
 | <img class="skill-icon" src="/savaru-site/skills/elemental_wizards_rpg/wind_updraft.png" alt="" loading="lazy" /> | 上升氣流 | **主動**　持續造成空氣法術強度 ×12.4點風系傷害，對空中目標造成額外傷害<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 14 秒<br>消耗條件 魔力 30<br>學派 空氣法術強度<br>上升氣流 2 秒<br>範圍 20</details> |
-| <img class="skill-icon" src="/savaru-site/skills/elemental_wizards_rpg/wind_windfield.png" alt="" loading="lazy" /> | 風場 | **主動**　召喚強風區域，造成空氣法術強度 ×9.92 點傷害並使移動速度降低，持續 5 秒。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>部分數值未確認<br>冷卻 14 秒<br>消耗條件 魔力 32<br>學派 空氣法術強度<br>風場 5 秒<br>範圍 16</details> |
+| <img class="skill-icon" src="/savaru-site/skills/elemental_wizards_rpg/wind_windfield.png" alt="" loading="lazy" /> | 風場 | **主動**　召喚強風區域，造成空氣法術強度 ×9.92 點傷害並使移動速度降低 70%，持續 5 秒。<details><summary>等級與數值</summary>最高等級 5<br>學習點數 1<br>每級威力 +20%<br>冷卻 14 秒<br>消耗條件 魔力 32<br>學派 空氣法術強度<br>風場 5 秒<br>範圍 16</details> |
 
 ### 階級 4
 
