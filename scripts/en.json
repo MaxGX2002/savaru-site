@@ -2096,7 +2096,6 @@
   "與易傷傷害相加": "Adds up with Vulnerability Damage",
   "護甲易傷機率": "Armor Vulnerability Chance",
   "敵人有標記時，這次攻擊有機率無視護甲": "Chance for a hit to ignore armor while the enemy is marked",
-  "自己的攻擊，以物理攻擊為主": "Your attacks, mainly physical ones",
   "抵銷護甲減傷": "Cancels armor reduction",
   "拳王與雷電法師的技能會再乘一次（1 + 自身易傷傷害），所以這兩個職業特別適合堆易傷傷害。": "Skills of the Pugilist and the Stormcaller are multiplied once more by (1 + their own Vulnerability Damage), so both classes gain the most from it.",
   "職業專用的強度": "Strengths for certain classes",
@@ -2130,5 +2129,6 @@
   "法術：火焰法術強度 500、火焰加成 100%、全法術強度 300%，實際強度是 500 ×（1 + 1 + 2）= 2,000。技能係數 1.5 倍、法術爆擊傷害 300%、易傷傷害 200%、易傷下法術額外傷害 100%、總攻擊 50%：2,000 × 1.5 × 3 × 4 × 1.5 = 54,000。": "Spell: 500 fire spell power, 100% fire bonus and 300% overall spell power give 500 × (1 + 1 + 2) = 2,000. With a 1.5× skill, 300% Spell Critical Damage, 200% Vulnerability Damage, 100% extra spell damage on vulnerable targets and 50% total attack: 2,000 × 1.5 × 3 × 4 × 1.5 = 54,000.",
   "數字變大是因為多個乘區同時生效，少掉其中一區，傷害就會明顯下降。": "The numbers get large because several groups apply at once; losing one of them lowers the damage noticeably.",
   "屬性說明": "Attributes Explained",
-  "Savaru IV 屬性說明，整理弱點、爆擊、易傷、真實傷害與法術強度的作用、適用對象和乘區，附計算範例。": "Savaru IV attributes explained: what weakpoint hits, criticals, vulnerability, true damage and spell power do, who benefits, how they stack, and worked examples."
+  "Savaru IV 屬性說明，整理弱點、爆擊、易傷、真實傷害與法術強度的作用、適用對象和乘區，附計算範例。": "Savaru IV attributes explained: what weakpoint hits, criticals, vulnerability, true damage and spell power do, who benefits, how they stack, and worked examples.",
+  "自己的所有攻擊，法術觸發時也會提高傷害": "All of your attacks; it raises spell damage too"
 }
