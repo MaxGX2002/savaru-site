@@ -49,7 +49,7 @@ assert.ok(!html('wiki/classes/witcher/').includes(' ×0<'))
 // Compare rendered IDs with the v3.3.5 English catalog, including duplicate Chinese names.
 const game = JSON.parse(read('scripts/game-en.json'))
 const english = [...globSync('dist/en/**/index.html')].map(read)
-assert.equal(english.length,63)
+assert.equal(english.length,64)
 const skillIds = new Set(), affixIds = new Set()
 for (const page of english) {
   for (const [,path,name] of page.matchAll(/src="\/savaru-site\/skills\/([^"]+)\.png"[^>]*><\/td>\s*<td[^>]*>([^<]+)<\/td>/g)) {

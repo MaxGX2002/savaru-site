@@ -20,7 +20,7 @@ export default defineConfig({
     sidebar: [
       { label: '首頁資訊', items: ['news','server','gear','showcase',{ label: '下載啟動器', link: cfg.launcherUrl },'forum'] },
       { label: '維基', items: [
-        'wiki/start',
+        'wiki/start', 'wiki/attributes',
         { label: '職業', collapsed: true, items: [{ autogenerate: { directory: 'wiki/classes' } }] },
         { label: '詞綴學', collapsed: true, items: [{ autogenerate: { directory: 'wiki/affixology' } }] },
         { label: '世界學', collapsed: true, items: [{ autogenerate: { directory: 'wiki/world' } }] },
