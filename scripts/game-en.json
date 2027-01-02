@@ -786,7 +786,7 @@
   ],
   "weapon_multistrike_count": [
    "Multistrike Count",
-   "Extra strikes when Multistrike procs"
+   "Extra strikes when Multistrike procs; at most 5 strikes land, any more become extra damage on each of them, for the same total"
   ],
   "weapon_multistrike_damage": [
    "Multistrike Damage",

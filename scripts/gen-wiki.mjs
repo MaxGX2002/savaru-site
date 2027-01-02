@@ -211,11 +211,11 @@ const weaponStats = {
   [affixItem('pomo_bow')]: ['遠端傷害 35　·　上弦時間 1.7 秒',0,0,{crit_damage:1250, crit_chance:50, piercing_path:100, lifeshot:5, finisher_shot:450, vulnerability:35, vulnerability_damage:560}],
   [affixItem('cold_thunder_staff')]: ['攻擊參數 1　·　攻速 0.3　·　攻擊距離 7.85 格　·　雷電與冰霜法術強度各 +30',0,0,{staff_spell_damage_pct:70, staff_crit_damage:1275, staff_spell_leech:30, staff_burst:350, weapon_chain_lightning_chance:100, weapon_chain_lightning_count:15}],
   [affixItem('wuji')]: ['攻擊傷害 72　·　攻速 1.4　·　弓形態遠程傷害 23.5、上弦 1.2 秒　·　全法術強度 +235%　·　各系法術強度 +10',0,0,{}],
-  [affixItem('lakeheart_oath')]: ['攻擊傷害 48　·　攻速 1.6　·　攻擊距離 3.5 格　·　傷害加成 15　·　法印強度 +20%　·　腎上腺素獲取 +10%',0,0,{crit_chance:20}],
+  [affixItem('lakeheart_oath')]: ['攻擊傷害 48　·　攻速 1.6　·　攻擊距離 3.5 格　·　法印強度 +20%　·　腎上腺素獲取 +10%',0,0,{crit_chance:25, crit_damage:570, mana_blade:120, true_damage:150, true_sword:1, thorn_cleaver:1}],
   [affixItem('nightsky_sword')]: [67,3.1,1,{arcblade:1, max_hp_pct:5, armor_steal:50, crit_chance:25, crit_damage:1250, armor_pen_flat:10, armor_pen_pct:15, greedlife:1, berserk:1}],
 }
 const slots = {MELEE_WEAPON:'近戰武器',RANGED_WEAPON:'遠程武器',STAFF:'法杖',SHIELD:'盾牌',HELMET:'頭盔',CHESTPLATE:'胸甲',LEGGINGS:'護腿',BOOTS:'靴子',ACCESSORY:'飾品'}
-const wingRules = '近戰武器、遠程武器、法杖、盾牌與防具須為無與倫比以上的複製品。飾品須有 SS 或 SSS 潛力，並備妥 12 個灌注模具與 10 顆超越的強化石。成功後裝備變為奇異，詞綴數值 ×1.5，可突破上限，並從對應列表抽取一種添翼效果。'
+const wingRules = '近戰武器、遠程武器、法杖、盾牌與防具須為無與倫比以上的複製品。飾品須有 SS 或 SSS 潛力，並備妥 12 個灌注模具與 10 顆超越的強化石。成功後裝備變為奇異，並從對應列表抽取一種添翼效果。武器、法杖、盾牌與防具的所有數值詞綴 ×1.5，可突破上限。飾品只有數值最大的那一條詞綴 ×2，其他詞綴不變；轉移與灌注的詞綴也會一起比較，法力與法術冷卻不列入。添翼之後才轉移上去的詞綴不會再加成。'
 page('affixology/wing-effects','添翼效果列表',5.5,wingRules+'\n\n'+Object.entries(slots).map(([slot,label])=>
   '## '+label+'\n\n'+table('效果 說明',wingPoolsByEquipment[slot].map(id=>{
     const {zh,desc} = wingEffects.find(x=>x.id===id)
